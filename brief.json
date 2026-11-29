@@ -1,10 +1,10 @@
 {
  "date": "2026-11-29",
- "updatedLabel": "11/29 15:57",
+ "updatedLabel": "11/29 22:00",
  "kicker": "오늘의 한 줄",
- "headline": "대만 민진당 10곳 약진에 중국 \"통일은 막을 수 없다\"",
- "subhead": "한국은 증안펀드를 20조 원으로 늘리는 방안을 검토하고, 30일 긴급회의를 열어요.",
- "advice": "증안펀드 확대는 아직 검토 단계라, 반등한 한국 주식 비중은 서두르지 말고 나눠서 조절해 보세요.",
+ "headline": "이란 \"유조선 2척 기뢰 충돌\"… 호르무즈 긴장 계속",
+ "subhead": "대만 선거 뒤 중국은 \"통일\"을 강조했고, 한국은 30일 증안펀드 긴급회의를 열어요.",
+ "advice": "유가 불안이 이어지는 만큼 채권은 만기 보유를 유지하고, 한국 주식은 30일 회의 뒤 나눠서 조절해요.",
  "marketsAsOf": "11/27 뉴욕(단축장) · 11/27 서울 마감 기준 (주말이라 변동 없음)",
  "markets": [
   {
@@ -46,6 +46,39 @@
  ],
  "stories": [
   {
+   "tag": "war",
+   "tagLabel": "이란전쟁",
+   "breaking": false,
+   "important": true,
+   "keywords": [
+    "유조선 2척",
+    "기뢰"
+   ],
+   "title": "이란 \"호르무즈서 유조선 2척 기뢰 충돌\"",
+   "summary": "이란 육군 총사령관은 조건이 맞을 때까지 해협을 닫겠다고 했어요.",
+   "details": [
+    "이란 혁명수비대 해군은 29일 유조선 2척이 호르무즈 해협에서 기뢰에 부딪혔다고 주장했어요. 전날 오만 앞바다에서 배가 불타는 위성사진도 공개됐어요.",
+    "하타미 이란 육군 총사령관은 \"이란의 조건이 충족될 때까지 해협은 닫혀 있을 것\"이라고 했어요. 미 중부사령부는 해협 봉쇄 주장을 부인하고, 이란 항구 봉쇄는 계속한다고 밝혔어요.",
+    "예멘에서는 사우디 연합군이 수도 사나를 공습했다고 알자지라가 전했어요.",
+    "나와의 연결: 유가가 높게 유지되면 물가와 금리가 오르기 쉬워요. 채권은 만기까지 보유하는 계획을 유지하는 편이 좋아요."
+   ],
+   "note": "기뢰 충돌은 이란 측 주장이고, 배 이름과 피해는 독립적으로 확인되지 않았어요.",
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues"
+    },
+    {
+     "title": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz"
+    },
+    {
+     "title": "ABC News",
+     "url": "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
+    }
+   ]
+  },
+  {
    "tag": "etc",
    "tagLabel": "대만",
    "breaking": false,
@@ -62,7 +95,7 @@
     "민진당은 타이중을 8년 만에 되찾았고, 타이베이는 국민당 장완안 시장이 재선했어요.",
     "나와의 연결: 대만 친척들이 사는 곳의 일이에요. 양안 긴장이 커지면 TSM·대만테크 ETF가 흔들릴 수 있어 합친 비중을 점검해 보세요."
    ],
-   "note": "민진당 의석은 AP·로이터 기준 10곳이고, 오전 대만 매체 집계는 9곳이었어요. 최종 집계로 확인이 필요해요.",
+   "note": "민진당 의석은 AP·로이터 기준 10곳이고, 일부 대만 매체 집계는 9곳이었어요.",
    "sources": [
     {
      "title": "Al Jazeera(AP·Reuters)",
@@ -78,7 +111,7 @@
    "tag": "econ",
    "tagLabel": "증시",
    "breaking": false,
-   "important": true,
+   "important": false,
    "keywords": [
     "증안펀드",
     "20조"
@@ -87,8 +120,8 @@
    "summary": "5대 금융지주가 출자를 최대 2조 원씩 늘리는 방안을 보고 있어요.",
    "details": [
     "지금 증시안정펀드 약정액은 약 10조 7,600억 원이에요. KB·신한·하나·우리는 1조 원씩, NH는 7,000억 원을 약정했어요.",
-    "산업은행이 23일 증액 가능 규모를 물었고, 30일에는 금융위원장 주재 긴급 시장안정 회의가 열려요.",
-    "추가 약정은 이사회 승인이 필요해 몇 달 걸릴 수 있고, 금융지주들은 자본비율 부담을 줄여 달라고 요청할 계획이에요.",
+    "30일에는 금융위원장 주재 긴급 시장안정 회의가 열려요.",
+    "추가 약정은 이사회 승인이 필요해 몇 달 걸릴 수 있어요.",
     "나와의 연결: 국내 주식과 ETF를 가지고 있어 영향이 있어요. 확정 전이니 한국 주식 비중은 나눠서 조절하는 게 좋아요."
    ],
    "note": "아직 내부 검토 단계로, 공식 결정은 나오지 않았어요.",
@@ -108,35 +141,6 @@
    ]
   },
   {
-   "tag": "war",
-   "tagLabel": "이란전쟁",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "호르무즈",
-    "유조선"
-   ],
-   "title": "호르무즈서 유조선 화재… 이란 \"기뢰 충돌\"",
-   "summary": "이란군은 미군 드론이 어선을 공격했다고도 주장했어요.",
-   "details": [
-    "이란 해군은 유조선이 기뢰에 부딪혀 불이 났다고 밝혔어요. 오만 앞바다에서 배가 불타는 위성사진이 공개됐어요.",
-    "이란군은 미군 드론이 시리크 앞바다에서 3명이 탄 어선을 공격했다고 주장했어요.",
-    "예멘에서는 후티가 48시간 동안 사우디 시설을 5차례 공격했다고 주장했고, 사우디 연합군도 후티 시설을 타격했다고 밝혔어요.",
-    "나와의 연결: 유가가 높게 유지되면 물가와 금리가 오르기 쉬워, 채권은 만기 보유 계획을 유지하는 편이 좋아요."
-   ],
-   "note": "기뢰 충돌과 드론 공격은 이란 측 주장으로, 독립적으로 확인되지 않았어요.",
-   "sources": [
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues"
-    },
-    {
-     "title": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-    }
-   ]
-  },
-  {
    "tag": "econ",
    "tagLabel": "금리",
    "breaking": false,
@@ -148,15 +152,15 @@
    "title": "연준·일본은행, 12월 동시 금리 인상 유력",
    "summary": "연준은 12월 8~9일, 일본은행은 17~18일 회의예요.",
    "details": [
-    "선물시장은 연준의 12월 0.25%p 인상 확률을 매우 높게 보고 있어요.",
-    "로이터 조사에서 경제학자 71명 중 61명이 일본은행이 금리를 1.50%로 올릴 것으로 봤어요. 엔/달러 환율은 160엔 근처예요.",
+    "블룸버그는 이번 주 나올 미국 고용지표가 꾸준한 증가를 보여, 연준이 물가에 계속 집중할 것으로 내다봤어요.",
+    "로이터 조사에서 경제학자 71명 중 61명이 일본은행이 금리를 1.50%로 올릴 것으로 봤어요.",
     "나와의 연결: 미국 금리가 오르면 달러 예금 금리도 오르기 쉬워, 외화정기 만기 사다리는 그대로 이어가면 좋아요."
    ],
    "note": "연준 인상 확률은 집계마다 92~99%로 달라요.",
    "sources": [
     {
-     "title": "FinanceFeeds",
-     "url": "https://financefeeds.com/gold-price-today-3653-saturday-week-ahead-first-weekly-gain-in-three-weeks-bull-3742-bear-3567/"
+     "title": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation"
     },
     {
      "title": "investingLive(Reuters 조사)",
@@ -166,29 +170,29 @@
   },
   {
    "tag": "etc",
-   "tagLabel": "미국",
+   "tagLabel": "유럽",
    "breaking": false,
    "important": false,
    "keywords": [
-    "트럼프",
-    "관세"
+    "스페인",
+    "산체스"
    ],
-   "title": "중간선거 패배에도 트럼프 \"관세 그대로\"",
-   "summary": "민주당이 상·하원을 모두 가져갔지만 정책 방향은 그대로예요.",
+   "title": "스페인 총선 투표… 산체스 8년 집권 갈림길",
+   "summary": "극우 복스가 얼마나 늘지가 관심이에요. 결과는 한국 시간 30일 새벽이에요.",
    "details": [
-    "AP에 따르면 유권자 3분의 2가 관세가 경제에 해가 됐다고 답했고, 10명 중 7명은 경제가 부자에게 유리하다고 봤어요.",
-    "트럼프 대통령은 25일 중국·일본·한국·EU 등을 겨냥한 새 관세를 내놓았고, 물가 대책은 구체적으로 내놓지 않았어요.",
-    "나와의 연결: 산호세 친척들이 사는 미국의 정책 변화예요. 관세가 한국 수출에 부담을 주면 원화와 국내 주식이 흔들릴 수 있어요."
+    "스페인은 29일 조기 총선을 치르고 있어요. 산체스 총리의 사회노동당과 페이호오 대표의 국민당이 맞붙어요.",
+    "여론조사는 우파 쪽이 앞선다고 봤고, 산체스는 좌파 지지층 결집에 기대고 있어요.",
+    "나와의 연결: 유럽 정치 불안은 유로화와 유럽 금리에 영향을 줄 수 있어요. 유로 약세·유럽 금리 상승 관심이 있다면 결과를 지켜보세요."
    ],
-   "note": "새 관세의 품목과 세율은 이번 조사에서 따로 확인하지 못했어요.",
+   "note": "결과는 아직 나오지 않았어요.",
    "sources": [
     {
-     "title": "AP(KSAT)",
-     "url": "https://www.ksat.com/news/politics/2026/11/28/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda/"
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls"
     },
     {
-     "title": "WSLS(AP)",
-     "url": "https://www.wsls.com/news/politics/2026/11/28/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda/"
+     "title": "NPR",
+     "url": "https://npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
     }
    ]
   },
@@ -198,47 +202,25 @@
    "breaking": false,
    "important": false,
    "keywords": [
-    "오데사",
-    "모스크바"
+    "3명",
+    "마을"
    ],
-   "title": "러, 오데사 야간 공격… 우크라는 모스크바 드론전",
-   "summary": "오데사에서 노인 1명이 숨지고 아파트가 부서졌어요.",
+   "title": "러 공격에 우크라 3명 사망… 러 \"마을 점령\"",
+   "summary": "오데사 등에서 사상자가 났고, 드론전도 이어지고 있어요.",
    "details": [
-    "키이우 인디펜던트에 따르면 29일 밤사이 러시아 공격으로 오데사에서 노인 여성 1명이 숨지고 여러 명이 다쳤어요.",
-    "하루 전 모스크바 시장은 드론 460대가 모스크바주를 노렸다고 밝혔고, 러시아 국방부는 밤사이 드론 1,246대를 격추했다고 주장했어요."
+    "알자지라에 따르면 29일 러시아 공격으로 우크라이나에서 3명이 숨졌고, 러시아는 마을 하나를 점령했다고 주장했어요.",
+    "키이우 인디펜던트는 오데사에서 노인 여성 1명이 숨지고 여러 명이 다쳤다고 전했어요.",
+    "하루 전 모스크바 시장은 드론 460대가 모스크바주를 노렸다고 밝혔어요."
    ],
-   "note": "러시아 측 격추 수치와 오데사 부상자 수는 확인되지 않았어요.",
-   "sources": [
-    {
-     "title": "Kyiv Independent",
-     "url": "https://kyivindependent.com/elderly-woman-killed-others-injured-in-russian-attack-on-odesa/"
-    },
-    {
-     "title": "Arab News",
-     "url": "https://www.arabnews.com/world/russia-says-downed-more-than-1000-ukrainian-drones-3014455"
-    }
-   ]
-  },
-  {
-   "tag": "kr",
-   "tagLabel": "남북",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "북한 어민",
-    "6명"
-   ],
-   "title": "구조된 북한 어민 6명, 바다로 북송",
-   "summary": "7명 중 1명은 남한에 남기로 했어요.",
-   "details": [
-    "알자지라에 따르면 정부는 27일 동해 북방한계선에서 북한 어민 6명을 자기 배로 돌려보냈고, 북한 배가 기다리고 있었어요.",
-    "이들은 11월 3일 울릉도 근처 공해에서 표류하다 구조됐고, 돌아가길 원했다고 해요.",
-    "북한이 남북 직통 연락을 끊어, 정부는 유엔군사령부를 통해 알렸어요."
-   ],
+   "note": "러시아의 마을 점령 주장은 확인되지 않았어요.",
    "sources": [
     {
      "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/south-korea-sends-rescued-fishermen-back-to-north"
+     "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+    },
+    {
+     "title": "Kyiv Independent",
+     "url": "https://kyivindependent.com/elderly-woman-killed-others-injured-in-russian-attack-on-odesa/"
     }
    ]
   },
@@ -262,19 +244,42 @@
    "sources": [
     {
      "title": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/korea/spy-agency-monitoring-developments-on-kim-jonguns-possible-china-visit/12995306"
+     "url": "https://www.koreajoongangdaily.com/korea/kims-china-visit-appears-increasingly-likely/12996278"
     },
     {
      "title": "SBS",
      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008868073"
     }
    ]
+  },
+  {
+   "tag": "kr",
+   "tagLabel": "남북",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "북한 어민",
+    "6명"
+   ],
+   "title": "구조된 북한 어민 6명, 바다로 북송",
+   "summary": "7명 중 1명은 남한에 남기로 했어요.",
+   "details": [
+    "알자지라에 따르면 정부는 27일 동해 북방한계선에서 북한 어민 6명을 자기 배로 돌려보냈어요.",
+    "이들은 11월 3일 울릉도 근처 공해에서 표류하다 구조됐고, 돌아가길 원했다고 해요.",
+    "북한이 남북 직통 연락을 끊어, 정부는 유엔군사령부를 통해 알렸어요."
+   ],
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/27/south-korea-sends-rescued-fishermen-back-to-north"
+    }
+   ]
   }
  ],
  "watch": [
-  "30일 금융위 긴급 시장안정 회의와 증안펀드 결론",
   "스페인 총선 결과(한국 시간 30일 새벽)",
-  "다음 주 미 고용지표와 12월 8~9일 연준 회의",
-  "호르무즈 해협 충돌과 유가 흐름"
+  "30일 금융위 긴급 시장안정 회의와 증안펀드 결론",
+  "월요일 유가: 호르무즈 기뢰 주장 반영 여부",
+  "이번 주 미 고용지표와 12월 8~9일 연준 회의"
  ]
 }
