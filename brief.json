@@ -1,11 +1,11 @@
 {
  "date": "2026-11-30",
- "updatedLabel": "11/30 07:00",
- "kicker": "오늘의 한 줄",
- "headline": "오늘 증안펀드 긴급회의… 호르무즈선 미군이 화물선 타격",
- "subhead": "스페인 총선은 우파가 과반을 얻었고, 젤렌스키는 현 전선 휴전 의사를 밝혔어요.",
- "advice": "원화가 강해졌어도 달러는 안 바꾸는 계획대로 외화정기 사다리를 이어가면 돼요.",
- "marketsAsOf": "11/27 뉴욕(단축장) · 11/27 서울 마감 기준",
+ "updatedLabel": "11/30 16:00",
+ "kicker": "속보",
+ "headline": "코스피 6% 급등 5,221… 증안펀드 증액에 원화도 강세",
+ "subhead": "중국은 대만 선거 뒤 '통일 못 막는다'고 했고, 호르무즈 긴장은 이어지고 있어요.",
+ "advice": "코스피 급등 뒤엔 국내 주식 비중이 커졌는지 보고, 추가 매수는 나눠서 천천히 하세요.",
+ "marketsAsOf": "11/27 뉴욕(단축장) · 11/30 서울 마감 기준",
  "markets": [
   {
    "label": "미 10년물",
@@ -39,108 +39,163 @@
   },
   {
    "label": "코스피",
-   "value": "4,915.68",
-   "change": "+4.34%",
+   "value": "5,221.17",
+   "change": "+6.21%",
    "dir": "up"
   }
  ],
  "stories": [
+  {
+   "tag": "econ",
+   "tagLabel": "속보·증시",
+   "breaking": true,
+   "important": false,
+   "keywords": [
+    "코스피",
+    "6%"
+   ],
+   "title": "코스피 6% 급등, 5,221로 5,000선 회복",
+   "summary": "증안펀드 기대와 외국인 매수로 3일 연속 올랐어요.",
+   "details": [
+    "코스피는 30일 305.49포인트(6.21%) 오른 5,221.17로 마감해 11월 24일 이후 처음 5,000선을 되찾았어요. 코스닥도 3.89% 올라 736.55였어요.",
+    "낮 12시 16분쯤 매수 사이드카가 걸려 프로그램 매수가 5분간 멈췄어요.",
+    "오후 2시 전후 기준 외국인은 약 1조 6천억 원어치를 사들였고, 삼성전자는 5%대, SK하이닉스는 8%대 올랐어요.",
+    "나와의 연결: 삼성전자·TIGER 200·현대차2우B 같은 국내 주식 비중이 하루 만에 커졌을 수 있어요. 목표 비중을 넘었는지 확인해 보세요."
+   ],
+   "note": "외국인 순매수와 종목 등락률은 장중 집계라 마감 수치와 조금 다를 수 있어요.",
+   "sources": [
+    {
+     "title": "SBS Biz(영문)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008870309"
+    },
+    {
+     "title": "PiQ",
+     "url": "https://piqmarkets.com/story/kospi-closes-6-21-higher-as-stabilization-fund-hopes-lift-seoul"
+    },
+    {
+     "title": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261130000928"
+    }
+   ]
+  },
+  {
+   "tag": "econ",
+   "tagLabel": "속보·증시",
+   "breaking": true,
+   "important": false,
+   "keywords": [
+    "증안펀드",
+    "증액"
+   ],
+   "title": "증안펀드 증액 합의, 10.8조 오늘부터 납입",
+   "summary": "금융위 긴급회의에서 펀드를 키우기로 정했어요.",
+   "details": [
+    "금융위원회는 30일 아침 5대 금융지주 회장, 산업은행, 금융감독원과 긴급회의를 열고 증시안정펀드 규모를 늘리기로 했어요.",
+    "기존 약정액 10조 7,600억 원은 29일 출자 요청이 의결돼 30일부터 납입이 시작됐어요.",
+    "금융지주별 출자를 최대 2조 원으로 늘리면 약 16조 원, 다른 기관까지 더하면 약 20조 원이 될 수 있다는 방안이 검토되고 있어요.",
+    "나와의 연결: 정부가 증시를 받치면 국내 주식이 단기 반등하기 쉽지만, 펀드 효과만 믿고 한 번에 크게 사는 건 피하는 게 좋아요."
+   ],
+   "note": "16조·20조 원은 검토 중인 방안이고 확정되지 않았어요.",
+   "sources": [
+    {
+     "title": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202611301120510247"
+    },
+    {
+     "title": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261130000619"
+    }
+   ]
+  },
+  {
+   "tag": "econ",
+   "tagLabel": "속보·환율",
+   "breaking": true,
+   "important": false,
+   "keywords": [
+    "1,324.8원",
+    "13원"
+   ],
+   "title": "원/달러 1,324.8원, 하루 새 13원 급락",
+   "summary": "주가 급등과 월말 달러 매도로 원화가 강해졌어요.",
+   "details": [
+    "원/달러 환율은 30일 1,324.8원으로 마감해 전날보다 13.1원 내렸어요. 오전엔 1,344원대까지 올랐다가 오후에 크게 떨어졌어요.",
+    "코스피 급등에 따른 외국인 주식 매수, 월말 수출업체의 달러 매도가 겹쳤어요.",
+    "나와의 연결: 원화가 강해지면 달러 예금·미국 주식의 원화 환산액은 줄어요. 달러는 원화로 바꾸지 않는 계획이라 실제 손실은 아니에요."
+   ],
+   "sources": [
+    {
+     "title": "서울경제",
+     "url": "https://www.sedaily.com/article/20120764"
+    },
+    {
+     "title": "이데일리",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02689606645650968"
+    }
+   ]
+  },
   {
    "tag": "war",
    "tagLabel": "이란전쟁",
    "breaking": false,
    "important": true,
    "keywords": [
-    "미군",
-    "화물선"
+    "호르무즈",
+    "후티"
    ],
-   "title": "미군, 이란 봉쇄 뚫던 중국 소유 화물선 타격",
-   "summary": "미 중부사령부는 배의 엔진만 멈췄고 선원은 다치지 않았다고 했어요.",
+   "title": "호르무즈 유조선 기뢰 주장… 사우디·후티 충돌 격화",
+   "summary": "중동 긴장은 커졌지만 유가는 11월에 약 20% 내렸어요.",
    "details": [
-    "미 중부사령부는 29일 이란 반다르아바스항을 떠난 팔라우 선적 중국 소유 화물선 퍼시픽 아처호의 선미를 공격해 멈춰 세웠다고 밝혔어요.",
-    "이란 혁명수비대는 호르무즈 해협에서 '규정 위반' 유조선 2척이 기뢰에 부딪혀 불탔다고 주장했어요.",
-    "쿠웨이트에서는 드론 공격으로 이탈리아인 2명이 숨졌고, 이탈리아 외교장관은 이란제 드론이라고 했지만 이란은 부인했어요.",
-    "나와의 연결: 유가가 높게 이어지면 물가와 금리가 오르기 쉬워요. 산 채권은 만기까지 들고 가는 계획을 유지하면 돼요."
+    "이란 혁명수비대는 호르무즈 해협에서 유조선 2척이 기뢰에 부딪혀 불탔다고 주장했어요.",
+    "사우디 주도 연합군은 예멘 수도의 후티 목표물을 공격했고, 후티는 제다 항과 사우디 동부 가스 시설 2곳을 공격했다고 밝혔어요.",
+    "그래도 걸프 산유국 수출이 이어져 브렌트유는 30일 아침 배럴당 약 94.9달러로, 11월 한 달 약 20% 떨어질 전망이에요. 산유국 모임 OPEC+는 29일 2027년 생산 정책에 합의하지 못했어요.",
+    "나와의 연결: 유가가 내려가면 물가·금리 부담이 줄어요. 산 채권은 만기까지 보유하는 계획을 그대로 이어가면 돼요."
    ],
-   "note": "선박 위치 기록상 이 배가 최근 이란 항구에 들르지 않았다는 보도도 있어 확인이 더 필요해요. 기뢰 충돌은 이란 측 주장이에요.",
+   "note": "기뢰 충돌은 이란 측 주장이에요. 유가는 30일 아시아 장중 값이에요.",
    "sources": [
     {
-     "title": "Antiwar.com(CENTCOM 성명 인용)",
-     "url": "https://news.antiwar.com/2026/11/29/us-bombs-chinese-owned-bulk-carrier-that-it-says-attempted-to-run-iran-blockade/"
-    },
-    {
-     "title": "Middle East Monitor",
-     "url": "https://www.middleeastmonitor.com/20261129-iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-strait-of-hormuz/"
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/?update=4215990"
     },
     {
      "title": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-killed-two-italians-kuwait-was-iranian-made-says-italys-foreign"
-    }
-   ]
-  },
-  {
-   "tag": "econ",
-   "tagLabel": "증시",
-   "breaking": false,
-   "important": true,
-   "keywords": [
-    "증안펀드",
-    "긴급회의"
-   ],
-   "title": "오늘 금융위 증안펀드 긴급회의",
-   "summary": "10조 원대 증시안정펀드의 규모와 투입 시기를 논의해요.",
-   "details": [
-    "금융위원회는 30일 5대 금융지주 회장, 산업은행, 금융감독원과 긴급 시장안정 회의를 열어요.",
-    "현재 약정액은 10조 원대이고, 최대 20조 원으로 늘리는 방안이 거론되고 있어요. 산업은행은 바로 집행할 수 있는 금액을 점검하고 있어요.",
-    "코스피는 펀드 확대 기대와 외국인 매수로 27일 4.34% 올라 4,915.68로 마감했어요.",
-    "나와의 연결: 국내 주식과 ETF가 있어 영향이 있어요. 회의 결과를 본 뒤 비중을 나눠서 조절하는 편이 좋아요."
-   ],
-   "note": "회의 결과는 아직 나오지 않았어요.",
-   "sources": [
-    {
-     "title": "디지털타임스",
-     "url": "https://www.dt.co.kr/article/12097541"
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz"
     },
     {
-     "title": "진일보",
-     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000087839"
-    },
-    {
-     "title": "KED Global",
-     "url": "https://www.kedglobal.com/korean-stock-market/newsView/ked202611270007"
+     "title": "AsiaOne(로이터 인용)",
+     "url": "https://www.asiaone.com/money/oil-heads-first-monthly-loss-five-middle-east-exports"
     }
    ]
   },
   {
    "tag": "etc",
-   "tagLabel": "유럽",
+   "tagLabel": "대만",
    "breaking": false,
-   "important": false,
+   "important": true,
    "keywords": [
-    "스페인",
-    "과반"
+    "중국",
+    "대만"
    ],
-   "title": "스페인 총선, 국민당·복스 합쳐 과반",
-   "summary": "페이호오의 국민당이 1당, 산체스의 사회노동당은 2위예요.",
+   "title": "중국 \"대만 선거로 통일 못 막아\"",
+   "summary": "민진당이 지방선거에서 크게 이기자 중국이 경고했어요.",
    "details": [
-    "29일 총선 개표 결과 국민당이 가장 많은 의석을 얻었지만 단독 과반에는 못 미쳤어요.",
-    "극우 복스와 합치면 과반선 176석을 넘는 것으로 집계됐고, 사회노동당은 약 117석이에요.",
-    "투표율은 오후 6시 기준 68.1%로 높았어요.",
-    "나와의 연결: 유럽 정치 변화는 유로화와 유럽 금리에 영향을 줄 수 있어요. 유로·유럽 금리에 관심이 있다면 연정 협상을 지켜보세요."
+    "대만 28일 지방선거에서 민진당은 차지한 시·현을 두 배로 늘렸고, 타이중을 국민당에게서 가져왔어요. 국민당은 타이베이를 지켰어요.",
+    "중국 국무원 대만사무판공실은 선거 결과가 양안 관계의 방향과 '필연적인 통일'을 바꾸지 못한다며 대만 독립과 외부 간섭에 계속 반대하겠다고 했어요.",
+    "대만 대륙위원회는 중국의 발언을 거부했어요.",
+    "나와의 연결: 외가 친척이 있는 대만의 양안 긴장이 커지면 TSM·KODEX 대만테크 같은 대만 관련 자산도 흔들릴 수 있어요."
    ],
-   "note": "매체마다 개표 시점이 달라 국민당 의석은 133~135석으로 차이가 있어요.",
    "sources": [
     {
-     "title": "TRT World",
-     "url": "https://www.trtworld.com/article/c0dcab76d299"
+     "title": "Yahoo News(Investing.com)",
+     "url": "https://www.yahoo.com/news/politics/articles/china-renews-taiwan-reunification-push-034320113.html"
     },
     {
-     "title": "Arab News",
-     "url": "https://www.arabnews.com/world/spanish-right-wins-majority-over-sanchez-in-key-vote-partial-results-3014534"
+     "title": "Outlook India",
+     "url": "https://www.outlookindia.com/international/china-taiwan-reunification-warning-2026-local-election-results-dpp-kmt-cross-strait-tensions"
     },
     {
-     "title": "Demócrata",
-     "url": "https://www.democrata.es/en/politics/with-80-78-counted-pp-and-vox-consolidate-an-absolute-majority-with-184-seats-and-the-psoe-falls-to-117/"
+     "title": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868625"
     }
    ]
   },
@@ -158,9 +213,9 @@
    "details": [
     "젤렌스키 대통령은 알자지라 인터뷰에서 외교의 문을 열기 위해 지금 전선을 기준으로 휴전할 준비가 됐다고 말했어요.",
     "그러면서 푸틴은 우크라이나에서 물러날 생각이 없다고 했어요.",
-    "주말 사이 양측은 대규모 드론 공격을 주고받았고, 러시아는 하룻밤에 우크라이나 드론 1,017대를 막았다고 주장했어요."
+    "주말 사이 러시아 공습으로 우크라이나에서 3명이 숨졌고, 러시아는 마을 하나를 점령했다고 주장했어요."
    ],
-   "note": "드론 수는 러시아 국방부 주장이에요.",
+   "note": "마을 점령은 러시아 측 주장이에요.",
    "sources": [
     {
      "title": "Kyiv Independent",
@@ -171,65 +226,8 @@
      "url": "https://www.kyivpost.com/post/91521"
     },
     {
-     "title": "Fox News",
-     "url": "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue"
-    }
-   ]
-  },
-  {
-   "tag": "etc",
-   "tagLabel": "대만",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "국민당",
-    "타이중"
-   ],
-   "title": "대만 국민당, 타이중 패배에 지도부 흔들",
-   "summary": "지방정부가 15곳에서 11곳으로 줄어 사퇴 압박이 커졌어요.",
-   "details": [
-    "국민당은 타이베이·신베이는 지켰지만 타이중, 신주, 이란 등을 잃었어요.",
-    "정리원 주석은 영국 방문을 취소했고, 부주석 등 간부들이 사의를 밝혔다고 타이베이타임스가 전했어요.",
-    "6대 직할시는 국민당과 민진당이 3곳씩 나눠 갖게 됐어요.",
-    "나와의 연결: 대만 친척들이 사는 곳의 정치 변화예요. 양안 관계에 영향이 있으면 TSM 등 대만 관련 자산도 흔들릴 수 있어요."
-   ],
-   "sources": [
-    {
-     "title": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868625"
-    },
-    {
-     "title": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868623"
-    }
-   ]
-  },
-  {
-   "tag": "econ",
-   "tagLabel": "환율",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "원화",
-    "1,337"
-   ],
-   "title": "원화 강세, 1,337원대로",
-   "summary": "외국인이 한국 주식을 사들이며 원화 가치가 올랐어요.",
-   "details": [
-    "서울경제에 따르면 27일 원/달러 환율은 1,337.9원으로 원화가 강해졌어요.",
-    "외국인 투자자의 주식 순매수가 원화 강세를 이끌었어요.",
-    "같은 날 엔/달러는 159.55엔으로 엔화 약세가 이어졌어요.",
-    "나와의 연결: 원화가 강해지면 달러 자산의 원화 환산 가치는 줄어요. 달러로 해외 결제·투자하는 계획이라면 크게 신경 쓰지 않아도 돼요."
-   ],
-   "note": "환율은 기관마다 마감 기준이 조금 달라요.",
-   "sources": [
-    {
-     "title": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/economy/2026/11/27/korean-won-strengthens-to-13379-as-foreign-investors-pour"
-    },
-    {
-     "title": "PiQ",
-     "url": "https://piqmarkets.com/story/south-korean-won-strengthens-against-dollar-as-foreign-investors-buy-local-stocks"
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/?update=4215990"
     }
    ]
   },
@@ -258,6 +256,66 @@
     {
      "title": "NBC Meet the Press",
      "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775"
+    }
+   ]
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "국제",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "두테르테",
+    "ICC"
+   ],
+   "title": "두테르테 ICC 재판, 오늘 헤이그서 시작",
+   "summary": "'마약과의 전쟁' 살해 관련 반인도 범죄 혐의예요.",
+   "details": [
+    "국제형사재판소(ICC)는 로드리고 두테르테 전 필리핀 대통령 재판을 11월 30일 시작한다고 예고했어요.",
+    "ICC는 10월 8일 두테르테가 재판을 받을 수 있는 상태라고 판단했어요.",
+    "피해자 가족들은 마약 단속 과정에서 숨진 사람들에 대한 책임을 묻고 있어요."
+   ],
+   "note": "첫 공판의 실제 진행 내용은 아직 확인하지 못했어요.",
+   "sources": [
+    {
+     "title": "ICC",
+     "url": "https://www.icc-cpi.int/news/duterte-case-trial-open-30-november-2026"
+    },
+    {
+     "title": "Manila Bulletin",
+     "url": "https://mb.com.ph/2026/05/28/icc-sets-duterte-trial-on-november-30"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/17/duterte-in-person-at-icc-for-first-time-over-war-on-drugs-killings"
+    }
+   ]
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "유럽",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "스페인",
+    "과반"
+   ],
+   "title": "스페인 총선, 국민당·복스 합쳐 과반",
+   "summary": "페이호오의 국민당이 1당, 산체스의 사회노동당은 2위예요.",
+   "details": [
+    "29일 총선 개표 결과 국민당이 가장 많은 의석을 얻었지만 단독 과반에는 못 미쳤어요.",
+    "극우 복스와 합치면 과반선 176석을 넘는 것으로 집계됐고, 사회노동당은 약 117석이에요.",
+    "나와의 연결: 유럽 정치 변화는 유로화와 유럽 금리에 영향을 줄 수 있어요. 유로·유럽 금리에 관심이 있다면 연정 협상을 지켜보세요."
+   ],
+   "note": "매체마다 개표 시점이 달라 국민당 의석은 133~135석으로 차이가 있어요.",
+   "sources": [
+    {
+     "title": "TRT World",
+     "url": "https://www.trtworld.com/article/c0dcab76d299"
+    },
+    {
+     "title": "Arab News",
+     "url": "https://www.arabnews.com/world/spanish-right-wins-majority-over-sanchez-in-key-vote-partial-results-3014534"
     }
    ]
   },
@@ -291,9 +349,9 @@
   }
  ],
  "watch": [
-  "오늘 금융위 긴급회의의 증안펀드 결론",
+  "오늘 밤 뉴욕 증시 재개와 미 국채 금리",
+  "증안펀드 증액 규모 확정 여부",
   "젠슨 황 12월 1일·3일 미 의회 출석",
-  "이번 주 미 ISM·고용지표(4일)와 12월 8~9일 연준",
-  "호르무즈 봉쇄와 유가 흐름"
+  "4일 미 고용지표와 12월 8~9일 연준"
  ]
 }
