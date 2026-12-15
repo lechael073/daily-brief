@@ -1,349 +1,361 @@
 {
- "date": "2026-12-15",
- "updatedLabel": "12/15 12:24",
- "kicker": "속보",
- "headline": "코스피 장중 3.3% 급락, 12거래일 만에 5,000선 붕괴",
- "subhead": "AI 투자 불안과 미국 반도체주 하락에 외국인이 1조 원 넘게 팔았어요.",
- "advice": "급락한 날엔 서두르지 말고, 반도체와 기술주에 쏠린 비중부터 점검한 뒤 추가 투자는 나눠서 하세요.",
- "marketsAsOf": "12/14 뉴욕·서울 마감 기준 (코스피 15일 장중은 첫 소식 참고)",
- "markets": [
-  {
-   "label": "미 10년물",
-   "value": "4.86%",
-   "change": "-0.02%p",
-   "dir": "down"
-  },
-  {
-   "label": "미 2년물",
-   "value": "4.72%",
-   "change": "-0.02%p",
-   "dir": "down"
-  },
-  {
-   "label": "미 기준금리",
-   "value": "4.00~4.25%",
-   "change": "12/9 +0.25%p",
-   "dir": "up"
-  },
-  {
-   "label": "한은 기준금리",
-   "value": "3.25%",
-   "change": "유지",
-   "dir": "flat"
-  },
-  {
-   "label": "S&P 500",
-   "value": "6,984.58",
-   "change": "-1.15%",
-   "dir": "down"
-  },
-  {
-   "label": "코스피",
-   "value": "5,131.24",
-   "change": "+1.32%",
-   "dir": "up"
-  }
- ],
- "stories": [
-  {
-   "tag": "econ",
-   "tagLabel": "속보·증시",
-   "breaking": true,
-   "important": false,
-   "keywords": [
-    "코스피",
-    "5,000선"
-   ],
-   "title": "코스피 장중 3.3% 급락, 5,000선 붕괴",
-   "summary": "외국인이 8거래일째 주식을 팔고 있어요.",
-   "details": [
-    "15일 오전 10시 58분 코스피는 전날보다 171.12포인트(3.33%) 내린 4,960.12였어요. 장중 5,000선이 깨진 건 12거래일 만이에요.",
-    "외국인은 오전에만 1조 원 넘게 팔았어요. AI 투자 불안과 전날 미국 반도체주 하락, SK하이닉스 자사주 매입이 거의 끝난 점이 이유로 꼽혀요.",
-    "오전 11시 7분 삼성전자는 약 2%, SK하이닉스는 약 4.4% 내렸어요. 원/달러 환율은 장중 1,331원대까지 올랐어요.",
-    "나와의 연결: 국내 주식과 반도체 ETF엔 부담이지만, 환율이 오르면 달러 자산의 원화 가치가 커져 충격을 조금 덜어 줘요."
-   ],
-   "sources": [
+  "date": "2026-12-15",
+  "updatedLabel": "12/15 15:59",
+  "kicker": "속보",
+  "headline": "코스피 2.4% 급락해 5,010 마감, 환율은 22원 급등",
+  "subhead": "장중 4,900선까지 밀렸고, 외국인이 2조 8천억 원어치를 팔았어요.",
+  "advice": "환율이 하루 22원 뛴 날엔 환전을 서두르지 말고, 겹친 반도체·기술주 비중부터 점검해 보세요.",
+  "marketsAsOf": "12/14 뉴욕 · 12/15 서울 마감 기준",
+  "markets": [
     {
-     "title": "톱스타뉴스",
-     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301209"
+      "label": "미 10년물",
+      "value": "4.86%",
+      "change": "-0.02%p",
+      "dir": "down"
     },
     {
-     "title": "디지털타임스",
-     "url": "https://www.dt.co.kr/article/12100666"
+      "label": "미 2년물",
+      "value": "4.72%",
+      "change": "-0.02%p",
+      "dir": "down"
     },
     {
-     "title": "아시아경제",
-     "url": "https://view.asiae.co.kr/article/2026121510434865143"
+      "label": "미 기준금리",
+      "value": "4.00~4.25%",
+      "change": "12/9 +0.25%p",
+      "dir": "up"
+    },
+    {
+      "label": "한은 기준금리",
+      "value": "3.25%",
+      "change": "유지",
+      "dir": "flat"
+    },
+    {
+      "label": "S&P 500",
+      "value": "6,984.58",
+      "change": "-1.15%",
+      "dir": "down"
+    },
+    {
+      "label": "코스피",
+      "value": "5,010.04",
+      "change": "-2.36%",
+      "dir": "down"
     }
-   ],
-   "note": "장중 숫자라 마감 때는 달라질 수 있어요."
-  },
-  {
-   "tag": "war",
-   "tagLabel": "이란전쟁",
-   "breaking": false,
-   "important": true,
-   "keywords": [
-    "쿠웨이트",
-    "유조선"
-   ],
-   "title": "이란, 쿠웨이트 미군기지 공격…유조선도 피격",
-   "summary": "이란은 기뢰로 8척 피해, 미군은 기뢰 피해가 없다고 해요.",
-   "details": [
-    "이란 혁명수비대는 14일 쿠웨이트 알리 알살렘 기지의 미군 드론 통신 시설을 공격했다고 밝혔어요. 쿠웨이트는 위험한 긴장 고조라고 비판했어요.",
-    "영국 해사기관은 오만 근처에서 유조선 1척이 공격을 받아 불이 났다고 했어요. 이란군은 하루 사이 8척이 기뢰에 부딪혔다고 주장해요.",
-    "미군은 호르무즈 해협의 국제 항로에서 기뢰에 부딪힌 배는 없다고 앞서 반박했어요.",
-    "나와의 연결: 긴장이 커지면 유가와 환율이 함께 오를 수 있어, 물가와 금리 흐름도 같이 보면 좋아요."
-   ],
-   "sources": [
+  ],
+  "stories": [
     {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+      "tag": "econ",
+      "tagLabel": "속보·증시",
+      "breaking": true,
+      "important": false,
+      "keywords": [
+        "코스피",
+        "5,010"
+      ],
+      "title": "코스피 2.4% 급락, 5,010으로 턱걸이 마감",
+      "summary": "외국인이 약 2조 8천억 원어치를 순매도했어요.",
+      "details": [
+        "15일 코스피는 121.20포인트(2.36%) 내린 5,010.04로 마감했어요. 장중에는 4,899.99까지 떨어졌다가 일부 회복했어요.",
+        "삼성전자는 2.17%, SK하이닉스는 3.02% 내렸어요. 코스닥은 0.86% 오른 740.52로 마감했어요.",
+        "전날 뉴욕증시가 1%대 하락했고, AI 투자 부담과 SK하이닉스 자사주 매입이 끝나 간다는 점이 이유로 꼽혀요.",
+        "나와의 연결: 국내 주식과 반도체 ETF엔 부담이에요. 추가 투자는 한 번에 하지 말고 나눠서 하는 편이 안전해요."
+      ],
+      "sources": [
+        {
+          "title": "아주경제",
+          "url": "https://www.ajunews.com/view/20261215154034630"
+        },
+        {
+          "title": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1179239"
+        },
+        {
+          "title": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2661215"
+        }
+      ]
     },
     {
-     "title": "Arab News (Reuters·AFP)",
-     "url": "https://www.arabnews.com/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3016381"
+      "tag": "econ",
+      "tagLabel": "속보·환율",
+      "breaking": true,
+      "important": false,
+      "keywords": [
+        "환율",
+        "1,344.4원"
+      ],
+      "title": "원/달러 환율 22.1원 급등, 1,344.4원",
+      "summary": "오후 3시 30분 기준으로, 하루 만에 약 1.7% 올랐어요.",
+      "details": [
+        "15일 오후 3시 30분 원/달러 환율은 전날 1,322.3원보다 22.1원 오른 1,344.4원이었어요.",
+        "같은 날 외국인은 코스피에서 약 2조 8천억 원어치를 순매도했어요.",
+        "나와의 연결: 달러 예금의 원화 가치는 커졌어요. 대신 지금 새로 환전하면 어제보다 비싸니 서두르지 않아도 돼요."
+      ],
+      "sources": [
+        {
+          "title": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026121515444987833"
+        },
+        {
+          "title": "SBS Biz",
+          "url": "https://biz.sbs.co.kr/article/20000352917"
+        },
+        {
+          "title": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1179239"
+        }
+      ],
+      "note": "환율이 오른 까닭을 자세히 설명한 기사는 아직 확인하지 못했어요."
     },
     {
-     "title": "ANI",
-     "url": "https://news.webindia123.com/news/Articles/World/20261214/4532454.html"
+      "tag": "econ",
+      "tagLabel": "속보·대만",
+      "breaking": true,
+      "important": false,
+      "keywords": [
+        "대만 증시",
+        "2.5%"
+      ],
+      "title": "대만 증시도 2.5% 하락, 일본도 약세",
+      "summary": "AI 관련주 매도가 아시아 전체로 번졌어요.",
+      "details": [
+        "15일 대만 가권지수는 926.11포인트(2.5%) 내린 36,102.06으로 마감했어요.",
+        "TSMC는 장중 한때 1,995대만달러까지 내려 2,000대만달러 선이 잠깐 깨졌어요.",
+        "일본 닛케이지수도 장중 1.1%쯤 내렸어요. AP는 AI 관련주를 다시 파는 움직임이 나왔다고 전했어요.",
+        "나와의 연결: 한국과 대만 반도체주는 함께 움직이기 쉬워요. 두 나라에 나눠 담아도 위험이 겹칠 수 있어요."
+      ],
+      "sources": [
+        {
+          "title": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/business/202612150007"
+        },
+        {
+          "title": "AP (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-drop-wall-street-045210977.html"
+        },
+        {
+          "title": "Invezz",
+          "url": "https://invezz.com/news/2026/12/15/why-tsmc-stock-plunging-taiwan-market-selloff"
+        }
+      ],
+      "note": "TSMC와 닛케이 숫자는 장중 값이에요."
+    },
+    {
+      "tag": "war",
+      "tagLabel": "이란전쟁",
+      "breaking": false,
+      "important": true,
+      "keywords": [
+        "이란",
+        "쿠웨이트"
+      ],
+      "title": "이란, 쿠웨이트 기지 공격 뒤 추가 보복 위협",
+      "summary": "미국 공격에 쓰이는 곳은 어디든 치겠다고 했어요.",
+      "details": [
+        "이란 혁명수비대는 14일 쿠웨이트 알리 알살렘 기지의 미군 드론 통신 시설을 공격했다고 주장했어요. 쿠웨이트군은 드론을 요격했다고 했어요.",
+        "이란 안보 책임자 레자에이는 미국과 이스라엘이 공격에 쓰는 장소는 어디든 치겠다고 했어요. 트럼프 대통령도 공세에 나설 수 있다고 말했어요.",
+        "이란은 하루 사이 유조선 8척이 기뢰에 부딪혔다고 주장해요. 미군은 국제 항로에서 기뢰 피해는 없다고 반박했어요.",
+        "나와의 연결: 브렌트유는 아직 84달러대예요. 다만 충돌이 커지면 유가와 환율이 흔들릴 수 있어요."
+      ],
+      "sources": [
+        {
+          "title": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+        },
+        {
+          "title": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639"
+        },
+        {
+          "title": "EA WorldView",
+          "url": "https://eaworldview.com/2026/12/us-war-on-iran-drones-kuwait/"
+        }
+      ],
+      "note": "유조선 8척 피해는 이란 측 주장으로, 독립적으로 확인되지 않았어요."
+    },
+    {
+      "tag": "kr",
+      "tagLabel": "한반도",
+      "breaking": false,
+      "important": true,
+      "keywords": [
+        "북한",
+        "핵 강화"
+      ],
+      "title": "북한, 연말 회의서 핵 강화 추가 조치 예고",
+      "summary": "김정은 위원장은 14일 핵무기 기지를 찾았어요.",
+      "details": [
+        "조선중앙통신은 15일 노동당 간부 김정식의 담화를 전했어요. 핵 태세를 강화할 추가 조치를 연말 전원회의에 제안하겠다는 내용이에요.",
+        "이재명 대통령이 G20에서 핵 동결 협상을 제안한 다음 날 나왔어요.",
+        "통일부 당국자는 핵 보유를 되돌릴 수 없다고 밖에 알리는 메시지로 봤어요. 일부 전문가는 7차 핵실험 가능성도 배제할 수 없다고 했어요.",
+        "나와의 연결: 한반도 긴장은 원화와 국내 증시에 부담이 될 수 있어요. 연말 회의 결과를 지켜보세요."
+      ],
+      "sources": [
+        {
+          "title": "아주경제",
+          "url": "https://ajunews.com/view/20261215150447424"
+        },
+        {
+          "title": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261215000556"
+        }
+      ],
+      "note": "핵실험 가능성은 전문가 의견이고, 확인된 계획은 아니에요."
+    },
+    {
+      "tag": "etc",
+      "tagLabel": "미중",
+      "breaking": false,
+      "important": false,
+      "keywords": [
+        "시진핑",
+        "관세 휴전"
+      ],
+      "title": "트럼프·시진핑 만찬 임박, 관세 휴전 연장 관심",
+      "summary": "관세 휴전은 1월 10일에 끝나요.",
+      "details": [
+        "두 정상은 미국 시간 15일 저녁, 마이애미 G20 정상회의가 끝난 뒤 비공개로 식사해요.",
+        "트럼프 대통령은 휴전을 연장하겠다고 했지만 중국은 아직 확인하지 않았어요. 백악관은 만찬에서 나올 발표는 없을 거라고 했어요.",
+        "시진핑 주석은 G20 첫날 보호무역주의를 경계해야 한다고 말했어요.",
+        "나와의 연결: 결과에 따라 대만 정세와 한국·미국 반도체주가 움직일 수 있어요."
+      ],
+      "sources": [
+        {
+          "title": "RFA",
+          "url": "https://www.rfa.org/english/china/2026/12/13/china-tibet-g20-trump-xi-talk/"
+        },
+        {
+          "title": "SCMP",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
+        },
+        {
+          "title": "Clash Report",
+          "url": "https://clashreport.com/world/articles/trump-xi-dinner-miami-g20-truce-if76feutbd"
+        }
+      ]
+    },
+    {
+      "tag": "war",
+      "tagLabel": "러·우",
+      "breaking": false,
+      "important": false,
+      "keywords": [
+        "포로 3,404명"
+      ],
+      "title": "러·우 포로 3,404명 교환, 15~16일 예정",
+      "summary": "양쪽이 1,702명씩 풀어 주는 전쟁 뒤 최대 규모예요.",
+      "details": [
+        "교환은 벨라루스에서 해요. 포로들은 고멜 공항에 내린 뒤 버스로 국경 검문소까지 갈 예정이에요.",
+        "이전 교환은 한 번에 1,000명을 넘지 않았어요.",
+        "두 나라는 성탄절과 새해, 정교회 성탄절에 48시간씩 세 번 휴전하기로 했어요."
+      ],
+      "sources": [
+        {
+          "title": "1news.az",
+          "url": "https://1news.az/en/news/20261215103506409-Russia-and-Ukraine-prepare-for-a-prisoner-of-war-exchange"
+        },
+        {
+          "title": "Latin Times",
+          "url": "https://www.latintimes.com/russia-ukraine-holiday-truces-prisoner-exchange-602721"
+        }
+      ],
+      "note": "교환이 실제로 시작됐는지는 아직 확인하지 못했어요."
+    },
+    {
+      "tag": "etc",
+      "tagLabel": "재난",
+      "breaking": false,
+      "important": false,
+      "keywords": [
+        "간쑤성",
+        "62명"
+      ],
+      "title": "중국 간쑤성 지진 사망 62명, 수색 마무리",
+      "summary": "14일 새벽에 났고, 120명 넘게 다쳤어요.",
+      "details": [
+        "14일 새벽 5시 13분 간쑤성 후이닝현에서 지진이 났어요. 규모는 중국 측 5.8, 미국 지질조사국 5.4예요.",
+        "간쑤성에서 60명, 닝샤에서 2명이 숨졌어요. 73명이 구조됐고, 주요 수색은 대부분 끝났어요.",
+        "대만 대륙위원회는 간쑤성에 있다고 등록한 대만인이 5명이라고 밝혔어요."
+      ],
+      "sources": [
+        {
+          "title": "Taipei Times (AP·CNA)",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869478"
+        },
+        {
+          "title": "Eastern Herald",
+          "url": "https://easternherald.com/2026/12/14/china-gansu-huining-earthquake-kills-62-rescue-largely-complete/"
+        }
+      ],
+      "note": "대만인 5명이 안전한지는 기사에 나오지 않았어요."
+    },
+    {
+      "tag": "etc",
+      "tagLabel": "베이지역",
+      "breaking": false,
+      "important": false,
+      "keywords": [
+        "샌프란시스코",
+        "총격"
+      ],
+      "title": "샌프란시스코서 비번 세관요원 총격, 1명 사망",
+      "summary": "운전 시비 중에 고등학교 직원이 숨졌어요.",
+      "details": [
+        "11일 오후 5시 반쯤 샌프란시스코 선셋 지역에서 비번이던 연방 세관국경보호국 요원이 다른 운전자에게 총을 쐈어요.",
+        "당국은 피해자가 먼저 물건으로 요원의 차를 쳤다고 설명했어요. 유족은 이 설명을 믿을 수 없다고 반박해요.",
+        "경찰은 단속 업무 중에 난 일은 아니라고 했어요. 수사는 계속되고 있어요.",
+        "나와의 연결: 친척이 사는 산호세와 같은 베이 지역 사건이에요. 산호세에서 난 일은 아니에요."
+      ],
+      "sources": [
+        {
+          "title": "ABC7 News",
+          "url": "https://abc7news.com/post/san-francisco-educator-olivia-kim-quinn-fatally-shot-us-customs-border-protection-officer-apparent-road-rage-officials/20155063/"
+        },
+        {
+          "title": "KTVU",
+          "url": "https://www.ktvu.com/news/sfusd-identifies-high-school-paraeducator-killed-customs-border-protection-officer-road-rage-inciden"
+        },
+        {
+          "title": "Mission Local",
+          "url": "https://missionlocal.org/2026/12/customs-border-protection-shooting-san-francisco-olivia-kim-quinn/"
+        }
+      ],
+      "note": "사건 경위는 양쪽 말이 달라요. 요원이 체포되거나 기소됐다는 보도는 확인하지 못했어요."
+    },
+    {
+      "tag": "kr",
+      "tagLabel": "한국",
+      "breaking": false,
+      "important": false,
+      "keywords": [
+        "이상민",
+        "징역 9년"
+      ],
+      "title": "대법, 이상민 전 장관 징역 9년 확정",
+      "summary": "12·3 계엄 내란 혐의의 첫 확정 판결이에요.",
+      "details": [
+        "대법원은 14일 이상민 전 행정안전부 장관에게 징역 9년을 확정했어요.",
+        "언론사 전기와 물을 끊으라는 지시가 내란 행위와 밀접하다고 봤어요. 실제로 끊기지 않았어도 죄가 된다고 판단했어요.",
+        "헌법재판소에서 거짓 증언을 한 혐의는 유죄, 직권남용 혐의는 무죄로 확정됐어요."
+      ],
+      "sources": [
+        {
+          "title": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612141342001/"
+        },
+        {
+          "title": "네이트 뉴스",
+          "url": "https://m.news.nate.com/view/20261214n17360"
+        }
+      ]
     }
-   ],
-   "note": "8척 피해는 이란 측 주장으로, 독립적으로 확인되지 않았어요."
-  },
-  {
-   "tag": "kr",
-   "tagLabel": "한반도",
-   "breaking": false,
-   "important": true,
-   "keywords": [
-    "북한",
-    "핵 증강"
-   ],
-   "title": "북한, 핵 증강 목표 수정 예고…일본도 표적",
-   "summary": "이달 말 당 회의에서 추가 조치를 제안할 예정이에요.",
-   "details": [
-    "북한 노동당 간부 김정식은 핵전력을 키울 추가 조치를 연말 당 회의에 제안하겠다고 했어요. 조선중앙통신이 15일 보도했어요.",
-    "일본은 스스로 영토를 중요한 표적으로 만들었다고 주장했어요. 북한은 일본의 홋카이도 고속 활공탄 배치에 반발해 왔어요.",
-    "김정은 위원장은 14일 핵무기 기지를 찾았어요. 북한은 지난주 이틀 연속 단거리 탄도미사일도 쐈어요.",
-    "나와의 연결: 한반도 긴장은 원화와 국내 증시에 부담이 될 수 있어요. 연말 당 회의 결과를 지켜보세요."
-   ],
-   "sources": [
-    {
-     "title": "Reuters (Yahoo)",
-     "url": "https://www.yahoo.com/news/articles/north-korea-revise-nuclear-buildup-221624264.html"
-    },
-    {
-     "title": "AP (ABC News)",
-     "url": "https://abcnews.com/International/wireStory/north-korea-decisive-steps-bolstering-nuclear-forces-upcoming-138925631"
-    }
-   ]
-  },
-  {
-   "tag": "econ",
-   "tagLabel": "미국증시",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "뉴욕증시",
-    "반도체지수"
-   ],
-   "title": "뉴욕증시 1%대 하락, 반도체지수 3% 급락",
-   "summary": "AI 투자 의문과 추가 금리 인상 걱정이 겹쳤어요.",
-   "details": [
-    "14일 S&P 500은 1.15% 내린 6,984.58로 마감했어요. 나스닥은 1.18%, 다우는 1.01% 내렸어요.",
-    "필라델피아 반도체지수는 3.07% 떨어졌어요. 미 10년물 금리는 4.86%로 조금 내렸어요.",
-    "연준은 9일 기준금리를 4.00~4.25%로 올렸어요. 세인트루이스 연은의 무살렘 총재는 금리를 몇 번 더 올릴 수 있다고 봤어요.",
-    "나와의 연결: 미국 기술주 ETF끼리는 담긴 종목이 겹치기 쉬워요. 하락장엔 겹친 비중부터 확인해 보세요."
-   ],
-   "sources": [
-    {
-     "title": "CEO Economy",
-     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14"
-    },
-    {
-     "title": "Babypips",
-     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14"
-    },
-    {
-     "title": "Rio Times",
-     "url": "https://www.riotimesonline.com/fed-raises-rates-january-hike-odds-68-percent/"
-    }
-   ]
-  },
-  {
-   "tag": "etc",
-   "tagLabel": "미중",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "시진핑",
-    "관세 휴전"
-   ],
-   "title": "트럼프·시진핑 만찬 임박, 관세 휴전 연장 관심",
-   "summary": "올해 네 번째 만남이고, 휴전은 1월 10일 끝나요.",
-   "details": [
-    "두 정상은 미국 시간 15일 저녁, 마이애미 G20 정상회의 뒤에 비공개로 식사해요.",
-    "미국 당국자는 관세 휴전이 연장될 거라고 봤어요. 다만 백악관은 이 만찬에서 발표는 없을 거라고 했어요.",
-    "나와의 연결: 미중 관계는 대만 정세와 반도체 수출에 영향을 줘서, 결과에 따라 한국과 미국 기술주가 움직일 수 있어요."
-   ],
-   "sources": [
-    {
-     "title": "Bloomberg (Spokesman-Review)",
-     "url": "https://www.spokesman.com/stories/2026/dec/12/trump-and-xi-to-dine-after-g20-as-us-officials-dow/"
-    },
-    {
-     "title": "Fox News",
-     "url": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled"
-    }
-   ]
-  },
-  {
-   "tag": "war",
-   "tagLabel": "대만",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "대만",
-    "드론 2,299세트"
-   ],
-   "title": "대만, 드론 2,299세트에 322억 대만달러 투입",
-   "summary": "예산의 80% 이상이 공격용 드론이에요.",
-   "details": [
-    "대만 국방부가 14일 드론 5종류를 사는 입찰을 공고했어요. 모두 321억 9천만 대만달러(약 9억 7,400만 달러) 규모예요.",
-    "자폭 드론과 폭탄을 싣는 드론, 해안 감시 드론이 들어가요. 입찰은 1월 15일에 열려요.",
-    "나와의 연결: 대만이 방어력을 키우는 흐름이에요. 당장 충돌이 커졌다는 뜻은 아니에요."
-   ],
-   "sources": [
-    {
-     "title": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869476"
-    },
-    {
-     "title": "Taipei Times (12/14)",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869455"
-    }
-   ]
-  },
-  {
-   "tag": "war",
-   "tagLabel": "러·우",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "휴전",
-    "3,404명"
-   ],
-   "title": "러·우 연휴 휴전 3번, 포로 3,404명 교환 예정",
-   "summary": "성탄절과 새해, 정교회 성탄절에 48시간씩 멈춰요.",
-   "details": [
-    "휴전 기간은 12월 24~26일, 12월 31일~1월 2일, 1월 6~8일이에요. 러시아 국방부도 세 번 모두 확인했다고 보도됐어요.",
-    "양쪽에서 1,702명씩 풀어 주는 포로 교환은 15~16일 벨라루스에서 할 예정이에요.",
-    "휴전을 감시할 장치는 공개되지 않았고, 영토와 안전보장 문제도 남아 있어요."
-   ],
-   "sources": [
-    {
-     "title": "Latin Times",
-     "url": "https://www.latintimes.com/russia-ukraine-holiday-truces-prisoner-exchange-602721"
-    },
-    {
-     "title": "WLOS",
-     "url": "https://wlos.com/news/nation-world/president-donald-trump-says-russia-putin-agreed-to-3rd-ukraine-holiday-ceasefire-for-traditional-christmas-new-years-orthodox-g20-summit-florida-ukraine-zelenskyy-prisoner-exchange-soldiers"
-    }
-   ],
-   "note": "포로 교환이 실제로 시작됐는지는 아직 확인하지 못했어요."
-  },
-  {
-   "tag": "etc",
-   "tagLabel": "재난",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "간쑤성",
-    "62명"
-   ],
-   "title": "중국 간쑤성 지진 사망 62명, 주요 수색 마무리",
-   "summary": "120명 넘게 다쳤고, 73명이 구조됐어요.",
-   "details": [
-    "14일 새벽 5시 13분 간쑤성 후이닝현에서 지진이 났어요. 규모는 중국 측 5.8, 미국 지질조사국 5.4예요.",
-    "간쑤성에서 60명, 닝샤에서 2명이 숨졌어요. 당국은 저녁에 주요 수색이 대부분 끝났다고 했어요.",
-    "대만 대륙위원회는 간쑤성에 있다고 등록한 대만인이 5명이라고 밝혔어요."
-   ],
-   "sources": [
-    {
-     "title": "Taipei Times (AP·CNA)",
-     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869478"
-    },
-    {
-     "title": "Eastern Herald",
-     "url": "https://easternherald.com/2026/12/14/china-gansu-huining-earthquake-kills-62-rescue-largely-complete/"
-    }
-   ],
-   "note": "대만인 5명이 안전한지는 기사에 나오지 않았어요."
-  },
-  {
-   "tag": "kr",
-   "tagLabel": "한국",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "이상민",
-    "징역 9년"
-   ],
-   "title": "대법, 이상민 전 장관 징역 9년 확정",
-   "summary": "12·3 계엄 내란 혐의의 첫 확정 판결이에요.",
-   "details": [
-    "대법원은 14일 이상민 전 행정안전부 장관에게 징역 9년을 확정했어요.",
-    "언론사 전기와 물을 끊으라는 지시가 내란 행위와 밀접하다고 봤어요. 실제로 끊기지 않았어도 죄가 된다고 판단했어요.",
-    "헌법재판소에서 거짓 증언을 한 혐의도 유죄, 직권남용 혐의는 무죄로 확정됐어요."
-   ],
-   "sources": [
-    {
-     "title": "경향신문",
-     "url": "https://www.khan.co.kr/article/202612141342001/"
-    },
-    {
-     "title": "네이트 뉴스",
-     "url": "https://m.news.nate.com/view/20261214n17360"
-    }
-   ]
-  },
-  {
-   "tag": "etc",
-   "tagLabel": "사건",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "세르비아",
-    "14명 사망"
-   ],
-   "title": "세르비아 폭약공장 폭발, 14명 사망·1,700명 부상",
-   "summary": "사고인지 일부러 한 일인지 조사 중이에요.",
-   "details": [
-    "12일 베오그라드 근처 바리치의 프르바 이스크라 폭약공장에서 폭발이 났어요.",
-    "지금까지 14명이 숨지고 1,700명 넘게 다쳤어요. 세르비아는 사흘간 애도 기간을 정했어요.",
-    "당국은 누군가 일부러 일으켰을 가능성도 배제하지 않았어요."
-   ],
-   "sources": [
-    {
-     "title": "SBS Australia",
-     "url": "https://www.sbs.com.au/news/article/serbia-explosives-factory-blast-baric-belgrade-prva-iskra-mourning/xgwnd5xv7"
-    },
-    {
-     "title": "Latin Times",
-     "url": "https://www.latintimes.com/serbia-explosives-plant-blasts-death-toll-602687"
-    },
-    {
-     "title": "NewsLantern",
-     "url": "https://newslantern.com/archive/2026-12-14"
-    }
-   ]
-  }
- ],
- "watch": [
-  "오늘 오후 3시 30분 코스피 마감: 5,000선을 되찾을지",
-  "트럼프·시진핑 만찬(한국 시간 16일 오전): 관세 휴전 연장",
-  "15~16일 러·우 포로 교환이 실제로 이뤄질지",
-  "북한 연말 당 회의에서 나올 핵 관련 결정"
- ]
+  ],
+  "watch": [
+    "트럼프·시진핑 만찬(한국 시간 16일 오전): 관세 휴전 연장",
+    "오늘 밤 미국 11월 생산자물가, 16일 소매판매 발표",
+    "18일 일본은행 금리 결정: 1.50%로 올릴지",
+    "17일 마이크론 실적: 반도체주 분위기를 가를 변수"
+  ]
 }
