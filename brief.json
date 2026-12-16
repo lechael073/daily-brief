@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
- "updatedLabel": "12/16 16:01",
- "kicker": "오늘의 한 줄",
- "headline": "코스피 장중 급락 딛고 5,039로 반등, 환율은 1,350원",
- "subhead": "중국은 트럼프가 칩 수출을 늘릴 뜻을 밝혔다고 전했어요.",
- "advice": "환율이 1,350원까지 올랐으니 추가 환전은 나눠서 하고, 커진 달러 비중부터 점검해 보세요.",
+ "updatedLabel": "12/16 18:58",
+ "kicker": "속보",
+ "headline": "북한, 서해로 탄도미사일 여러 발 발사… 엿새 만에 또",
+ "subhead": "19일 한미 정상회담을 사흘 앞두고 쐈어요.",
+ "advice": "북한 발사로 환율이 출렁일 수 있으니 추가 환전은 나눠서 하고, 한국 주식 비중을 점검해 보세요.",
  "marketsAsOf": "12/15 뉴욕 · 12/16 서울 마감 기준",
  "markets": [
   {
@@ -45,6 +45,43 @@
   }
  ],
  "stories": [
+  {
+   "breaking": true,
+   "important": true,
+   "tag": "kr",
+   "tagLabel": "속보·북한",
+   "title": "북한, 서해로 탄도미사일 여러 발 발사",
+   "keywords": [
+    "북한",
+    "탄도미사일"
+   ],
+   "summary": "오늘 오후 4시 20분쯤 평북 정주에서 쐈어요.",
+   "details": [
+    "합동참모본부는 북한이 서해 쪽으로 근거리 탄도미사일을 포함해 여러 발을 쐈다고 밝혔어요. 10일 발사 뒤 엿새 만이에요.",
+    "군은 감시를 강화했고, 미국·일본과 정보를 나누며 대비하고 있다고 했어요.",
+    "북한은 어제 핵무력 강화 계획을 고치겠다고 예고했어요. 이번 발사는 19일 한미 정상회담을 앞두고 나왔어요.",
+    "나와의 연결: 한국의 안보 소식이라 내일 아침 환율과 코스피가 어떻게 움직이는지 확인해 볼 만해요."
+   ],
+   "note": "정확한 발수와 비행거리는 아직 공개되지 않았어요. 로이터는 단거리, 국내 매체는 근거리 탄도미사일이라고 전했어요.",
+   "sources": [
+    {
+     "title": "Reuters (Yahoo)",
+     "url": "https://uk.news.yahoo.com/north-korea-fires-short-range-091802928.html"
+    },
+    {
+     "title": "연합뉴스 영문 (K-VIBE)",
+     "url": "https://korean-vibe.com/article/179574144724841"
+    },
+    {
+     "title": "노컷뉴스",
+     "url": "https://www.nocutnews.co.kr/news/6622994"
+    },
+    {
+     "title": "Al Jazeera (핵 계획)",
+     "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
+    }
+   ]
+  },
   {
    "tag": "econ",
    "tagLabel": "증시",
@@ -238,38 +275,6 @@
    ]
   },
   {
-   "tag": "kr",
-   "tagLabel": "북한",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "북한",
-    "핵무력"
-   ],
-   "title": "북한, 이달 말 핵무력 강화 계획 예고",
-   "summary": "김정은 위원장은 핵무기 기지를 찾았어요.",
-   "details": [
-    "북한 매체는 김정은 위원장이 14일 핵무기 기지를 방문했다고 전했어요.",
-    "북한은 15일 담화에서 핵무력 강화 계획의 일부를 고치겠다고 했어요. 자세한 내용은 연말 전원회의에서 나올 것으로 보여요.",
-    "담화에서는 일본 홋카이도를 중요한 표적으로 꼽았어요.",
-    "나와의 연결: 한미 정상회담에서도 한반도 문제가 다뤄질 예정이라 이번 주 발언을 지켜볼 만해요."
-   ],
-   "sources": [
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
-    },
-    {
-     "title": "경향신문",
-     "url": "https://www.khan.co.kr/article/202612151616011/"
-    },
-    {
-     "title": "파이낸셜뉴스",
-     "url": "https://www.fnnews.com/news/202612150721265951"
-    }
-   ]
-  },
-  {
    "tag": "etc",
    "tagLabel": "건강",
    "breaking": false,
@@ -364,6 +369,7 @@
   }
  ],
  "watch": [
+  "북한 미사일에 대한 군의 추가 분석과 내일 아침 환율·코스피",
   "트럼프·시진핑 만찬에 대한 백악관 설명과 무역 휴전 연장 여부",
   "오늘 밤 미국 11월 소매판매와 뉴욕증시",
   "18일 일본은행 금리 결정과 엔화 움직임",
