@@ -1,22 +1,22 @@
 {
- "date": "2026-12-17",
- "updatedLabel": "12/17 22:25",
+ "date": "2026-12-18",
+ "updatedLabel": "12/18 07:05",
  "kicker": "속보",
- "headline": "후티, 사우디 동부에 미사일… 영국은 금리 깜짝 동결",
- "subhead": "국고채 10년물 금리는 3.645%로 올랐고, 내일은 일본이 금리를 정해요.",
- "advice": "국고채 장기 금리가 다시 올랐으니, 장기채는 서두르지 말고 나눠 모으며 만기 보유 계획을 지키는 편이 좋아요.",
- "marketsAsOf": "12/16 뉴욕 · 12/17 서울 마감 기준",
+ "headline": "뉴욕증시 폭등, S&P 3.2%↑… 유조선 공격에 유가도 급등",
+ "subhead": "미 10년물 금리는 5% 코앞이고, 오늘 낮에는 일본이 금리를 정해요.",
+ "advice": "하루 급등을 따라 사기보다, 반도체·빅테크를 합친 비중이 스스로 정한 한도 안인지 먼저 확인해 보세요.",
+ "marketsAsOf": "12/17 뉴욕 · 12/17 서울 마감 기준 (미 국채는 장 마감 무렵 값)",
  "markets": [
   {
    "label": "미 10년물",
-   "value": "4.90%",
-   "change": "+0.06%p",
+   "value": "4.99%",
+   "change": "+0.09%p",
    "dir": "up"
   },
   {
    "label": "미 2년물",
-   "value": "4.71%",
-   "change": "+0.02%p",
+   "value": "4.82%",
+   "change": "+0.10%p",
    "dir": "up"
   },
   {
@@ -33,8 +33,8 @@
   },
   {
    "label": "S&P 500",
-   "value": "6,974.08",
-   "change": "+1.17%",
+   "value": "7,196.60",
+   "change": "+3.19%",
    "dir": "up"
   },
   {
@@ -46,73 +46,74 @@
  ],
  "stories": [
   {
+   "tag": "econ",
+   "tagLabel": "속보·증시",
+   "breaking": true,
+   "important": false,
+   "keywords": [
+    "뉴욕증시",
+    "4.14%"
+   ],
+   "title": "뉴욕증시 폭등, 나스닥 4.14% 올라",
+   "summary": "엔비디아가 11.75% 뛰며 이끌었어요.",
+   "details": [
+    "S&P 500은 3.19% 오른 7,196.60, 나스닥은 4.14% 오른 24,420.18, 다우는 2.21% 오른 48,973.79에 마쳤어요. 반도체 지수는 8.65% 뛰었어요.",
+    "트럼프 대통령이 최첨단이 아닌 칩은 중국에 팔 수 있다는 뜻을 밝힌 것이 힘이 됐어요. 애플과 마이크론의 계약 확대 소식도 도움이 됐어요.",
+    "장이 끝난 뒤 마이크론은 예상보다 좋은 실적을 냈어요. 그런데도 시간외 거래에서 주가는 5% 넘게 내렸어요.",
+    "나와의 연결: 오늘 한국 반도체주는 뉴욕의 급등과 마이크론의 하락이 엇갈려 크게 흔들릴 수 있어요."
+   ],
+   "sources": [
+    {
+     "title": "서울신문",
+     "url": "https://seoul.co.kr/news/economy/2026/12/18/20261218500007"
+    },
+    {
+     "title": "JBizNews",
+     "url": "https://jbiznews.com/dow-jumps-1057-points-as-nasdaq-surges-on-chip-rally/"
+    },
+    {
+     "title": "Benzinga",
+     "url": "https://benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day"
+    }
+   ],
+   "note": "시간외 주가는 마감 직후 값이라 그 뒤에 달라졌을 수 있어요."
+  },
+  {
    "tag": "war",
    "tagLabel": "속보·이란",
    "breaking": true,
    "important": false,
    "keywords": [
-    "후티",
-    "사우디 동부"
+    "유조선",
+    "8척"
    ],
-   "title": "후티 미사일, 사우디 동부 유전지대 겨냥",
-   "summary": "사우디는 미사일 2발을 모두 막았다고 해요.",
+   "title": "유조선 하루 8척 피격, 전쟁 후 최다",
+   "summary": "브렌트유는 89달러대로 올랐어요.",
    "details": [
-    "사우디 주도 연합군은 오늘 후티가 사우디 동부로 쏜 탄도미사일 2발을 요격했다고 밝혔어요. 사우디 동부는 석유 시설이 몰려 있는 곳이에요. 어제는 남부 지잔의 발전소가 공격받아 일부 지역의 전기가 끊겼어요.",
-    "예멘 타이즈 주변에서는 정부군과 후티가 여러 곳에서 싸우고 있어요. 정부군은 몇 시간 동안 후티 254명을 무력화했다고 주장했어요.",
-    "이란 대통령은 미국과 대화할 수 있지만 굴복하지는 않겠다고 했어요. 이란군 관계자는 해상 봉쇄가 이어지면 미국 배를 먼저 공격할 수 있다고 경고했어요.",
-    "나와의 연결: 중동 기름 시설이 위험해지면 한국의 기름값과 물가에 바로 부담이 돼요."
+    "알자지라와 로이터에 따르면 24시간 동안 유조선이 적어도 8척 공격받았어요. 이란 전쟁이 시작된 뒤 하루 기준으로 가장 많아요.",
+    "아랍에미리트 푸자이라 항구에서는 드론이 유조선 3척을 맞혔어요. 이라크 바스라 근처에서도 2척이 드론에 맞았어요.",
+    "브렌트유는 4%쯤 올라 89달러대, 서부텍사스유는 81달러대가 됐어요. 이틀 연속 큰 상승이에요.",
+    "나와의 연결: 한국은 중동 기름을 많이 써서, 이런 상황이 길어지면 기름값과 물가가 오를 수 있어요."
    ],
    "sources": [
     {
      "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia"
-    },
-    {
-     "title": "AsiaOne",
-     "url": "https://www.asiaone.com/asia/saudi-arabia-intercepts-2-ballistic-missiles-fired-houthi-rebels-and-other-middle-east-news"
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
     },
     {
      "title": "Gulf News",
-     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+     "url": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-drone-attacks-hit-tankers-off-iraq-1.500786798"
+    },
+    {
+     "title": "ABC 호주 (유가)",
+     "url": "https://abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+    },
+    {
+     "title": "JBizNews (유가)",
+     "url": "https://jbiznews.com/dow-jumps-1057-points-as-nasdaq-surges-on-chip-rally/"
     }
    ],
-   "note": "254명은 예멘 정부군의 주장이고, 독립적으로 확인되지 않았어요."
-  },
-  {
-   "tag": "war",
-   "tagLabel": "속보·홍해",
-   "breaking": true,
-   "important": false,
-   "keywords": [
-    "유조선 실종자"
-   ],
-   "title": "침몰 유조선 실종자 4명? 7명? 엇갈려",
-   "summary": "브렌트유는 오늘 87달러대로 더 올랐어요.",
-   "details": [
-    "지부티 앞바다에서 발사체에 맞아 가라앉은 유조선 릴락호의 실종자 수가 다르게 나오고 있어요. 구조된 사람은 19명으로 같아요.",
-    "해양보안업체는 선원 23명 중 4명이 실종됐다고 했어요. 지부티 정부는 경비 인력까지 26명이 타고 있었고 7명이 실종됐다고 밝혔어요.",
-    "브렌트유는 어제 3.6% 올라 86.18달러에 마쳤고, 오늘 오후 한때 87.57달러까지 올랐어요.",
-    "나와의 연결: 유가가 계속 오르면 각 나라가 금리를 내리기 더 어려워져요."
-   ],
-   "sources": [
-    {
-     "title": "AsiaOne",
-     "url": "https://www.asiaone.com/asia/saudi-arabia-intercepts-2-ballistic-missiles-fired-houthi-rebels-and-other-middle-east-news"
-    },
-    {
-     "title": "Gulf News (AFP)",
-     "url": "https://gulfnews.com/world/mena/four-crew-missing-after-tanker-sinks-off-djibouti-in-likely-houthi-attack-1.500786608"
-    },
-    {
-     "title": "Invezz (유가)",
-     "url": "https://invezz.com/news/2026/12/17/nasdaq-100-futures-jump-460-points-5-things-to-know-before-wall-street-opens/"
-    },
-    {
-     "title": "Investrade (유가)",
-     "url": "https://investrade.com/market-review-december-16-2026/"
-    }
-   ],
-   "note": "후티의 공격으로 의심되지만 누가 했는지는 확정되지 않았어요."
+   "note": "해양보안 소식통은 이란을 지목했지만 이란은 답하지 않았어요. 이라크군은 바스라 드론의 정체를 모른다고 했어요."
   },
   {
    "tag": "econ",
@@ -120,224 +121,94 @@
    "breaking": false,
    "important": true,
    "keywords": [
-    "영국",
-    "깜짝 동결"
+    "2.75%",
+    "일본"
    ],
-   "title": "영국 금리 4% 깜짝 동결, 5대 4로 갈려",
-   "summary": "유럽은 인상이 예상되고, 일본은 내일 정해요.",
+   "title": "유럽 금리 2.75%로 인상, 오늘은 일본 차례",
+   "summary": "일본은 1.50%로 올릴 것으로 예상돼요.",
    "details": [
-    "영국은행이 오늘 밤 기준금리를 4.00%로 그대로 뒀어요. 9명 중 4명은 4.25%로 올리자고 했어요. 올릴 것이라는 예상이 많아서 파운드는 달러 대비 0.2%쯤 내렸어요.",
-    "영국은행은 에너지 값 충격이 다른 물가로 번진 증거가 적다고 봤어요. 하지만 이르면 2월에 올릴 수도 있다고 했어요.",
-    "유럽중앙은행은 밤 10시 15분에 발표할 예정이었어요. 2.50%에서 2.75%로 올릴 것이라는 예상이 압도적이에요. 일본은행은 내일 1.25%에서 1.50%로 올릴 것으로 예상돼요.",
-    "나와의 연결: 내일 일본 결정에 따라 엔화와 원/달러 환율이 함께 움직일 수 있어요."
+    "유럽중앙은행이 예금금리를 2.50%에서 2.75%로 올렸어요. 올해 세 번째 인상이에요. 이번이 마지막이라는 전망과 3월에 또 올린다는 전망이 갈려요.",
+    "일본은행은 오늘 오전 11시 30분 이후에 결과를 발표해요. 로이터 조사에서 경제학자 70명 모두 1.25%에서 1.50%로 올릴 것으로 봤어요. 총재 회견은 오후 3시 30분이에요.",
+    "미국 10년물 금리는 4.99%까지 올라 5%에 바짝 다가섰어요. 주식이 오르고 유가도 뛰면서 안전한 국채를 찾는 사람이 줄었어요.",
+    "나와의 연결: 미국 금리가 오르면 달러 예금 이자에는 좋지만, 이미 가진 장기채 값은 내려요."
    ],
    "sources": [
     {
-     "title": "Investing.com (Reuters)",
-     "url": "https://ca.investing.com/news/economy-news/bank-of-england-surprises-with-decision-to-leave-rates-on-hold-5018770"
+     "title": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"
     },
     {
-     "title": "StockAnalysis",
-     "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     "title": "News4JAX (AP)",
+     "url": "https://www.news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/"
     },
     {
-     "title": "IUX24 (파운드)",
-     "url": "https://www.iux24.com/news/sterling-falls-as-bank-of-england-unexpectedly-holds-rates-at-4-percent-20261217/"
+     "title": "Newsquawk (일본)",
+     "url": "https://www.newsquawk.com/headlines/preview-boj-rate-decision-scheduled-for-friday-18th-december-2026-anytime-after-0230gmt2130est"
     },
     {
-     "title": "FXStreet (유럽)",
-     "url": "https://www.fxstreet.com/news/euro-climbs-against-british-pound-after-surprise-boe-hold-ecb-decision-looms-202612171234"
+     "title": "Trading Economics (미 국채)",
+     "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     }
    ],
-   "note": "이 글을 쓸 때까지 유럽중앙은행의 결과는 확인하지 못했어요. 유럽과 일본 숫자는 예상이에요."
-  },
-  {
-   "tag": "etc",
-   "tagLabel": "대만",
-   "breaking": false,
-   "important": true,
-   "keywords": [
-    "대만",
-    "무기 지원"
-   ],
-   "title": "미 의회, 대만 무기 지원 빨라지는 법 통과",
-   "summary": "이제 트럼프 대통령의 서명만 남았어요.",
-   "details": [
-    "미국 하원이 현지 시간 16일 ‘포큐파인 법안’을 통과시켰어요. 상원은 지난해 12월에 이미 통과시켰어요.",
-    "대만에 무기를 팔 때 의회가 검토하는 기간을 15일로 줄여요. 대만은 일본·한국·이스라엘과 비슷한 대우를 받게 돼요.",
-    "다른 나라가 가진 미국산 무기를 대만에 넘기는 절차도 쉬워져요. 한국도 빠른 승인을 검토할 나라에 들어 있어요.",
-    "나와의 연결: 친척이 사는 대만의 안보와 관련된 법이에요. 중국이 어떻게 반응하는지 지켜볼 필요가 있어요."
-   ],
-   "sources": [
-    {
-     "title": "Focus Taiwan",
-     "url": "https://focustaiwan.tw/politics/202612170012"
-    },
-    {
-     "title": "자유시보",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5675232"
-    },
-    {
-     "title": "리케츠 상원의원실",
-     "url": "https://www.ricketts.senate.gov/news/press-releases/ricketts-applauds-house-passage-of-his-porcupine-act/"
-    }
-   ],
-   "note": "트럼프 대통령이 서명할지는 아직 확인되지 않았어요."
-  },
-  {
-   "tag": "econ",
-   "tagLabel": "증시·채권",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "대만 증시",
-    "국고채 금리"
-   ],
-   "title": "코스피·대만 증시 급등, 국고채 금리도 반등",
-   "summary": "코스피 2.26%, 대만 3.80% 올랐어요.",
-   "details": [
-    "코스피는 5,153.66, 대만 가권지수는 38,267.23에 마쳤어요. 미국 반도체주가 크게 오른 덕분이에요. TSMC는 3.47%, SK하이닉스는 4.08% 올랐어요.",
-    "국고채 10년물 금리는 0.072%p 오른 3.645%로 2주 만에 처음 올랐어요. 3년물은 3.510%, 30년물은 3.863%예요. 금리가 오르면 이미 나온 채권 값은 내려요.",
-    "원/달러 환율은 5.2원 내린 1,344.8원에 주간 거래를 마쳤어요.",
-    "내일 새벽에는 미국 반도체 회사 마이크론이 실적을 발표해요.",
-    "나와의 연결: 장기채는 금리 변화에 값이 크게 움직여요. 만기까지 들고 갈 돈인지 점검해 보세요."
-   ],
-   "sources": [
-    {
-     "title": "이투데이 (채권)",
-     "url": "https://www.etoday.co.kr/news/view/2662383"
-    },
-    {
-     "title": "뉴스핌 (코스피)",
-     "url": "https://member.newspim.com/news/view/20261217001107"
-    },
-    {
-     "title": "연합신문망 (대만)",
-     "url": "https://udn.com/news/story/7251/9946081"
-    },
-    {
-     "title": "뉴스1 (환율)",
-     "url": "https://www.news1.kr/finance/market-exr/6390544"
-    }
-   ]
+   "note": "일본 금리는 아직 발표 전이라 예상이에요."
   },
   {
    "tag": "kr",
    "tagLabel": "한반도",
    "breaking": false,
-   "important": false,
+   "important": true,
    "keywords": [
-    "전작권"
+    "한미 정상",
+    "마러라고"
    ],
-   "title": "전작권 전환 목표연도, 내년 초로 미뤄져",
-   "summary": "19일 한미 정상회담이 다음 고비예요.",
+   "title": "한미 정상, 내일 아침 마러라고서 만나",
+   "summary": "핵추진 잠수함과 관세가 핵심 의제예요.",
    "details": [
-    "한미 국방장관이 미국 국방부에서 만났지만 전작권을 언제 넘겨받을지는 정하지 못했어요. 전작권은 전쟁이 났을 때 군대를 지휘하는 권한이에요.",
-    "두 나라는 내년 초 미국에서 열리는 안보협의회에서 목표연도 논의가 진전되기를 기대한다고 발표했어요. 이 발표문은 회담이 끝나고 약 18시간 뒤에 나왔어요.",
-    "이재명 대통령과 트럼프 대통령은 한국 시간 19일 플로리다 마러라고에서 만나요. 핵추진 잠수함, 우라늄 농축, 관세, 조선 협력이 주요 의제예요.",
-    "나와의 연결: 관세와 대미 투자 이야기는 환율과 한국 수출주에 영향을 줄 수 있어요."
+    "이재명 대통령과 트럼프 대통령이 미국 시간 18일 오후, 한국 시간으로는 19일 아침에 플로리다에서 만나요.",
+    "핵추진 잠수함, 우라늄 농축, 전작권, 조선 협력, 대미 투자가 의제로 꼽혀요. 청와대는 잠수함 실무협상이 내년 초쯤 다시 열릴 것으로 기대해요.",
+    "미국이 한국산 관세를 15%에서 25%로 올릴 수 있다는 걱정도 있어요. 북한은 회담을 앞둔 16일에 서해로 탄도미사일을 쐈어요.",
+    "나와의 연결: 관세와 투자 협의 결과는 원/달러 환율과 한국 수출주에 영향을 줄 수 있어요."
    ],
    "sources": [
     {
-     "title": "뉴스핌",
-     "url": "https://newspim.com/news/view/20261217000761"
+     "title": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612161828563542"
     },
     {
-     "title": "내외일보",
-     "url": "https://www.naewoeilbo.com/news/articleView.html?idxno=2479116"
+     "title": "서울신문 사설",
+     "url": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/17/20261217027008"
     },
     {
-     "title": "서울신문",
-     "url": "https://seoul.co.kr/news/politics/diplomacy/2026/12/17/20261217001005"
+     "title": "한국경제 (북한)",
+     "url": "https://www.hankyung.com/article/2026121648467"
     }
-   ]
+   ],
+   "note": "정확한 회담 시각은 확인하지 못했어요. 25% 관세는 결정된 것이 아니에요."
   },
   {
    "tag": "etc",
-   "tagLabel": "한국",
+   "tagLabel": "대만",
    "breaking": false,
    "important": false,
    "keywords": [
-    "헌재",
-    "탄핵심판"
+    "대만",
+    "샤먼 새 공항"
    ],
-   "title": "헌재, 대법원장 탄핵심판 21일부터 논의",
-   "summary": "오늘 첫 회의에서는 다루지 않았어요.",
+   "title": "대만 코앞 샤먼 새 공항, 1월 21일 개항",
+   "summary": "양쪽이 비행 안전에 1차로 합의했어요.",
    "details": [
-    "헌법재판소가 오늘 조희대 대법원장 탄핵 사건을 맡은 뒤 처음으로 재판관 전체 회의를 열었어요. 약 8시간 동안 했지만 탄핵 사건은 논의하지 않았어요.",
-    "김형두 재판관은 21일 월요일에 다룰 것 같다고 말했어요. 첫 준비 재판은 29일 오후 3시에 열려요.",
-    "조 대법원장 쪽은 국회가 탄핵 권한을 함부로 썼는지 따지겠다고 해요. 재판관을 바꿔 달라는 신청도 검토하고 있어요."
+    "중국이 대만 진먼섬에서 약 3km 떨어진 곳에 지은 샤먼 샹안 공항을 1월 21일에 열어요. 지금 쓰는 샤먼 공항은 문을 닫아요.",
+    "대만 항공 당국은 진먼 공항의 비행이 위험해지지 않도록 중국과 1차 합의를 했다고 밝혔어요. 세부 내용은 계속 협의하고 있어요.",
+    "중국은 진먼과 샤먼을 잇는 다리도 이야기해요. 하지만 대만 정부는 안보를 이유로 그런 계획이 없다고 했어요.",
+    "나와의 연결: 친척이 사는 대만과 중국 사이에 오랜만에 나온 실무 합의라, 긴장을 줄이는 데 도움이 될지 볼 만해요."
    ],
    "sources": [
     {
-     "title": "뉴스1",
-     "url": "https://www.news1.kr/society/court-prosecution/6390846"
-    },
-    {
-     "title": "경향신문",
-     "url": "https://www.khan.co.kr/article/202612171719001/"
-    }
-   ]
-  },
-  {
-   "tag": "war",
-   "tagLabel": "우크라",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "우크라이나",
-    "12명"
-   ],
-   "title": "러시아 공습에 우크라이나서 12명 숨져",
-   "summary": "7개 지역에서 전기가 끊겼어요.",
-   "details": [
-    "지난 하루 동안 러시아의 공격으로 우크라이나에서 12명이 숨지고 최소 73명이 다쳤어요. 자포리자와 하르키우의 피해가 컸고, 숨진 사람 중에는 어린이도 있어요.",
-    "러시아는 밤사이 드론 152대를 날렸어요. 우크라이나는 105대를 막았다고 했어요. 에너지 시설이 공격받아 7개 지역이 정전됐어요.",
-    "우크라이나도 러시아 랴잔을 드론으로 공격해 5명이 다쳤어요.",
-    "러시아는 트럼프·푸틴 대통령과 셋이 온라인으로 회담하자는 젤렌스키 대통령의 제안을 거절했어요."
-   ],
-   "sources": [
-    {
-     "title": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-12-injure-73-across-ukraine-over-past-day-as-moscow-continues-targeting-energy-sector/"
-    },
-    {
-     "title": "Kathmandu Post (Reuters)",
-     "url": "https://kathmandupost.com/world/2026/12/17/eight-killed-dozens-wounded-in-russian-strikes-on-ukraine-s-zaporizhzhia-kharkiv"
-    },
-    {
-     "title": "Yahoo (Euronews)",
-     "url": "https://sg.news.yahoo.com/russia-hits-zaporizhzhia-kharkiv-ukraine-095453178.html"
-    }
-   ]
-  },
-  {
-   "tag": "etc",
-   "tagLabel": "사건",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "인도 탄광",
-    "33명"
-   ],
-   "title": "인도 탄광 폭발 33명 사망, 수십 명 갇혀",
-   "summary": "독한 가스 때문에 구조가 늦어지고 있어요.",
-   "details": [
-    "인도 동부 서벵골주의 탄광에서 지난 일요일 폭발이 일어났어요. 오늘 시신 15구를 더 찾아 사망자가 33명으로 늘었어요.",
-    "아직 수십 명이 안에 갇혀 있어요. 일부 구역의 일산화탄소는 허용 기준의 40배가 넘어요.",
-    "구조대원들은 생존 가능성이 낮다고 로이터에 말했어요. 남은 사람이 모두 숨졌다면 1995년 이후 인도 최악의 탄광 사고가 될 수 있어요."
-   ],
-   "sources": [
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
-    },
-    {
-     "title": "Business Recorder (Reuters)",
-     "url": "https://www.brecorder.com/news/40454064/india-coal-mine-blast-toll-rises-to-33-dozens-trapped"
+     "title": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869606"
     }
    ],
-   "note": "갇힌 사람 수는 매체와 발표마다 조금 달라요."
+   "note": "1차 합의 내용은 매체 한 곳에서만 확인했어요."
   },
   {
    "tag": "etc",
@@ -346,32 +217,143 @@
    "important": false,
    "keywords": [
     "엡스타인",
-    "재표결"
+    "거부권 무효"
    ],
-   "title": "엡스타인 문서법, 오늘 밤 하원서 재표결",
-   "summary": "3분의 2가 찬성하면 거부권을 뒤집어요.",
+   "title": "엡스타인 문서법 확정, 트럼프 거부권 무효",
+   "summary": "하원 415대 5, 상원 98대 1이었어요.",
    "details": [
-    "미국 하원은 트럼프 대통령이 거부한 엡스타인 문서 공개법을 다시 표결해요. 한국 시간으로 오늘 자정을 조금 넘긴 시각에 예정돼 있어요.",
-    "이 법안은 하원에서 419대 4로, 상원에서는 만장일치로 통과됐어요. 거부권을 뒤집으려면 상원과 하원 모두 3분의 2가 찬성해야 해요.",
-    "트럼프 대통령은 피해자의 사생활을 해치고 증인을 보호하지 못한다고 주장했어요. 여당인 공화당 안에서도 뒤집자는 목소리가 나와요."
+    "미국 의회가 트럼프 대통령의 거부권을 하루도 안 돼 뒤집었어요. 트럼프 2기에 거부권이 뒤집힌 것은 처음이에요.",
+    "이 법으로 피해자와 주 검찰총장, 의원들이 문서 공개를 요구하는 소송을 낼 수 있어요. 공화당 소속 하원의장도 찬성했어요.",
+    "법무장관은 법의 일부를 법정에서 다투겠다고 했어요. 그래서 문서가 바로 다 나오지는 않을 수 있어요."
    ],
    "sources": [
     {
-     "title": "ABC News",
-     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+     "title": "PBS (AP)",
+     "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
     },
     {
+     "title": "CBS News",
+     "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+    }
+   ]
+  },
+  {
+   "tag": "war",
+   "tagLabel": "중동",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "이스라엘",
+    "유엔군 4명"
+   ],
+   "title": "이스라엘 포탄에 유엔군 4명 숨져",
+   "summary": "유엔은 골란고원 임무를 6개월 늘렸어요.",
+   "details": [
+    "16일 이스라엘군 포탄이 시리아 남부의 유엔 평화유지군 기지에 떨어져 네팔 군인 4명이 숨지고 10여 명이 다쳤어요.",
+    "이스라엘은 포탄이 목표를 벗어난 사고라며 사과했어요. 조사가 끝날 때까지 이 지역의 포 사격도 멈췄어요.",
+    "유엔 안전보장이사회는 17일 이 부대의 임무를 6개월 연장하기로 만장일치로 정했어요. 러시아와 프랑스 등은 이스라엘군이 시리아에서 물러나야 한다고 했어요."
+   ],
+   "sources": [
+    {
      "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next"
+     "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria"
+    },
+    {
+     "title": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan/"
+    },
+    {
+     "title": "Arab News",
+     "url": "https://www.arabnews.pk/middle-east/envoys-call-on-israel-to-withdraw-from-syria-un-maintained-buffer-zone-after-deadly-strike-3010341"
     }
    ],
-   "note": "표결 시각은 바뀔 수 있어요."
+   "note": "다친 사람 수는 매체마다 달라요."
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "유럽",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "EU",
+    "젤렌스키"
+   ],
+   "title": "EU, 젤렌스키 편에 서… 트럼프와 온도 차",
+   "summary": "내년에 450억 유로 추가 지원을 논의해요.",
+   "details": [
+    "유럽연합 정상들이 17일 브뤼셀에서 젤렌스키 대통령을 만나 전폭 지지한다고 밝혔어요. 방위산업 협력을 넓히는 합의에도 서명했어요.",
+    "트럼프 대통령은 푸틴은 평화를 원하지만 젤렌스키는 의심스럽다고 했어요. 젤렌스키 대통령은 말도 안 된다고 받아쳤어요.",
+    "러시아는 밤사이 드론 152대를 날렸어요. 다만 포로를 크게 교환했고, 성탄절과 새해에는 짧은 휴전도 계획돼 있어요."
+   ],
+   "sources": [
+    {
+     "title": "KSAT (AP)",
+     "url": "https://www.ksat.com/business/2026/12/17/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin/"
+    },
+    {
+     "title": "CTV News (AP)",
+     "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin/"
+    }
+   ]
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "에너지",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "석탄발전 60기"
+   ],
+   "title": "석탄발전 60기, 2040년까지 모두 닫는다",
+   "summary": "그 자리에 태양광과 저장장치를 둬요.",
+   "details": [
+    "정부가 16일 석탄발전소 60기를 2040년까지 닫는 계획을 내놨어요. 2027~2032년 23기, 2033~2037년 16기, 2038~2040년 21기 순서예요.",
+    "이 가운데 최대 9기는 없애지 않고 비상용으로 남겨요. 일부는 LNG나 전기 저장장치로 바꿔요.",
+    "문을 닫은 발전소의 땅과 송전선은 태양광·풍력이 쓸 수 있어요. 자세한 일정은 다음 전력수급 계획에서 정해요.",
+    "나와의 연결: 송전선이 늘면 태양광 발전에는 좋은 방향이에요. 다만 전력 가격이 어떻게 될지는 아직 나오지 않았어요."
+   ],
+   "sources": [
+    {
+     "title": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026121612230056851"
+    },
+    {
+     "title": "전기신문",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376132"
+    }
+   ]
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "과학",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "가장 순수한 은하"
+   ],
+   "title": "빅뱅 때 모습 간직한 가장 순수한 은하 발견",
+   "summary": "탄소가 태양계의 1만 1천분의 1이에요.",
+   "details": [
+    "독일 막스플랑크 천문학연구소 팀이 은하 UMP-DLA-1을 찾아 네이처에 발표했어요. 빛이 우리에게 오는 데 126억 년이 걸렸어요.",
+    "거의 수소와 헬륨으로만 되어 있어서 빅뱅 직후의 물질과 비슷해요. 별은 1만 개도 안 될 것으로 보여요.",
+    "더 먼 곳의 밝은 천체 앞을 우연히 지나가다 발견됐어요. 우주 최초의 별이 어떻게 생겼는지 알아낼 단서가 될 수 있어요."
+   ],
+   "sources": [
+    {
+     "title": "막스플랑크 천문학연구소",
+     "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy"
+    },
+    {
+     "title": "Sci.News",
+     "url": "https://www.sci.news/astronomy/most-chemically-pristine-galaxy-15269.html"
+    }
+   ]
   }
  ],
  "watch": [
-  "유럽중앙은행 결과와 내일 낮 일본은행 금리 결정",
-  "내일 새벽 마이크론 실적과 반도체주 반응",
-  "사우디 석유 시설·홍해 추가 공격 여부",
-  "19일 한미 정상회담과 21일 헌재 논의"
+  "오늘 낮 일본은행 금리 결정과 오후 3시 30분 총재 회견",
+  "마이크론 실적 뒤 한국 반도체주와 코스피 반응",
+  "19일 아침 한미 정상회담의 관세·핵잠수함 결과",
+  "유조선 추가 공격과 브렌트유 90달러 돌파 여부"
  ]
 }
