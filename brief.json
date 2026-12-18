@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "updatedLabel": "12/18 16:00",
-  "kicker": "오늘의 한 줄",
-  "headline": "일본 금리 31년 만에 최고, 코스피는 외국인 매도에 제자리",
-  "subhead": "중동에선 유조선 공격이 이어지고, 내일 아침엔 한미 정상회담이 열려요.",
-  "advice": "일본이 금리를 올려도 엔화는 약해서, 엔화·일본 ETF는 서두르지 말고 달러 사다리 운용을 그대로 이어가 보세요.",
-  "marketsAsOf": "12/17 뉴욕 · 12/18 서울 마감 기준 (미 국채는 장 마감 무렵 값)",
+  "updatedLabel": "12/18 22:00",
+  "kicker": "속보",
+  "headline": "이란 유조선 공격 최다, 내일 아침엔 한미 정상회담",
+  "subhead": "뉴욕은 반도체로 급등했지만 마이크론 경고에 코스피는 제자리였어요.",
+  "advice": "정상회담 결과로 환율이 출렁일 수 있어요. 장외채권은 한 번에 말고 계획대로 나눠 사 보세요.",
+  "marketsAsOf": "12/17 뉴욕 · 12/18 서울 마감 기준",
   "markets": [
     {"label": "미 10년물", "value": "4.99%", "change": "+0.09%p", "dir": "up"},
-    {"label": "미 2년물", "value": "4.82%", "change": "+0.10%p", "dir": "up"},
+    {"label": "미 2년물", "value": "4.81%", "change": "+0.10%p", "dir": "up"},
     {"label": "미 기준금리", "value": "4.00~4.25%", "change": "12/9 +0.25%p", "dir": "up"},
     {"label": "한은 기준금리", "value": "3.25%", "change": "유지", "dir": "flat"},
     {"label": "S&P 500", "value": "7,196.60", "change": "+3.19%", "dir": "up"},
@@ -20,41 +20,39 @@
       "tagLabel": "속보·이란",
       "breaking": true,
       "important": false,
-      "keywords": ["유조선", "8척"],
-      "title": "유조선 하루 8척 피격, 이란은 봉쇄 맞서 강경",
-      "summary": "브렌트유는 89달러대에서 머물고 있어요.",
+      "keywords": ["유조선", "새 단계"],
+      "title": "유조선 하루 8척 피격, 이란 혁명수비대 '새 단계' 선언",
+      "summary": "전쟁 시작 뒤 하루 기준 가장 많은 공격이에요.",
       "details": [
-        "알자지라에 따르면 이란이 24시간 동안 걸프 지역에서 유조선을 적어도 8척 공격했어요. 전쟁이 시작된 뒤 하루 기준으로 가장 많아요.",
-        "이란은 미국의 해상 봉쇄에 대한 보복이라고 주장해요. 페제시키안 대통령은 전쟁으로 생긴 에너지·경제 위기 속에서 정부를 지지해 달라고 국민에게 호소했어요.",
-        "18일 아시아 시간에 브렌트유는 89달러대, 서부텍사스유는 81달러대에서 거래됐어요. 한 주 동안 약 5% 오를 흐름이에요.",
-        "나와의 연결: 기름값이 오르면 한국 물가와 금리에 부담이 돼요. 금리가 오를 땐 산 채권은 만기까지 들고 가는 계획이 마음 편해요."
+        "알자지라에 따르면 이란이 24시간 동안 걸프 지역에서 유조선을 적어도 8척 공격했어요. 미국의 해상 봉쇄에 대한 보복이라고 해요.",
+        "이란 혁명수비대는 호르무즈 해협 통행을 관리·통제하는 새 단계에 들어갔다고 밝혔어요. 이란은 배들이 허가 안 된 항로에서 기뢰에 부딪혔다고 했지만, 미군 중부사령부는 주요 항로의 기뢰는 이미 치웠다고 반박했어요.",
+        "미군은 7월 봉쇄를 다시 시작한 뒤 상선 170척의 방향을 돌렸다며, 봉쇄를 뚫겠다는 위협은 빈말이라고 했어요.",
+        "나와의 연결: 기름값이 오르면 한국 물가와 금리에 부담이 돼요. 금리가 오를 땐 산 채권을 만기까지 들고 가는 계획이 마음 편해요."
       ],
-      "note": "공격 위치는 매체마다 조금 달라요. 유가는 장중 값이라 바뀔 수 있어요.",
+      "note": "피격 척수는 매체마다 6~8척으로 달라요.",
       "sources": [
         {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"},
-        {"title": "AFREEQUE (알자지라 인용)", "url": "https://afreeque.com/en/news/pezeshkian-urges-support-for-government-amid-energy-crisis"},
-        {"title": "tl;dr daily news (유가)", "url": "https://tldrdailynews.com/news/top-news/world/iran-strikes-record-eight-oil-tankers-in-gulf-amid-us-blockade-q8r6gjxk"}
+        {"title": "Euronews", "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"}
       ]
     },
     {
-      "tag": "econ",
-      "tagLabel": "금리",
-      "breaking": false,
-      "important": true,
-      "keywords": ["일본", "1.5%"],
-      "title": "일본 금리 1.5%로 인상, 31년 만에 최고",
-      "summary": "올해 세 번째 인상인데 엔화는 여전히 약해요.",
+      "tag": "war",
+      "tagLabel": "속보·이란",
+      "breaking": true,
+      "important": false,
+      "keywords": ["이란 외무", "협상"],
+      "title": "이란 외무 \"물러서지 않아\"…미국과 협상은 멈춰",
+      "summary": "명예로운 종전을 원하지만 양보는 없다고 했어요.",
       "details": [
-        "일본은행이 18일 기준금리를 1.25%에서 1.5%로 올렸어요. 1995년 이후 가장 높은 수준이고, 6월과 9월에 이어 올해 세 번째 인상이에요.",
-        "위원 9명 중 7명이 찬성했고 2명은 동결을 원했어요. 일본은행은 앞으로도 금리를 계속 올려 나가겠다고 밝혔고, 시장은 다음 인상을 내년 3월쯤으로 봐요.",
-        "그런데도 엔화는 크게 힘을 내지 못해 달러당 161엔 안팎에 머물렀어요. 미국 금리가 더 높기 때문이에요.",
-        "나와의 연결: 엔화가 약한 흐름이 이어지면 일본 ETF는 환율 때문에 원화 기준 수익이 줄 수 있어요."
+        "아락치 이란 외무장관은 미국과 어떤 합의를 하든 이란의 국익을 지키고 또 다른 전쟁을 막는 내용이어야 한다고 말했어요.",
+        "그는 지금은 미국과 진지한 협상이 진행되고 있지 않다고도 밝혔어요. 카타르가 중재를 이어가고 있지만 큰 진전은 확인되지 않았어요.",
+        "18일 브렌트유는 89달러 안팎에서 거래되며 한 주 동안 약 5% 오를 흐름이에요."
       ],
-      "note": "우에다 총재 회견 내용은 반영하지 못했어요.",
+      "note": "유가는 장중 값이라 바뀔 수 있어요.",
       "sources": [
-        {"title": "경향신문", "url": "https://www.khan.co.kr/article/202612181326001/"},
-        {"title": "머니투데이 (서플)", "url": "https://supple.kr/news/cmxsj4kwg3fcdsz9uwp2bsz3r"},
-        {"title": "FXStreet", "url": "https://www.fxstreet.com/news/japanese-yen-faces-pressure-against-us-dollar-as-boj-raises-rates-by-25-bps-to-15-202612180300"}
+        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"},
+        {"title": "Newsquawk", "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"},
+        {"title": "Report.az (유가)", "url": "https://report.az/en/energy/brent-falls-to-89-41"}
       ]
     },
     {
@@ -66,17 +64,34 @@
       "title": "한미 정상, 내일 아침 마러라고서 만나",
       "summary": "핵추진 잠수함과 대미 투자가 핵심 의제예요.",
       "details": [
-        "이재명 대통령과 트럼프 대통령이 미국 시간 18일, 한국 시간으로 19일 아침에 플로리다 마러라고에서 네 번째 정상회담을 해요.",
-        "핵추진 잠수함, 대미 투자, 안보 협력이 주요 의제로 꼽혀요. 미국이 한국산 관세를 올릴 수 있다는 걱정도 나와요.",
-        "북한은 회담을 앞둔 16일에도 탄도미사일을 바다로 쐈어요. 이달 들어 여러 차례 발사가 이어지고 있어요.",
+        "이재명 대통령과 트럼프 대통령이 한국 시간 19일 아침, 미국 플로리다 마러라고에서 네 번째 정상회담을 해요.",
+        "핵추진 잠수함, 대미 투자, 조선 협력이 주요 의제로 꼽혀요. 기대감에 18일 서울 증시에서는 조선주가 크게 올랐어요.",
+        "미국이 한국산 관세를 올릴 수 있다는 걱정도 나오지만, 결정된 것은 아니에요.",
         "나와의 연결: 관세와 투자 합의 결과는 원/달러 환율과 한국 수출주에 바로 영향을 줄 수 있어요."
       ],
-      "note": "관세 인상은 결정된 것이 아니에요.",
       "sources": [
         {"title": "Korea Times", "url": "https://www.koreatimes.co.kr/foreignaffairs/20261216/lee-trump-to-hold-4th-bilateral-summit-at-mar-a-lago-friday"},
-        {"title": "Korea JoongAng Daily", "url": "https://www.koreajoongangdaily.com/korea/lee-trump-to-hold-fourth-summit-at-maralago-on-friday/13025495"},
-        {"title": "파이낸셜뉴스", "url": "https://www.fnnews.com/news/202612161828563542"},
-        {"title": "US News (AP, 북한)", "url": "https://www.usnews.com/news/world/articles/2026-12-16/north-korea-again-launches-ballistic-missile-toward-the-sea"}
+        {"title": "Korea JoongAng Daily", "url": "https://www.koreajoongangdaily.com/korea/lee-trump-to-hold-fourth-summit-at-maralago-on-friday/13025495"}
+      ]
+    },
+    {
+      "tag": "econ",
+      "tagLabel": "금리",
+      "breaking": false,
+      "important": true,
+      "keywords": ["일본", "1.5%"],
+      "title": "일본 금리 1.5%로 인상, 31년 만에 최고",
+      "summary": "올해 세 번째 인상인데 엔화는 여전히 약해요.",
+      "details": [
+        "일본은행이 18일 기준금리를 1.25%에서 1.5%로 올렸어요. 1995년 이후 가장 높은 수준이에요.",
+        "위원 9명 중 7명이 찬성했고, 일본은행은 앞으로도 금리를 계속 올리겠다고 밝혔어요. 같은 주에 유럽중앙은행도 금리를 올렸어요.",
+        "그런데도 엔화는 달러당 161엔 안팎에 머물렀어요. 미국 금리가 더 높기 때문이에요.",
+        "나와의 연결: 엔화 약세가 이어지면 일본 ETF는 환율 때문에 원화 기준 수익이 줄 수 있어요."
+      ],
+      "sources": [
+        {"title": "경향신문", "url": "https://www.khan.co.kr/article/202612181326001/"},
+        {"title": "FXStreet", "url": "https://www.fxstreet.com/news/japanese-yen-faces-pressure-against-us-dollar-as-boj-raises-rates-by-25-bps-to-15-202612180300"},
+        {"title": "Newsquawk", "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"}
       ]
     },
     {
@@ -84,19 +99,40 @@
       "tagLabel": "증시",
       "breaking": false,
       "important": false,
-      "keywords": ["코스피", "11일째"],
-      "title": "뉴욕 폭등에도 코스피 제자리, 외국인 11일째 매도",
-      "summary": "코스피 5,150.48로 0.06% 내렸어요.",
+      "keywords": ["마이크론", "코스피"],
+      "title": "뉴욕 반도체 급등 뒤 마이크론 경고, 코스피 제자리",
+      "summary": "원/달러 환율은 1,338.1원으로 내렸어요.",
       "details": [
-        "전날 뉴욕에서 S&P 500이 3.19%, 나스닥이 4.14% 뛰었지만 코스피는 0.06% 내린 5,150.48에 마쳤어요. 코스닥은 0.47% 오른 746.92였어요.",
-        "외국인은 코스피에서 약 6천억 원어치를 팔아 11거래일 연속 순매도했어요. 기관은 약 5천7백억 원어치를 샀어요.",
-        "마이크론이 좋은 실적에도 시간외에서 6% 넘게 내리면서 반도체주가 힘을 못 썼어요. 삼성전자는 0.50% 내렸고 SK하이닉스는 0.08% 올랐어요.",
-        "나와의 연결: 반도체 비중이 큰 커버드콜·대만테크 ETF도 같이 흔들릴 수 있어서, 하루 움직임보다 전체 반도체 비중을 보는 편이 좋아요."
+        "17일 뉴욕에서 S&P 500이 3.19%, 나스닥이 4.14% 올랐어요. 엔비디아가 11.75% 뛰며 반도체주를 끌어올렸어요.",
+        "하지만 마이크론이 실적은 좋았는데 2027년까지 PC·휴대폰 수요가 약할 거라고 밝혀 시간외 거래에서 크게 내렸어요.",
+        "18일 코스피는 0.06% 내린 5,150.48에 마쳤고, 외국인 매도가 이어졌어요. 원/달러 환율은 6.7원 내린 1,338.1원에 마감했어요.",
+        "나와의 연결: 원화가 강해지면 달러 자산의 원화 환산액은 줄어요. 다만 달러를 원화로 바꾸지 않는 계획이라 당장 손해가 생기진 않아요."
+      ],
+      "note": "마이크론 시간외 하락폭은 매체마다 6~8%로 달라요.",
+      "sources": [
+        {"title": "CEO Economy (뉴욕 마감)", "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-17"},
+        {"title": "Yahoo Finance (AP)", "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"},
+        {"title": "아시아경제 (환율)", "url": "https://view.asiae.co.kr/article/2026121815354201003"},
+        {"title": "Newsquawk", "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"}
+      ]
+    },
+    {
+      "tag": "kr",
+      "tagLabel": "북한",
+      "breaking": false,
+      "important": false,
+      "keywords": ["북한", "핵"],
+      "title": "북한, 연말 회의서 핵 강화 '결정적 조치' 예고",
+      "summary": "한미 핵협의그룹 회의를 핑계로 들었어요.",
+      "details": [
+        "북한 김정식은 한미 핵협의그룹 회의가 핵 활동을 서두를 이유가 됐다며, 12월 하순 노동당 전원회의에서 핵을 강화하는 결정적 조치를 내놓겠다고 밝혔어요.",
+        "김정은 위원장은 14일 핵무기 기지를 찾았고, 북한은 16일에도 탄도미사일을 바다로 쐈어요.",
+        "나와의 연결: 북한 긴장이 커지면 원/달러 환율이 오를 수 있어요."
       ],
       "sources": [
-        {"title": "아주경제 마감시황", "url": "https://www.ajunews.com/view/20261218153832275"},
-        {"title": "Aju Press", "url": "https://www.ajupress.com/view/20261218144246039"},
-        {"title": "한국경제", "url": "https://hankyung.com/article/2026121884536"}
+        {"title": "Korea JoongAng Daily (연합)", "url": "https://www.koreajoongangdaily.com/korea/north-korea-cites-south-koreaus-nuclear-talks-as-impetus-for-weapons-buildup/13022883"},
+        {"title": "Asharq Al-Awsat", "url": "https://english.aawsat.com/node/5352847"},
+        {"title": "US News (AP)", "url": "https://www.usnews.com/news/world/articles/2026-12-16/north-korea-again-launches-ballistic-missile-toward-the-sea"}
       ]
     },
     {
@@ -108,33 +144,14 @@
       "title": "중국, 대만 독립 세력에 강력 대응 경고",
       "summary": "라이칭더 총통의 군사력 강화 발언에 반발했어요.",
       "details": [
-        "중국 국무원 대만사무판공실 천빈화 대변인이 16일, 대만 독립 세력이 레드라인을 넘으면 단호한 조치를 하겠다고 경고했어요.",
-        "라이칭더 총통이 힘을 통한 평화를 강조하며 군사력을 키우겠다고 한 데 대한 반응이에요. 대변인은 이런 태도가 대만을 전쟁 직전으로 몰 수 있다고 했어요.",
-        "한편 양쪽은 진먼섬 코앞에 1월 21일 문을 여는 중국 샤먼 새 공항의 비행 안전에 대해서는 1차로 합의했어요.",
-        "나와의 연결: 친척이 있는 대만 주변 긴장은 말싸움 단계예요. 실제 군사훈련으로 이어지는지 지켜볼 만해요."
+        "중국 국무원 대만사무판공실은 16일, 대만 독립 세력이 레드라인을 넘으면 단호한 조치를 하겠다고 경고했어요.",
+        "라이칭더 총통이 힘을 통한 평화를 강조한 데 대한 반응이에요. 18일 아침까지 대만 주변에서 잡힌 중국 군용기는 3대로 많지 않았어요.",
+        "나와의 연결: 친척이 있는 대만 주변 긴장은 아직 말싸움 단계예요. 실제 훈련으로 이어지는지 지켜볼 만해요."
       ],
       "note": "경고 발언은 신화통신을 인용한 매체 한 곳에서 확인했어요.",
       "sources": [
         {"title": "Anadolu Agency", "url": "https://www.aa.com.tr/en/asia-pacific/china-warns-of-resolute-measures-if-taiwan-independence-forces-cross-red-line/4160908"},
-        {"title": "Taipei Times (공항)", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869606"}
-      ]
-    },
-    {
-      "tag": "etc",
-      "tagLabel": "미국",
-      "breaking": false,
-      "important": false,
-      "keywords": ["엡스타인", "거부권 무효"],
-      "title": "엡스타인 문서법 확정, 트럼프 거부권 무효",
-      "summary": "하원 415대 5, 상원 98대 1이었어요.",
-      "details": [
-        "미국 의회가 트럼프 대통령의 거부권을 하루도 안 돼 뒤집었어요. 트럼프 2기에 거부권이 뒤집힌 것은 처음이에요.",
-        "이 법으로 피해자와 주 검찰총장, 의원들이 문서 공개를 요구하는 소송을 낼 수 있어요.",
-        "법무장관은 법의 일부를 법정에서 다투겠다고 해서, 문서가 바로 다 나오지는 않을 수 있어요."
-      ],
-      "sources": [
-        {"title": "PBS (AP)", "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"},
-        {"title": "CBS News", "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"}
+        {"title": "DefCon Level (대만 국방부 집계)", "url": "https://www.defconlevel.com/alert/2026-12-18-3-sorties-of-pla-aircraft-6-plan-vessels-and-1-official-ship-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"}
       ]
     },
     {
@@ -146,7 +163,7 @@
       "title": "이스라엘 포탄에 유엔군 4명 숨져",
       "summary": "유엔은 골란고원 임무를 6개월 늘렸어요.",
       "details": [
-        "16일 이스라엘군 포탄이 시리아 남부의 유엔 평화유지군 기지에 떨어져 네팔 군인 4명이 숨지고 10여 명이 다쳤어요.",
+        "16일 이스라엘군 포탄이 시리아 남부의 유엔 평화유지군 기지에 떨어져 네팔 군인 4명이 숨졌어요.",
         "이스라엘은 목표를 벗어난 사고라며 사과했고, 조사가 끝날 때까지 이 지역 포 사격을 멈췄어요.",
         "유엔 안전보장이사회는 17일 이 부대의 임무를 6개월 연장하기로 만장일치로 정했어요."
       ],
@@ -165,9 +182,9 @@
       "title": "EU, 젤렌스키 편에 서… 트럼프와 온도 차",
       "summary": "내년에 450억 유로 추가 지원을 논의해요.",
       "details": [
-        "유럽연합 정상들이 17일 브뤼셀에서 젤렌스키 대통령을 만나 전폭 지지한다고 밝히고, 방위산업 협력 합의에도 서명했어요.",
+        "유럽연합 정상들이 17일 브뤼셀에서 젤렌스키 대통령을 만나 전폭 지지를 밝히고 방위산업 협력 합의에 서명했어요.",
         "트럼프 대통령은 푸틴은 평화를 원하지만 젤렌스키는 의심스럽다고 했고, 젤렌스키 대통령은 말도 안 된다고 받아쳤어요.",
-        "러시아는 밤사이 드론 152대를 날렸지만, 성탄절과 새해에는 짧은 휴전도 계획돼 있어요."
+        "성탄절과 새해에는 짧은 휴전도 계획돼 있어요."
       ],
       "sources": [
         {"title": "KSAT (AP)", "url": "https://www.ksat.com/business/2026/12/17/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin/"},
@@ -191,29 +208,12 @@
         {"title": "아시아경제", "url": "https://view.asiae.co.kr/article/2026121612230056851"},
         {"title": "전기신문", "url": "https://www.electimes.com/news/articleView.html?idxno=376132"}
       ]
-    },
-    {
-      "tag": "etc",
-      "tagLabel": "과학",
-      "breaking": false,
-      "important": false,
-      "keywords": ["가장 순수한 은하"],
-      "title": "빅뱅 때 모습 간직한 가장 순수한 은하 발견",
-      "summary": "탄소가 태양계의 1만 1천분의 1이에요.",
-      "details": [
-        "독일 막스플랑크 천문학연구소 팀이 은하 UMP-DLA-1을 찾아 네이처에 발표했어요. 빛이 우리에게 오는 데 126억 년이 걸렸어요.",
-        "거의 수소와 헬륨으로만 되어 있어서 빅뱅 직후의 물질과 비슷해요. 우주 최초의 별이 어떻게 생겼는지 알아낼 단서가 될 수 있어요."
-      ],
-      "sources": [
-        {"title": "막스플랑크 천문학연구소", "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy"},
-        {"title": "Sci.News", "url": "https://www.sci.news/astronomy/most-chemically-pristine-galaxy-15269.html"}
-      ]
     }
   ],
   "watch": [
     "19일 아침 한미 정상회담의 관세·핵잠수함·투자 결과",
-    "오늘 밤 미국장에서 마이크론 주가와 반도체주 흐름",
-    "유조선 추가 공격과 브렌트유 90달러 돌파 여부",
-    "외국인 순매도가 12거래일째로 이어질지"
+    "오늘 밤 미국장에서 마이크론 하락이 반도체주로 번질지",
+    "이란의 봉쇄 돌파 시도와 브렌트유 90달러 돌파 여부",
+    "북한 연말 전원회의의 핵 관련 발표"
   ]
 }
