@@ -1,10 +1,10 @@
 {
   "date": "2026-12-19",
-  "updatedLabel": "12/19 07:00",
+  "updatedLabel": "12/19 16:00",
   "kicker": "오늘의 한 줄",
-  "headline": "한미 정상회담 시작, 트럼프 \"무역적자부터 풀자\"",
-  "subhead": "호르무즈에선 유조선 기뢰 폭발이 이어졌고, 뉴욕 증시는 사흘째 올랐어요.",
-  "advice": "미국 1월 추가 인상 전망이 커요. 달러 예금 만기 사다리는 짧게 굴리는 편이 유리해요.",
+  "headline": "한미 정상, 조선 협력은 합의…관세·핵잠은 숙제로",
+  "subhead": "호르무즈 선박 공격은 200건을 넘었고, 일본은 금리를 31년 만에 가장 높게 올렸어요.",
+  "advice": "미국·일본 모두 금리를 올리는 흐름이라, 장외채권은 지금처럼 나눠 사서 만기까지 들고 가는 계획이 좋아요.",
   "marketsAsOf": "12/18 뉴욕 · 12/18 서울 마감 기준",
   "markets": [
     {"label": "미 10년물", "value": "4.98%", "change": "-0.01%p", "dir": "down"},
@@ -20,20 +20,20 @@
       "tagLabel": "한미",
       "breaking": false,
       "important": true,
-      "keywords": ["마러라고", "무역적자"],
-      "title": "마러라고 한미 정상회담 시작, 트럼프 \"무역적자부터\"",
-      "summary": "핵잠수함·관세·대미 투자가 핵심 의제예요.",
+      "keywords": ["조선 협력", "관세·핵잠"],
+      "title": "한미 정상회담, 조선 협력 합의…관세·핵잠은 미정",
+      "summary": "군함을 포함한 조선 협력을 서두르기로 했어요.",
       "details": [
-        "이재명 대통령이 한국 시간 19일 아침 6시쯤 플로리다 마러라고에 도착해 트럼프 대통령과 네 번째 정상회담을 시작했어요.",
-        "이 대통령은 미국의 협조 덕에 한국의 안보와 경제가 안정되고 있다고 했고, 트럼프 대통령은 무역적자 문제부터 해결해야 한다고 말했어요.",
-        "회담 전 청와대는 관세를 지난해 합의한 15% 안에서 논의 중이라고 밝혔어요. 핵추진 잠수함과 조선 협력도 의제로 꼽혀요. 공동 문서는 내지 않을 계획이에요.",
-        "나와의 연결: 관세 결과에 따라 원/달러 환율과 수출주가 움직일 수 있어요. 달러를 원화로 안 바꾸는 계획이라 결과를 차분히 지켜보면 돼요."
+        "이재명 대통령과 트럼프 대통령이 마러라고에서 약 2시간 회담했어요. 위성락 안보실장은 두 정상이 군함 건조를 포함한 조선 협력에서 구체적 성과를 서두르기로 했다고 밝혔어요.",
+        "트럼프 대통령은 무역적자 해결을 핵심으로 꺼냈고, 두 나라는 계속 협의하기로만 했어요. 관세 15% 결과는 발표되지 않았어요.",
+        "이 대통령은 핵추진 잠수함 연료와 농축·재처리에서 진전을 요청했지만 트럼프 대통령은 구체적으로 답하지 않았어요. 전시작전권 전환도 결론이 나지 않았고, 트럼프 대통령은 내년 김정은 위원장과 만날 수 있다고 했어요.",
+        "나와의 연결: 관세 결론이 미뤄져 원/달러 환율과 수출주가 당분간 흔들릴 수 있어요. 달러는 원화로 안 바꾸는 계획이니 서두를 일은 없어요."
       ],
-      "note": "회담 결과 발표는 이 브리핑 시점까지 나오지 않았어요.",
+      "note": "공동 문서는 나오지 않았어요. 미국 측 공식 결과 발표는 확인되지 않았어요.",
       "sources": [
-        {"title": "이투데이", "url": "https://www.etoday.co.kr/news/view/2662924"},
-        {"title": "헤럴드경제", "url": "https://biz.heraldcorp.com/article/10974521"},
-        {"title": "Korea JoongAng Daily", "url": "https://www.koreajoongangdaily.com/korea/lee-trump-prepare-for-maralago-summit-on-security-and-investment-as-g20-wraps-up/13025574"}
+        {"title": "SBS", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900772"},
+        {"title": "서울경제", "url": "https://en.sedaily.com/politics/2026/12/19/korea-us-leaders-reaffirm-shipbuilding-cooperation"},
+        {"title": "JKN", "url": "https://news.jkn.co.kr/editions/english/post/1178479"}
       ]
     },
     {
@@ -41,21 +41,20 @@
       "tagLabel": "속보·이란",
       "breaking": true,
       "important": false,
-      "keywords": ["기뢰", "유조선 4척"],
-      "title": "호르무즈 기뢰에 유조선 4척 폭발, 이란 주장",
-      "summary": "이란은 허가 안 된 항로를 지나다 터졌다고 했어요.",
+      "keywords": ["200건", "호르무즈"],
+      "title": "호르무즈 선박 공격 200건 넘어, 통행 80% 급감",
+      "summary": "전쟁 뒤 선원 최소 27명이 숨졌어요.",
       "details": [
-        "이란 혁명수비대 해군은 18일 허가받지 않은 항로로 호르무즈 해협을 지나던 유조선 4척이 폭발했다고 밝혔어요. 2척은 기뢰에 부딪혀 큰 불이 났다고 해요.",
-        "이란은 기뢰를 까는 장면이라며 영상도 처음 공개했어요. 미국은 이란 항구를 해상 봉쇄하고 유조선 통과를 돕고 있어요.",
-        "미 항공모함 조지 H.W. 부시호의 중동 배치는 새해까지 또 연장됐어요.",
-        "나와의 연결: 기름값이 오르면 한국 물가와 금리에 부담이 돼요. 산 채권은 만기까지 들고 가는 계획을 유지하면 돼요."
+        "AFP 집계로 이란 전쟁이 시작된 뒤 호르무즈 해협 주변 상선 공격이 최소 200건으로 늘었어요. 국제해사기구에 따르면 선원 최소 27명이 숨지고 60명 넘게 다쳤어요.",
+        "해협 통행량은 전쟁 전보다 약 80% 줄었고, 12월 10~16일 원유 흐름은 전쟁 전의 약 58% 수준이었어요.",
+        "이란 육군 해군은 위치 장치를 끈 유조선 2척이 해협 동쪽에서 기뢰에 부딪혀 불이 났다고 또 주장했어요.",
+        "나와의 연결: 기름값이 높게 버티면 한국 물가와 금리에 부담이 돼요. 채권은 이자 위주로 만기까지 보유하는 계획을 유지하면 돼요."
       ],
-      "note": "이란 측 주장이고 독립적으로 확인되지 않았어요. 척수와 장소는 매체마다 달라요.",
+      "note": "유조선 기뢰 피해는 이란 측 주장이고 독립적으로 확인되지 않았어요.",
       "sources": [
-        {"title": "The Daily Star (IRNA 인용)", "url": "https://www.thedailystar.net/news/world/news/irans-guards-say-four-tankers-exploded-after-hitting-mines-hormuz-4363866"},
-        {"title": "Gulf News", "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"},
-        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"},
-        {"title": "Just Security", "url": "https://justsecurity.org/179779/early-edition-december-18-2026"}
+        {"title": "Free Malaysia Today (AFP)", "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/at-least-200-ships-attacked-in-hormuz-since-start-of-war"},
+        {"title": "Gulf News", "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327"},
+        {"title": "IANS (ap7am)", "url": "https://www.ap7am.com/en/141743/irans-army-says-two-violating-tankers-ablaze-east-of-hormuz-strait"}
       ]
     },
     {
@@ -63,40 +62,58 @@
       "tagLabel": "속보·이란",
       "breaking": true,
       "important": false,
-      "keywords": ["후티", "사우디"],
-      "title": "후티, 사우디 발전소 공격… 전선 넓어져",
-      "summary": "브렌트유는 90.02달러로 다시 90달러를 넘었어요.",
+      "keywords": ["새 제재", "8개국"],
+      "title": "미국 이란 석유 새 제재, 8개국은 대화 통로 모색",
+      "summary": "후티는 사우디 지잔 변전소를 또 맞혔어요.",
       "details": [
-        "예멘 후티 반군의 발사체가 사우디 남부 지잔의 발전소를 맞혀 일부 지역 전기가 끊겼다고 사우디 에너지부가 밝혔어요. 사우디 연합군은 탄도미사일 2발과 드론도 떨어뜨렸어요.",
-        "이란 쪽은 봉쇄를 깨기 위한 명령이 이미 내려졌다고 했고, 카타르는 최대한 자제하라며 중재를 이어가고 있어요.",
-        "18일 브렌트유는 0.4% 올라 배럴당 90.02달러, 서부텍사스유는 81.25달러에 마쳤어요."
+        "미 국무부는 18일 이란의 석유·석유화학 거래를 겨냥한 새 제재를 발표했어요. 미국은 이란 항구 해상 봉쇄도 이어가고 있어요.",
+        "독일·프랑스·영국·이탈리아·이집트·파키스탄·사우디·튀르키예 외교장관은 베를린에서 호르무즈와 홍해 입구의 자유 항행을 요구했어요. 독일 외교장관은 이란과 외교 통로를 만들겠다고 했어요.",
+        "사우디 연합군은 후티 발사체가 지잔의 변전소를 맞혀 잠시 정전됐다고 밝혔어요. 다친 사람은 없었어요."
       ],
-      "note": "지부티 앞바다 유조선 피격은 후티 소행으로 확인되지 않았어요.",
+      "note": "새 제재 대상 이름은 아직 확인되지 않았어요. 후티가 주장한 정유시설 공격은 확인되지 않았어요.",
       "sources": [
-        {"title": "Gulf News", "url": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-two-houthi-ballistic-missiles-as-drones-hit-tankers-off-iraq-1.500786798"},
-        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"},
-        {"title": "Longbridge (HKEJ, 유가)", "url": "https://longbridge.com/en/news/309231837"}
+        {"title": "Gulf News", "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327"},
+        {"title": "IANS (ap7am)", "url": "https://www.ap7am.com/en/141743/irans-army-says-two-violating-tankers-ablaze-east-of-hormuz-strait"}
+      ]
+    },
+    {
+      "tag": "econ",
+      "tagLabel": "금리",
+      "breaking": false,
+      "important": true,
+      "keywords": ["일본은행", "1.5%"],
+      "title": "일본은행 금리 1.5%로 인상, 31년 만에 최고",
+      "summary": "올해만 세 번째 인상인데 엔화는 그대로였어요.",
+      "details": [
+        "일본은행이 18일 기준금리를 0.25%p 올려 1.5%로 정했어요. 1995년 이후 가장 높고, 6월과 9월에 이어 올해 세 번째 인상이에요.",
+        "위원 9명 중 7명이 찬성했고, 일본은행은 내년에도 더 올릴 수 있다는 뜻을 비쳤어요. 시장은 3~4월쯤 추가 인상을 예상해요.",
+        "그래도 엔화는 달러당 161엔 안팎에서 거의 움직이지 않았어요. 미국도 금리를 올리고 있어서예요.",
+        "나와의 연결: 엔 예수금은 아주 적지만, 일본 ETF에 관심이 있다면 엔화가 약한 지금 흐름을 지켜볼 만해요."
+      ],
+      "sources": [
+        {"title": "The Star (Reuters)", "url": "https://www.thestar.com.my/business/business-news/2026/12/18/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes"},
+        {"title": "Bushletter", "url": "https://www.bushletter.com/japan-rate-rises-barely-budge-yen/"}
       ]
     },
     {
       "tag": "econ",
       "tagLabel": "증시",
       "breaking": false,
-      "important": true,
+      "important": false,
       "keywords": ["S&P 500", "1월 인상"],
       "title": "S&P 500 사흘째 상승, 1월 인상 전망은 커져",
       "summary": "마이크론은 실적 전망 실망에 6% 안팎 내렸어요.",
       "details": [
-        "18일 뉴욕에서 S&P 500이 약 1.5% 올라 7,301에, 나스닥은 1.9%, 다우는 약 600포인트 올랐어요. 엔비디아도 2.5% 더 올랐어요.",
-        "마이크론은 다음 분기 매출 증가율이 7%로 낮아진다고 밝혀 장중 11%까지 내렸다가 약 6% 하락으로 마쳤어요.",
-        "뉴욕 연은 윌리엄스 총재는 금리가 조금 더 올라야 할 것 같다고 했어요. 선물 시장은 1월 추가 인상 가능성을 약 85%로 봤어요.",
+        "18일 뉴욕에서 S&P 500이 약 1.5% 올라 7,301에, 나스닥은 1.9% 올랐어요. 엔비디아도 2.5% 더 올랐어요.",
+        "마이크론은 다음 분기 매출 증가율이 낮아진다고 밝혀 약 6% 내렸어요.",
+        "미 10년물 금리는 4.98% 안팎이었고, 시장은 1월 추가 인상 가능성을 80%대로 봐요.",
         "나와의 연결: 미국 금리가 더 오르면 달러 정기예금을 만기마다 더 높은 금리로 다시 넣을 수 있어요."
       ],
-      "note": "1월 인상 확률은 17일 마감 기준 한 매체 수치예요.",
+      "note": "1월 인상 확률은 매체마다 조금씩 달라요.",
       "sources": [
         {"title": "TheStreet Pro", "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"},
         {"title": "Longbridge (HKEJ)", "url": "https://longbridge.com/en/news/309231837"},
-        {"title": "PreMarket Daily (마이크론)", "url": "https://premarketdaily.com/2026/12/18/will-microns-guidance-gap-stall-the-semiconductor-rally/"}
+        {"title": "Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/610889"}
       ]
     },
     {
@@ -105,17 +122,17 @@
       "breaking": false,
       "important": false,
       "keywords": ["전원회의", "핵"],
-      "title": "북한 연말 전원회의 개막, 핵 강화 조치 예고",
+      "title": "북한 연말 전원회의 진행 중, 핵 강화 예고",
       "summary": "김정은 위원장이 회의를 직접 이끌어요.",
       "details": [
         "조선중앙통신에 따르면 노동당 전원회의가 18일 평양에서 김정은 위원장 사회로 열렸어요.",
         "올해 정책을 돌아보고 2027년 과제를 정하는데, 핵 무력을 강화하는 추가 조치도 내놓을 거라고 했어요.",
-        "북한은 유엔의 북한 인권 결의를 용서할 수 없는 도발이라고 비난했어요.",
+        "한미 정상회담에서 트럼프 대통령이 내년 김정은 위원장과 만날 수 있다고 한 만큼 북한의 반응도 관심이에요.",
         "나와의 연결: 북한 긴장이 커지면 원/달러 환율이 오를 수 있어요."
       ],
       "sources": [
         {"title": "Reuters (Yahoo)", "url": "https://uk.news.yahoo.com/north-korea-says-convened-key-214848873.html"},
-        {"title": "Korea JoongAng Daily (연합)", "url": "https://www.koreajoongangdaily.com/korea/north-korea-cites-south-koreaus-nuclear-talks-as-impetus-for-weapons-buildup/13022883"}
+        {"title": "SBS", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900772"}
       ]
     },
     {
@@ -128,32 +145,15 @@
       "summary": "미국의 대만 정책은 바뀌지 않았다고 했어요.",
       "details": [
         "중국은 15일 미중 정상회담 뒤, 미국이 대만 지도자의 생각과 행동을 지지하지 않는다고 발표했어요.",
-        "미 국무부 관계자는 18일 이 설명이 부정확하다며 미국의 대만 정책은 그대로라고 밝혔어요. 백악관 관계자도 반도체 수출 정책과 대만 입장은 바뀌지 않았다고 했어요.",
-        "나와의 연결: 친척이 있는 대만을 두고 미중이 말싸움 중이에요. 군사 움직임으로 번지는지 지켜볼 만해요."
+        "미 국무부 관계자는 18일 이 설명이 부정확하다며 미국의 대만 정책은 그대로라고 밝혔어요.",
+        "대만에서는 폭스콘 자회사 직원들이 엔비디아 칩 약 100개를 빼돌려 중국 쪽에 판 의혹으로 해고되고 경찰 수사가 시작됐어요.",
+        "나와의 연결: 친척이 있는 대만을 두고 미중이 말싸움 중이에요. 엔비디아·TSM을 갖고 있다면 반도체 수출 규제 소식도 함께 보세요."
       ],
-      "note": "국무부 관계자는 이름을 밝히지 않았어요.",
+      "note": "국무부 관계자는 이름을 밝히지 않았어요. 칩이 중국으로 간 경로는 대만 방송 보도로, 확인되지 않았어요.",
       "sources": [
         {"title": "AEI·ISW", "url": "https://www.aei.org/commentary/china-taiwan-update-december-18-2026/"},
-        {"title": "Just Security", "url": "https://justsecurity.org/179779/early-edition-december-18-2026"}
-      ]
-    },
-    {
-      "tag": "econ",
-      "tagLabel": "AI",
-      "breaking": false,
-      "important": false,
-      "keywords": ["앤트로픽", "나스닥100"],
-      "title": "앤트로픽 13% 급등, 나스닥100 편입 앞둬",
-      "summary": "AI 기업 주가가 반도체와 함께 시장을 이끌었어요.",
-      "details": [
-        "AI 기업 앤트로픽 주가가 18일 약 13% 올랐어요. 나스닥100 지수 편입을 앞두고 사려는 수요가 몰렸어요.",
-        "이번 주 나스닥은 5.5%, 반도체 지수는 11% 넘게 올랐어요.",
-        "나와의 연결: 나스닥100 ETF를 갖고 있다면 새 종목이 지수에 들어가며 구성이 조금 바뀌어요. 나스닥100 비중이 이미 큰 편이라 겹침을 점검해 보세요."
-      ],
-      "note": "편입 날짜와 시가총액 2조 달러 돌파는 기사 제목으로만 확인했어요.",
-      "sources": [
-        {"title": "Longbridge (HKEJ)", "url": "https://longbridge.com/en/news/309231837"},
-        {"title": "TheStreet Pro", "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"}
+        {"title": "Taiwan News", "url": "https://www.taiwannews.com.tw/news/6490087"},
+        {"title": "Crypto Briefing", "url": "https://cryptobriefing.com/foxconn-alleged-theft-nvidia-chips/"}
       ]
     },
     {
@@ -166,9 +166,9 @@
       "summary": "상원 98대 1, 하원 415대 5로 통과시켰어요.",
       "details": [
         "미국 의회가 트럼프 대통령이 거부한 엡스타인 파일 공개법 두 번째 법안을 다시 통과시켜 거부권을 무효로 만들었어요.",
-        "상원은 98대 1, 하원은 415대 5였어요. 대통령 거부권을 이렇게 큰 차이로 뒤집는 일은 드물어요."
+        "대통령 거부권을 이렇게 큰 차이로 뒤집는 일은 드물어요."
       ],
-      "note": "표결 수치는 Just Security 한 곳에서 확인했고, 다른 매체는 제목만 확인했어요.",
+      "note": "표결 수치는 Just Security 한 곳에서 확인했어요.",
       "sources": [
         {"title": "Just Security", "url": "https://justsecurity.org/179779/early-edition-december-18-2026"},
         {"title": "Euronews (Yahoo)", "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-18th-110015792.html"}
@@ -184,7 +184,6 @@
       "summary": "미국 인구 증가율은 0.15%에 그쳤어요.",
       "details": [
         "미 인구조사국 자료에서 2026년 7월까지 1년 동안 미국에 들어온 사람보다 나간 사람이 더 많았어요. 1950년대 이후 처음이에요.",
-        "같은 기간 미국 인구는 0.15% 늘어나는 데 그쳤어요.",
         "나와의 연결: 실리콘밸리처럼 이민자가 많은 지역의 일자리와 친척들 생활에도 영향을 줄 수 있는 흐름이에요."
       ],
       "note": "Just Security 요약 한 곳에서만 확인했어요.",
@@ -194,9 +193,9 @@
     }
   ],
   "watch": [
-    "한미 정상회담 결과: 관세 15% 유지, 핵추진 잠수함, 대미 투자",
-    "북한 전원회의에서 나올 핵 강화 조치",
-    "브렌트유 90달러 위 유지 여부와 호르무즈 기뢰 피해",
-    "23일 미국 물가(PCE) 발표와 1월 금리 인상 전망"
+    "한미 무역적자·관세 후속 협의와 미국 측 공식 발표",
+    "북한 전원회의 결론과 핵 강화 조치",
+    "브렌트유 90달러 유지 여부와 이란 새 제재 영향",
+    "23일 미국 물가(PCE)와 1월 금리 인상 전망"
   ]
 }
