@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-19",
-  "updatedLabel": "12/19 22:00",
+  "date": "2026-12-20",
+  "updatedLabel": "12/20 07:00",
   "kicker": "오늘의 한 줄",
-  "headline": "한미 조선 협력은 합의, 호르무즈 위험은 더 커져",
-  "subhead": "하루 새 유조선 최소 8척이 공격받았고, 일본은 금리를 31년 만에 가장 높게 올렸어요.",
-  "advice": "미국 1월 인상 가능성이 80%대라, 달러 정기예금은 만기마다 나눠 다시 넣는 사다리를 유지하세요.",
+  "headline": "트럼프 \"무역 못 풀면 주한미군 떠날 수도\", 동맹에 경고",
+  "subhead": "이란은 호르무즈를 계속 닫겠다고 했고, 브렌트유는 한 주 새 6% 넘게 올랐어요.",
+  "advice": "주한미군·관세 소식에 환율이 흔들릴 수 있어요. 달러는 바꾸지 말고 예금 사다리를 그대로 유지하세요.",
   "marketsAsOf": "12/18 뉴욕 · 12/18 서울 마감 기준",
   "markets": [
     {"label": "미 10년물", "value": "4.98%", "change": "-0.01%p", "dir": "down"},
@@ -16,206 +16,169 @@
   ],
   "stories": [
     {
-      "tag": "kr",
-      "tagLabel": "한미",
-      "breaking": false,
-      "important": true,
-      "keywords": ["조선 협력", "관세·핵잠"],
-      "title": "한미 정상회담, 조선 협력 합의…관세·핵잠은 미정",
-      "summary": "군함을 포함한 조선 협력을 서두르기로 했어요.",
+      "tag": "kr", "tagLabel": "한미", "breaking": false, "important": true,
+      "keywords": ["주한미군", "무역"],
+      "title": "트럼프 \"무역 못 풀면 주한미군 떠날 수도\"",
+      "summary": "미국 무역적자 900억 달러를 문제 삼았어요.",
       "details": [
-        "이재명 대통령과 트럼프 대통령이 마러라고에서 약 2시간 회담했어요. 두 정상은 군함 건조를 포함한 조선 협력에서 구체적 성과를 서두르기로 했어요.",
-        "트럼프 대통령은 무역적자 해결을 핵심으로 꺼냈고, 두 나라는 계속 협의하기로만 했어요. 관세 결과는 발표되지 않았어요.",
-        "핵추진 잠수함 연료와 농축·재처리, 전시작전권 전환도 결론이 나지 않았어요. 트럼프 대통령은 내년 김정은 위원장과 만날 수 있다고 했어요.",
-        "나와의 연결: 관세 결론이 미뤄져 원/달러 환율과 수출주가 흔들릴 수 있어요. 달러는 원화로 안 바꾸는 계획이니 서두를 일은 없어요."
+        "트럼프 대통령은 18일 마러라고에서 이재명 대통령과 회담하며, 한국이 무역과 방위비 문제를 풀지 않으면 미군을 뺄 수 있다고 말했어요.",
+        "트럼프 대통령은 한국과의 무역적자를 900억 달러라고 했고, 합의가 안 되면 떠나야 할 것이라고 했어요. 주한미군은 약 2만 8,500명이에요.",
+        "이 대통령은 국방비를 장기적으로 GDP의 3.5%까지 늘리겠다며 우리 스스로 지키겠다고 답했어요. 미국 의회는 국방수권법으로 주한미군 감축을 제한하고 있어요.",
+        "나와의 연결: 동맹 불안은 원/달러 환율을 끌어올릴 수 있어요. 달러는 원화로 안 바꾸는 계획이라 급하게 움직일 필요는 없어요."
       ],
-      "note": "공동 문서는 나오지 않았고, 미국 측 공식 결과 발표는 확인되지 않았어요.",
+      "note": "실제 철수 계획이나 날짜는 나오지 않았어요. 환율 반응은 월요일 서울 시장에서 확인해야 해요.",
       "sources": [
-        {"title": "SBS", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900772"},
-        {"title": "서울경제", "url": "https://en.sedaily.com/politics/2026/12/19/korea-us-leaders-reaffirm-shipbuilding-cooperation"}
+        {"title": "Al Jazeera (AP·Reuters)", "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"},
+        {"title": "Early Bulletin", "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/643d0866-f3b4-456c-a3fd-52abe83c1df5"}
       ]
     },
     {
-      "tag": "war",
-      "tagLabel": "속보·이란",
-      "breaking": true,
-      "important": false,
-      "keywords": ["8척", "호르무즈"],
-      "title": "호르무즈 하루 새 유조선 8척 피격, 전쟁 뒤 최다",
-      "summary": "전쟁 뒤 상선 공격은 최소 200건이 됐어요.",
+      "tag": "war", "tagLabel": "속보·이란", "breaking": true, "important": false,
+      "keywords": ["호르무즈", "협상"],
+      "title": "이란 \"호르무즈 계속 봉쇄\", 미국과 협상은 멈춰",
+      "summary": "선박 공격 범위도 넓혔다고 했어요.",
       "details": [
-        "12월 17일까지 24시간 동안 걸프와 오만만에서 유조선 최소 8척이 공격받았어요. 전쟁이 시작된 뒤 하루 기준으로 가장 많아요.",
-        "AFP 집계로 전쟁 뒤 호르무즈 주변 상선 공격은 최소 200건이고, 국제해사기구에 따르면 선원 최소 27명이 숨졌어요. 해협 통행량은 전쟁 전보다 약 80% 줄었어요.",
-        "이란 혁명수비대는 허가받지 않은 항로를 지나던 유조선 2척이 기뢰에 부딪혀 불이 났다고 주장했어요.",
-        "나와의 연결: 기름값이 높게 버티면 한국 물가와 금리에 부담이 돼요. 채권은 이자 위주로 만기까지 보유하는 계획을 유지하면 돼요."
+        "이란은 호르무즈 해협을 계속 닫아 두겠다고 밝혔고, 선박 공격 범위를 넓혔다고 했어요. 미국과의 협상은 멈춘 상태예요.",
+        "앞서 17일까지 하루 새 유조선 최소 8척이 공격받았고, 이란은 해협 운영의 새 단계를 예고했어요.",
+        "미국은 해상 봉쇄와 석유 제재로 이란의 원유 수출을 막고 있어요.",
+        "나와의 연결: 해협 긴장이 길어지면 유가와 한국 물가가 올라 금리 인상 압력이 커질 수 있어요."
       ],
-      "note": "8척 집계와 기뢰 피해는 독립적인 피해 조사가 아직 없어요.",
+      "note": "공격 범위 확대는 이란 측 주장이고, 독립적인 확인은 없어요.",
       "sources": [
-        {"title": "Free Malaysia Today (AFP)", "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/at-least-200-ships-attacked-in-hormuz-since-start-of-war"},
-        {"title": "US News America (Al Jazeera 인용)", "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"},
+        {"title": "Early Bulletin", "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/39dc3da8-41d8-416d-8f9d-3fa86d45f1be"},
         {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like"}
       ]
     },
     {
-      "tag": "war",
-      "tagLabel": "속보·이란",
-      "breaking": true,
-      "important": false,
-      "keywords": ["트럼프", "새 제재"],
-      "title": "트럼프 \"이란 원유 수출 0\", 미국은 새 제재 추가",
-      "summary": "해상 봉쇄에 석유 거래 제재까지 더했어요.",
+      "tag": "econ", "tagLabel": "유가", "breaking": false, "important": false,
+      "keywords": ["브렌트유", "6%"],
+      "title": "브렌트유 한 주 새 6% 올라 90달러 넘어",
+      "summary": "유조선 공격이 이어지며 공급 걱정이 커졌어요.",
       "details": [
-        "트럼프 대통령은 15일 미국 해군 봉쇄로 이란의 해상 원유 수출이 하루 약 200만 배럴에서 0으로 줄었다고 말했어요. 이란 원유 수출이 2주 안에 완전히 막힐 수 있다고도 했어요.",
-        "미 국무부는 18일 이란의 석유·석유화학 거래를 겨냥한 새 제재를 발표했어요.",
-        "독일·프랑스·영국·사우디·튀르키예 등 8개국 외교장관은 베를린에서 호르무즈의 자유 항행을 요구했어요."
+        "18일 브렌트유는 배럴당 90.01달러로 마감해 한 주 동안 6.18% 올랐어요. WTI는 81.25달러로 한 주 5.25% 올랐어요.",
+        "중동 유조선 공격이 다시 늘어난 것이 컸어요. 다만 중동 원유 수출이 전쟁 전 수준을 넘었다는 분석과 내년 공급 과잉 전망이 상승을 눌렀어요.",
+        "나와의 연결: 기름값이 오르면 한국 물가와 금리가 함께 오를 수 있어요. 채권은 만기까지 보유하는 계획이면 이자 수익에는 영향이 적어요."
       ],
-      "note": "워싱턴포스트는 이란이 배끼리 옮겨 싣는 방식으로 일부 석유 제품을 아직 내보낸다고 보도했어요. 새 제재 대상 이름은 확인되지 않았어요.",
+      "note": "지난 브리핑의 브렌트유 88.23달러는 잘못된 값이었어요. 로이터 90.01달러, WSJ 90.02달러로 조금 달라요.",
       "sources": [
-        {"title": "Gulf News", "url": "https://gulfnews.com/world/mena/trump-says-irans-seaborne-crude-oil-exports-down-to-zero-1.500785381"},
-        {"title": "Gulf News", "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327"},
-        {"title": "US News America", "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"}
+        {"title": "EnergyNow (Reuters·WSJ 인용)", "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"}
       ]
     },
     {
-      "tag": "econ",
-      "tagLabel": "금리",
-      "breaking": false,
-      "important": true,
-      "keywords": ["일본은행", "1.5%"],
-      "title": "일본은행 금리 1.5%로 인상, 31년 만에 최고",
-      "summary": "올해만 세 번째 인상인데 엔화는 그대로였어요.",
+      "tag": "kr", "tagLabel": "북한", "breaking": false, "important": false,
+      "keywords": ["김정은", "중요 연설"],
+      "title": "김정은, 전원회의서 '중요 연설'…2027년 방향 제시",
+      "summary": "회의 둘째 날 내년 국정 방향을 말했어요.",
       "details": [
-        "일본은행이 18일 기준금리를 0.25%p 올려 1.5%로 정했어요. 1995년 이후 가장 높고, 위원 9명 중 7명이 찬성했어요.",
-        "일본은행은 내년에도 더 올릴 수 있다는 뜻을 비쳤어요.",
-        "그래도 엔화는 달러당 161엔 안팎에서 거의 움직이지 않았어요. 미국도 금리를 올리고 있어서예요.",
-        "나와의 연결: 엔 예수금은 아주 적지만, 일본 ETF에 관심이 있다면 엔화가 약한 지금 흐름을 지켜볼 만해요."
+        "조선중앙통신에 따르면 김정은 위원장은 19일 노동당 전원회의 둘째 날 중요 연설을 했어요.",
+        "2027년 일을 더 빠르고 실질적으로 해내자는 방향을 말했지만, 자세한 내용은 공개되지 않았어요.",
+        "회의에서는 2027년 예산과 법 집행 기관 강화도 다루고 있어요. 트럼프 대통령은 내년 김 위원장과 만나고 싶다고 했어요.",
+        "나와의 연결: 핵 관련 발표가 나오면 원/달러 환율이 오를 수 있어요."
       ],
+      "note": "핵 무력 강화 추가 조치는 로이터의 예상이고, 북한 발표로는 아직 확인되지 않았어요.",
       "sources": [
-        {"title": "The Star (Reuters)", "url": "https://www.thestar.com.my/business/business-news/2026/12/18/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes"},
-        {"title": "US News America", "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"}
+        {"title": "Reuters (Yahoo)", "url": "https://www.yahoo.com/news/world/articles/north-korean-leader-kim-makes-213133818.html"},
+        {"title": "Korea Times (연합)", "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261219/n-korean-leader-presides-over-key-party-meeting-to-set-2027-policy-direction-state-media"}
       ]
     },
     {
-      "tag": "econ",
-      "tagLabel": "증시",
-      "breaking": false,
-      "important": false,
-      "keywords": ["S&P 500", "사흘"],
-      "title": "S&P 500 사흘 새 5.9% 올라, 4월 이후 최고 랠리",
-      "summary": "마이크론은 실적 전망 실망에 6% 넘게 내렸어요.",
+      "tag": "econ", "tagLabel": "금", "breaking": false, "important": true,
+      "keywords": ["금값", "2주"],
+      "title": "금값 2주 연속 하락, 미국 1월 인상 베팅에",
+      "summary": "달러가 강해지며 금값이 약 3,656달러로 내렸어요.",
       "details": [
-        "18일 뉴욕에서 S&P 500이 1.46% 올라 7,301에, 나스닥은 1.92%, 다우는 1.23% 올랐어요. 사흘 동안 5.9% 올랐어요.",
-        "마이크론은 다음 분기 전망이 약하다고 밝혀 6.22% 내렸어요.",
-        "미 10년물 금리는 4.98%였고, 예측시장은 1월 0.25%p 인상 가능성을 80%대로 봐요. 브렌트유는 1.59% 내려 88.23달러였어요.",
-        "나와의 연결: 미국 금리가 더 오르면 달러 정기예금을 만기마다 더 높은 금리로 다시 넣을 수 있어요."
+        "금 현물은 18일 온스당 약 3,656달러로 하루 1.3%, 한 주 약 2% 내렸어요. 두 주 연속 하락이에요.",
+        "연준의 1월 추가 인상 가능성이 약 85%로 보이고, 유럽중앙은행과 일본은행도 금리를 올리면서 이자가 없는 금의 매력이 줄었어요.",
+        "달러지수는 106 안팎으로 21개월 만에 가장 높은 수준 근처예요.",
+        "나와의 연결: 금현물 ETF 비중은 작지만 헤지 역할이에요. 금값이 내려갈 땐 정한 비중보다 많이 줄었는지만 확인해 보세요."
       ],
-      "note": "1월 인상 확률은 매체마다 조금씩 달라요.",
+      "note": "금값은 한 매체의 18일 장중 값이에요. 종가는 조금 다를 수 있어요.",
       "sources": [
-        {"title": "The Closing Look", "url": "https://closinglook.substack.com/p/friday-december-18-2026"},
-        {"title": "US News America", "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"},
-        {"title": "Korea Times", "url": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally"}
+        {"title": "FinanceFeeds", "url": "https://financefeeds.com/gold-price-today-3656-friday-second-weekly-loss-fed-hike-bets-bull-3854-bear-3611/"},
+        {"title": "PMI Precious Metals Week in Review", "url": "https://blog.pmi.ky/2026/12/18/the-precious-metals-week-in-review-december-18th-2026/"}
       ]
     },
     {
-      "tag": "kr",
-      "tagLabel": "북한",
-      "breaking": false,
-      "important": false,
-      "keywords": ["전원회의", "핵"],
-      "title": "북한 연말 전원회의 진행 중, 핵 강화 예고",
-      "summary": "김정은 위원장이 회의를 직접 이끌어요.",
+      "tag": "etc", "tagLabel": "필리핀", "breaking": false, "important": false,
+      "keywords": ["사라 두테르테", "파면"],
+      "title": "필리핀 상원, 사라 두테르테 부통령 파면",
+      "summary": "설명되지 않은 재산 혐의로 유죄가 나왔어요.",
       "details": [
-        "조선중앙통신에 따르면 노동당 전원회의가 18일 평양에서 김정은 위원장 사회로 열렸어요.",
-        "올해 정책을 돌아보고 2027년 과제를 정하는데, 핵 무력을 강화하는 추가 조치도 내놓을 거라고 했어요.",
-        "트럼프 대통령이 내년 김정은 위원장과 만날 수 있다고 한 만큼 북한의 반응도 관심이에요.",
-        "나와의 연결: 북한 긴장이 커지면 원/달러 환율이 오를 수 있어요."
+        "필리핀 상원은 17일 탄핵 재판에서 사라 두테르테 부통령에게 유죄를 선고해 자리에서 물러나게 했어요. 15명이 유죄, 4명이 무죄, 1명이 기권했어요.",
+        "남은 혐의는 신고하지 않은 약 1,300만 달러의 재산이었어요. 두테르테 부통령은 잘못이 없다고 했어요.",
+        "2028년 대선 도전에도 큰 타격이 될 것으로 보여요."
       ],
+      "note": "앞으로 공직 출마가 금지되는지는 매체마다 설명이 달라요.",
       "sources": [
-        {"title": "Reuters (Yahoo)", "url": "https://uk.news.yahoo.com/north-korea-says-convened-key-214848873.html"},
-        {"title": "SBS", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900772"}
+        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/amp/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"},
+        {"title": "Gulf News", "url": "https://gulfnews.com/world/asia/philippines/philippines-vice-president-sara-duterte-convicted-in-impeachment-trial-removed-from-office-1.500787167"}
       ]
     },
     {
-      "tag": "etc",
-      "tagLabel": "대만",
-      "breaking": false,
-      "important": false,
-      "keywords": ["미 국무부", "대만"],
-      "title": "미 국무부 \"대만 정책 그대로\", 하원은 조선 협력안",
-      "summary": "중국이 전한 트럼프 발언은 부정확하다고 했어요.",
+      "tag": "etc", "tagLabel": "유엔", "breaking": false, "important": false,
+      "keywords": ["유엔", "11번째"],
+      "title": "유엔 차기 사무총장, 11번째 투표도 결론 못 내",
+      "summary": "구테흐스 총장은 12월 31일에 떠나요.",
       "details": [
-        "중국은 미중 정상 만찬 뒤 미국이 대만 지도자의 생각과 행동을 지지하지 않는다고 발표했어요. 미 국무부는 18일 이 인용이 부정확하고 대만 정책은 바뀌지 않았다고 밝혔어요.",
-        "대만은 트럼프 대통령의 140억 달러 무기 판매 승인을 아직 기다리고 있어요.",
-        "미 하원 중국특위는 미국·일본·한국 조선을 묶어 대만 해군 함정을 만들자는 보고서를 냈어요. 한화의 미국 조선소 경험도 언급했어요.",
-        "나와의 연결: 친척이 있는 대만을 두고 미중이 말싸움 중이에요. TSM·대만테크 ETF를 갖고 있다면 대만 정책 소식을 함께 보세요."
+        "유엔 안전보장이사회가 구테흐스 사무총장의 후임을 정하는 11번째 비공식 투표에서도 합의하지 못했어요.",
+        "구테흐스 총장의 임기는 12월 31일에 끝나서, 안보리는 임시 대행을 세우는 방안을 논의하고 있어요."
       ],
-      "note": "국무부 관계자는 이름을 밝히지 않았어요.",
       "sources": [
-        {"title": "Taipei Times (Reuters)", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/19/2003869728"},
-        {"title": "Taipei Times", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/19/2003869740"},
-        {"title": "AEI·ISW", "url": "https://www.aei.org/commentary/china-taiwan-update-december-18-2026/"}
+        {"title": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"},
+        {"title": "Korea Times (AP)", "url": "https://koreatimes.co.kr/world/20261217/with-time-running-out-un-fails-to-agree-on-successor-to-guterres-for-11th-time"}
       ]
     },
     {
-      "tag": "war",
-      "tagLabel": "우크라",
-      "breaking": false,
-      "important": false,
-      "keywords": ["성탄", "휴전"],
-      "title": "러시아, 성탄·새해 48시간 휴전 3번 예고",
-      "summary": "24일부터 세 차례 공격을 멈추겠다고 했어요.",
+      "tag": "war", "tagLabel": "우크라", "breaking": false, "important": false,
+      "keywords": ["포로", "1,002명"],
+      "title": "우크라, 이틀간 포로 1,002명 돌려받아…최대 교환",
+      "summary": "전쟁이 시작된 뒤 가장 큰 포로 교환이에요.",
       "details": [
-        "러시아 국방부는 푸틴 대통령 지시로 12월 24~26일, 12월 31일~1월 2일, 1월 6~8일에 48시간씩 휴전하겠다고 밝혔어요.",
-        "러시아는 우크라이나가 따르지 않으면 대응하겠다고 경고했어요. 젤렌스키 대통령은 휴전을 지지하며 다시 전쟁으로 돌아가지 않기를 바란다고 했어요.",
-        "이번 발표는 11일 트럼프·푸틴 통화 뒤에 나왔어요."
+        "우크라이나는 이틀에 걸쳐 500명과 502명, 모두 1,002명의 포로를 러시아에서 돌려받았어요.",
+        "교환 중에도 러시아의 공격은 이어졌어요. 러시아는 24일부터 성탄·새해 휴전을 세 번 하겠다고 예고했어요."
       ],
-      "note": "정확한 시작 시각은 매체마다 조금 달라요.",
+      "note": "러시아는 18일 밤 우크라이나가 크림대교를 공격했다고 주장했지만 다른 매체 확인은 아직 없어요.",
       "sources": [
-        {"title": "AP (ADN)", "url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/"},
-        {"title": "Kyiv Independent", "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"}
+        {"title": "Kyiv Independent", "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/"},
+        {"title": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"}
       ]
     },
     {
-      "tag": "etc",
-      "tagLabel": "미국",
-      "breaking": false,
-      "important": false,
-      "keywords": ["엡스타인", "거부권"],
-      "title": "미 의회, 엡스타인 파일법 거부권 뒤집어",
-      "summary": "상원 98대 1, 하원 415대 5로 통과시켰어요.",
+      "tag": "etc", "tagLabel": "대만", "breaking": false, "important": false,
+      "keywords": ["라이 총통", "화재"],
+      "title": "대만 군함 화재로 1명 숨져, 라이 총통 조사 지시",
+      "summary": "용접 중 불이 나 하사 1명이 숨졌어요.",
       "details": [
-        "미국 의회가 트럼프 대통령이 거부한 엡스타인 파일 추가 공개법을 다시 통과시켜 거부권을 무효로 만들었어요. 대통령 서명 없이 법이 돼요.",
-        "법무부는 이 법에 맞서 소송을 내겠다고 밝혔어요.",
-        "상원은 같은 날 농업법도 88대 9로 통과시켰어요."
+        "18일 대만 이란현 쑤아오 해군항에서 호위함 이양함을 용접하다 불이 났어요. 하사 1명이 숨지고 2명이 연기를 마셔 치료받고 있어요.",
+        "라이칭더 총통은 19일 국방부와 해군에 원인 조사와 안전 점검, 유족 지원을 지시했어요.",
+        "나와의 연결: 친척이 있는 대만의 소식이에요. 사고는 군 내부 안전 문제로, 양안 긴장과는 관계가 없어요."
       ],
+      "note": "대만 중앙통신(CNA)을 인용한 타이베이타임스 한 곳에서 확인했어요.",
       "sources": [
-        {"title": "Just Security", "url": "https://justsecurity.org/179779/early-edition-december-18-2026"},
-        {"title": "US News America (BBC 인용)", "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"}
+        {"title": "Taipei Times (CNA)", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869786"}
       ]
     },
     {
-      "tag": "etc",
-      "tagLabel": "보건",
-      "breaking": false,
-      "important": false,
-      "keywords": ["콩고", "에볼라"],
-      "title": "콩고 에볼라 사망 6,710명, 백신 없는 변종",
-      "summary": "확진자는 1만 3천 명을 넘었어요.",
+      "tag": "etc", "tagLabel": "기후", "breaking": false, "important": false,
+      "keywords": ["엘니뇨", "페루"],
+      "title": "엘니뇨 폭우, 페루 산사태로 최소 13명 숨져",
+      "summary": "에콰도르·파라과이도 홍수 피해를 입었어요.",
       "details": [
-        "세계보건기구에 따르면 콩고민주공화국 에볼라 확진자는 12월 15일까지 13,392명, 사망자는 6,710명이에요.",
-        "이번 분디부교 변종은 승인된 백신이나 전용 치료제가 없어요.",
-        "IMF는 에볼라 대응을 포함해 콩고에 약 7억 5,500만 달러 지원을 풀었어요."
+        "강한 엘니뇨로 남미에 폭우가 이어지면서 페루 안데스 우안카벨리카 지역에서 산사태가 나 최소 13명이 숨졌어요.",
+        "에콰도르 서부에서도 홍수로 사망자와 실종자가 나왔고, 파라과이에서는 수만 명이 집을 떠났어요."
       ],
-      "note": "수치는 WHO 발표를 인용한 매체 한 곳에서 확인했어요.",
+      "note": "페루 사망자는 13명에서 21명까지 매체마다 달라요.",
       "sources": [
-        {"title": "US News America (WHO·Reuters 인용)", "url": "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"}
+        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13"},
+        {"title": "Watchers", "url": "https://watchers.news/2026/12/17/huancavelica-landslide-peru/"},
+        {"title": "Early Bulletin", "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/9e9dee70-c0af-46bd-8395-3dceef739f0d"}
       ]
     }
   ],
   "watch": [
-    "한미 무역적자·관세 후속 협의와 미국 측 공식 발표",
-    "북한 전원회의 결론과 핵 강화 조치",
-    "호르무즈 유조선 공격과 브렌트유 90달러 돌파 여부",
+    "월요일 서울 시장의 원/달러 환율과 주한미군 발언 반응",
+    "북한 전원회의 결론과 핵 관련 발표",
+    "호르무즈 유조선 공격과 브렌트유 90달러 유지 여부",
     "23일 미국 물가(PCE)와 24일 시작되는 러시아 휴전"
   ]
 }
