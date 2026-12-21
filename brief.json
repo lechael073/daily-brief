@@ -1,340 +1,181 @@
 {
- "date": "2026-12-21",
- "updatedLabel": "12/21 22:00",
- "kicker": "오늘의 한 줄",
- "headline": "코스피 2.7% 급등에 뉴욕 선물도 상승, 미 금리는 5% 코앞",
- "subhead": "북한 전원회의 결정과 미국 하원의 AI칩 표결이 다음 관심사예요.",
- "advice": "빅테크가 다시 오르는 분위기예요. ETF와 겹치는 기술주 비중이 정해 둔 상한을 넘었는지 점검해 보세요.",
- "marketsAsOf": "12/18 뉴욕 · 12/21 서울 마감 기준",
- "markets": [
-  {
-   "label": "미 10년물",
-   "value": "4.98%",
-   "change": "-0.01%p",
-   "dir": "down"
-  },
-  {
-   "label": "미 2년물",
-   "value": "4.81%",
-   "change": "보합",
-   "dir": "flat"
-  },
-  {
-   "label": "미 기준금리",
-   "value": "4.00~4.25%",
-   "change": "12/9 +0.25%p",
-   "dir": "up"
-  },
-  {
-   "label": "한은 기준금리",
-   "value": "3.25%",
-   "change": "유지",
-   "dir": "flat"
-  },
-  {
-   "label": "S&P 500",
-   "value": "7,301",
-   "change": "+1.46%",
-   "dir": "up"
-  },
-  {
-   "label": "코스피",
-   "value": "5,290.34",
-   "change": "+2.72%",
-   "dir": "up"
-  }
- ],
- "stories": [
-  {
-   "tag": "econ",
-   "tagLabel": "증시",
-   "breaking": false,
-   "important": true,
-   "keywords": [
-    "2.72%",
-    "5%"
-   ],
-   "title": "코스피 2.72% 급등, 미 금리는 5% 코앞",
-   "summary": "뉴욕 선물도 오르며 연말 상승을 기대해요.",
-   "details": [
-    "21일 코스피는 139.86포인트 오른 5,290.34에 마감했어요. 외국인은 12거래일째 순매도했어요.",
-    "원/달러 환율은 5.7원 내린 1,332.4원이에요. 12월 1~20일 수출은 1년 전보다 83.5% 늘었어요.",
-    "밤 9시 15분쯤 S&P 500 선물은 0.51% 올랐어요. 미 10년물 금리는 장중 4.999%까지 보였어요. 시장은 1월 미국 금리 인상 확률을 약 83%로 봐요.",
-    "나와의 연결: 금리가 오르면 장기채 가격은 내려가요. 만기까지 들고 갈 채권이라면 하루 변동에 서두를 필요는 없어요."
-   ],
-   "sources": [
+  "date": "2026-12-22",
+  "updatedLabel": "12/22 07:00",
+  "kicker": "오늘의 한 줄",
+  "headline": "미 10년물 금리 5% 넘어, 뉴욕 증시는 4일 연속 상승",
+  "subhead": "미 하원이 AI칩 수출통제법을 331대 0으로 통과시켜 이제 트럼프 서명만 남았어요.",
+  "advice": "미 10년물이 5%를 넘었어요. 채권은 한 번에 사지 말고 금리가 오를 때 나눠 담는 원칙을 지켜 보세요.",
+  "marketsAsOf": "12/21 뉴욕 · 12/21 서울 마감 기준 (2년물은 12/18)",
+  "markets": [
+    {"label": "미 10년물", "value": "5.01%", "change": "+0.03%p", "dir": "up"},
+    {"label": "미 2년물", "value": "4.81%", "change": "12/18 기준", "dir": "flat"},
+    {"label": "미 기준금리", "value": "4.00~4.25%", "change": "12/9 +0.25%p", "dir": "up"},
+    {"label": "한은 기준금리", "value": "3.25%", "change": "유지", "dir": "flat"},
+    {"label": "S&P 500", "value": "7,349", "change": "+0.66%", "dir": "up"},
+    {"label": "코스피", "value": "5,290.34", "change": "+2.72%", "dir": "up"}
+  ],
+  "stories": [
     {
-     "title": "이투데이",
-     "url": "https://www.etoday.co.kr/news/view/2663566"
+      "tag": "econ",
+      "tagLabel": "금리",
+      "breaking": false,
+      "important": true,
+      "keywords": ["5%"],
+      "title": "미 10년물 금리 5% 넘어, 뉴욕은 4일째 올라",
+      "summary": "AI 주식이 다시 힘을 내며 증시가 올랐어요.",
+      "details": [
+        "21일 S&P 500은 0.66% 오른 7,349.16, 나스닥은 0.52% 오른 25,017.28에 마감했어요. 10월 이후 가장 긴 상승이에요.",
+        "미 10년물 국채 금리는 4.98%에서 5.01%로 올랐어요. 브렌트유도 0.7% 올라 90.61달러가 됐어요.",
+        "시장은 1월 미국 금리 인상 확률을 약 83%로 봐요. 연준 위원 다수는 내년에 적어도 두 번 올릴 것으로 예상해요.",
+        "나와의 연결: 금리가 오르면 새로 사는 채권 이자는 높아지지만, 이미 산 장기채 값은 내려가요. 만기 보유 계획이면 서두를 필요는 없어요."
+      ],
+      "sources": [
+        {"title": "BNN Bloomberg (AP)", "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"},
+        {"title": "Yahoo Finance (AP)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"},
+        {"title": "Profile News", "url": "https://www.profilenews.com/en/gold-and-oil-prices-december-21-2026/"}
+      ]
     },
     {
-     "title": "뉴스핌",
-     "url": "https://www.newspim.com/news/view/20261221001201"
+      "tag": "econ",
+      "tagLabel": "반도체",
+      "breaking": false,
+      "important": true,
+      "keywords": ["331대 0"],
+      "title": "미 하원, AI칩 수출통제법 331대 0 통과",
+      "summary": "상원도 통과해 트럼프 대통령 서명만 남았어요.",
+      "details": [
+        "미국 하원은 21일 AI 반도체 수출을 더 엄격히 막는 98쪽짜리 법안을 반대 없이 통과시켰어요. 상원은 주말에 이미 만장일치로 통과시켰어요.",
+        "수출하는 칩에 위치 확인 기능을 넣게 하고, 위반 처벌을 무겁게 하고, 동맹국과 반도체 장비 수출을 함께 막도록 했어요.",
+        "엔비디아의 블랙웰 칩을 중국에 팔지 못하게 하고, 일부 칩을 중국에 팔 때 의회에 알리게 했어요. 엔비디아 주가는 이날 0.2% 올랐어요.",
+        "나와의 연결: 엔비디아·TSMC·삼성전자와 반도체 ETF가 함께 영향을 받을 수 있어요. 겹치는 반도체 비중을 한 번 확인해 보세요."
+      ],
+      "sources": [
+        {"title": "News4JAX (AP)", "url": "https://www.news4jax.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"},
+        {"title": "Yahoo (Reuters)", "url": "https://www.yahoo.com/news/politics/articles/us-house-representatives-approves-chips-213655396.html"}
+      ]
     },
     {
-     "title": "WNCY (Reuters)",
-     "url": "https://wncy.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/"
+      "tag": "war",
+      "tagLabel": "이란전쟁",
+      "breaking": false,
+      "important": false,
+      "keywords": ["이란"],
+      "title": "이란, 가스 부족에 오늘 전국 관공서 닫아",
+      "summary": "이번 달 들어 세 번째 문 닫기예요.",
+      "details": [
+        "이란 정부는 22일 하루 전국 관공서와 공공기관 문을 닫기로 했어요. 에너지를 아끼려는 조치예요. 은행 일부와 치안 기관은 문을 열어요.",
+        "이란 내무부는 하루 가스가 1억 3,000만㎥ 모자란다고 밝혔어요. 미국의 해상 봉쇄와 전쟁 피해가 겹쳤어요.",
+        "이란 혁명수비대 지휘관은 원할 때 미국의 봉쇄를 깰 수 있다고 주장했어요. 미군은 이 전쟁에 태평양사령부 병력 약 1만 9,000명을 돌려 쓰고 있다고 밝혔어요.",
+        "나와의 연결: 미군이 중동에 묶이면 한반도·대만 주변 대비에 빈틈이 생길 수 있다는 우려가 나와요."
+      ],
+      "note": "학교 수업 방식은 매체마다 다르게 전해졌어요. 미군 병력 이동은 미 해군 제독 발언을 전한 내용이에요.",
+      "sources": [
+        {"title": "Iran International", "url": "https://www.iranintl.com/en/202612208092"},
+        {"title": "Ticker News", "url": "https://tickernews.co/iran-orders-nationwide-shutdown-to-save-gas/"},
+        {"title": "Al Jazeera 라이브", "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"},
+        {"title": "American Legion", "url": "https://www.legion.org/information-center/news/security/2026/december/five-things-to-know-dec-21-2026"}
+      ]
+    },
+    {
+      "tag": "kr",
+      "tagLabel": "북한",
+      "breaking": false,
+      "important": false,
+      "keywords": ["21번"],
+      "title": "북한 전원회의 계속, 올해 탄도미사일 21번",
+      "summary": "핵 정책과 대미 메시지가 나올지 주목돼요.",
+      "details": [
+        "북한 노동당 전원회의가 18일 시작돼 이어지고 있어요. 김정은 위원장은 19일 중요 연설을 했지만 내용은 아직 공개되지 않았어요.",
+        "한국군은 북한이 올해 탄도미사일을 21번 쐈다고 봐요. 지난해 전체 6번보다 크게 늘었어요.",
+        "트럼프 대통령은 내년에 김 위원장을 만날 것이라고 했지만, 실제로 잡힌 일정은 없어요.",
+        "나와의 연결: 결정서에 핵 강화 내용이 강하게 담기면 원/달러 환율과 한국 증시가 흔들릴 수 있어요."
+      ],
+      "sources": [
+        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised"},
+        {"title": "경향신문 영문", "url": "https://www.khan.co.kr/en/article/202612201041017/"}
+      ]
+    },
+    {
+      "tag": "kr",
+      "tagLabel": "한국",
+      "breaking": false,
+      "important": false,
+      "keywords": ["조희대"],
+      "title": "헌재, 조희대 대법원장 탄핵심판 속도",
+      "summary": "29일 첫 준비 재판이 열려요.",
+      "details": [
+        "국회는 10일 조희대 대법원장 탄핵소추안을 통과시켰어요. 대법원장 탄핵 심판은 헌정사상 처음이에요.",
+        "조 대법원장 측은 21일 첫 답변서를 내고 국회가 든 탄핵 사유 6가지를 모두 반박했어요. 국회의 권한 남용이라고 주장했어요.",
+        "헌법재판소는 29일 오후 3시 첫 변론준비기일을 열어요. 23일에는 서울중앙지법 판사들이 사법 독립을 논의하는 회의를 해요."
+      ],
+      "note": "탄핵 사유의 구체적인 내용은 확인한 기사에 나오지 않았어요.",
+      "sources": [
+        {"title": "SBS", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901916"},
+        {"title": "경향신문 영문", "url": "https://www.khan.co.kr/en/article/202612170923067/"}
+      ]
+    },
+    {
+      "tag": "etc",
+      "tagLabel": "대만",
+      "breaking": false,
+      "important": false,
+      "keywords": ["대만"],
+      "title": "미국 \"중국의 트럼프 대만 발언 전달은 부정확\"",
+      "summary": "백악관은 대만 정책이 그대로라고 했어요.",
+      "details": [
+        "중국은 미중 정상회담 뒤 미국이 대만 지도자의 생각과 행동을 지지하지 않는다고 전했어요.",
+        "미 국무부 당국자는 18일 중국의 설명이 부정확하다고 했고, 백악관 당국자도 칩 수출과 대만 정책이 바뀌지 않았다고 했어요.",
+        "대만 외교부는 미국과 긴밀히 연락하고 있다며 중국이 사실을 왜곡한다고 밝혔어요.",
+        "나와의 연결: 대만 친척이 사는 곳의 안보와 대만 반도체 주식 모두 미국의 태도에 따라 흔들릴 수 있어요."
+      ],
+      "sources": [
+        {"title": "AEI·ISW", "url": "https://www.aei.org/commentary/china-taiwan-update-december-18-2026/"},
+        {"title": "The Taiwan Times", "url": "https://thetaiwantimes.com/en/world-view/daily/2026-12-20"}
+      ]
+    },
+    {
+      "tag": "war",
+      "tagLabel": "우크라",
+      "breaking": false,
+      "important": false,
+      "keywords": ["크림대교"],
+      "title": "크림대교 철도 재개, 성탄 휴전 앞둬",
+      "summary": "48시간씩 세 번 휴전하기로 했어요.",
+      "details": [
+        "우크라이나는 주말에 드론과 로켓으로 크림대교를 20번 넘게 맞혔다고 밝혔어요. 철도 운행은 21일 다시 시작됐어요.",
+        "러시아와 우크라이나는 성탄절 무렵부터 48시간 휴전을 세 차례 하기로 했어요.",
+        "캐나다는 우크라이나의 2027년 예산을 돕기 위해 31억 5,000만 달러를 주기로 했어요."
+      ],
+      "note": "다리 피해 규모는 AP가 독립적으로 확인하지 못했어요.",
+      "sources": [
+        {"title": "American Legion", "url": "https://www.legion.org/information-center/news/security/2026/december/five-things-to-know-dec-21-2026"},
+        {"title": "Dhaka Tribune (AFP)", "url": "https://www.dhakatribune.com/world/europe/428157/ukraine-stages-new-attack-on-crimea-bridge"}
+      ]
+    },
+    {
+      "tag": "etc",
+      "tagLabel": "날씨",
+      "breaking": false,
+      "important": false,
+      "keywords": ["시애틀"],
+      "title": "시애틀 성탄 앞 폭설, 항공편 500편 취소",
+      "summary": "수십만 가구가 전기를 쓰지 못했어요.",
+      "details": [
+        "크리스마스를 앞두고 미국 시애틀에 예상보다 많은 눈이 내려 시애틀·타코마 공항이 밤새 멈췄어요.",
+        "항공편 500편 넘게 취소됐고, 21일 아침까지 30만 가구 넘게 전기가 끊겼어요.",
+        "나와의 연결: 연말에 미국 서부를 오가는 친척이 있다면 항공편 지연을 미리 확인해 보세요."
+      ],
+      "note": "정전 규모는 매체마다 30만~47만 가구로 다르게 전해졌어요. 베이 지역 피해 소식은 확인되지 않았어요.",
+      "sources": [
+        {"title": "The Standard (Reuters 사진)", "url": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026"},
+        {"title": "MyNorthwest", "url": "https://mynorthwest.com/local/flights-canceled-sea-winter-storm/4193663?show=comments"}
+      ]
     }
-   ]
-  },
-  {
-   "tag": "kr",
-   "tagLabel": "북한",
-   "breaking": false,
-   "important": true,
-   "keywords": [
-    "김정은"
-   ],
-   "title": "트럼프 \"내년 김정은 만날 수도\", 북한은 침묵",
-   "summary": "노동당 결정서에 답이 담길지가 관심이에요.",
-   "details": [
-    "트럼프 대통령은 18일 한미 정상회담에서 내년에 김정은 위원장을 만날 수 있다고 말했어요.",
-    "북한은 21일 김 위원장이 이끄는 정치국 확대회의에서 전원회의 결정서 초안을 최종 심의한다고 예고했어요.",
-    "북한은 핵 능력 강화를 주요 안건으로 예고했지만, 핵과 대미 정책 내용은 아직 공개하지 않았어요.",
-    "나와의 연결: 결과에 따라 원/달러 환율과 한국 증시가 움직일 수 있어요."
-   ],
-   "sources": [
-    {
-     "title": "아주경제",
-     "url": "https://ajunews.com/view/20261221172215144"
-    },
-    {
-     "title": "Korea Times (연합)",
-     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261221/n-korea-holds-key-party-meeting-for-3rd-day-to-deliberate-draft-decisions"
-    },
-    {
-     "title": "뉴스핌",
-     "url": "https://www.newspim.com/news/view/20261221000008"
-    }
-   ]
-  },
-  {
-   "tag": "war",
-   "tagLabel": "중동",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "후티",
-    "1명"
-   ],
-   "title": "후티, 사우디 지잔항 공격해 1명 숨져",
-   "summary": "호르무즈 선박 피격과 겹쳐 긴장이 커졌어요.",
-   "details": [
-    "사우디 당국은 21일 예멘 후티가 지잔항 부두를 공격해 필리핀 노동자 1명이 숨지고 2명이 다쳤다고 밝혔어요. 불은 꺼졌고 항구 운영에는 영향이 없다고 했어요.",
-    "호르무즈 해협에서는 화물선과 유조선이 따로 공격받아 불이 났어요. 이란 혁명수비대 지휘관은 미국의 해상 봉쇄를 깰 준비가 됐다고 주장했어요.",
-    "20일 이란 테헤란 서쪽에서는 차가 폭발해 기술 전문가와 운전기사가 숨졌어요. 이란 타스님통신은 암살이라고 보도했어요.",
-    "나와의 연결: 브렌트유는 90.84달러까지 올랐다가 한국 시각 저녁 89.76달러로 내려왔어요. 유가가 높으면 한국 물가와 금리에 부담이 돼요."
-   ],
-   "sources": [
-    {
-     "title": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
-    },
-    {
-     "title": "Al Jazeera 라이브",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
-    },
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know"
-    },
-    {
-     "title": "Invezz",
-     "url": "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/"
-    }
-   ],
-   "note": "테헤란 차량 폭발은 배후를 밝힌 곳이 없고 피해자 신원도 공식 확인되지 않았어요."
-  },
-  {
-   "tag": "econ",
-   "tagLabel": "반도체",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "AI칩"
-   ],
-   "title": "미 하원, AI칩 수출 통제 22일 새벽 표결",
-   "summary": "한국 시각 22일 새벽 6시쯤으로 예상돼요.",
-   "details": [
-    "미국 상원은 20일 반대 없이 AI 반도체의 중국 수출을 더 막는 법안을 통과시켰어요.",
-    "하원 표결은 미국 동부 21일 오후 4시쯤으로 예상돼요. 3분의 2가 찬성해야 하고, 그대로 통과되면 대통령에게 넘어가요.",
-    "칩 위치 확인, 의회 감독 강화, 동맹국과의 장비 수출 공동 통제 등이 관련 법안의 핵심이에요.",
-    "나와의 연결: 미국·한국·대만 반도체 주식이 함께 흔들릴 수 있어요. ETF까지 합쳐 반도체 비중이 겹치는지 확인해 보세요."
-   ],
-   "sources": [
-    {
-     "title": "TechTimes",
-     "url": "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm"
-    },
-    {
-     "title": "AJU PRESS",
-     "url": "https://www.ajupress.com/view/20261221095424411"
-    }
-   ],
-   "note": "표결 결과는 아직 나오지 않았어요."
-  },
-  {
-   "tag": "etc",
-   "tagLabel": "중국군",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "랴오닝함"
-   ],
-   "title": "중국 항모 랴오닝함, 두 달 훈련 뒤 귀항",
-   "summary": "역대 가장 긴 먼바다 훈련이었어요.",
-   "details": [
-    "중국 해군은 21일 항공모함 랴오닝함이 칭다오로 돌아왔다고 밝혔어요. 10월 14일에 나가 두 달 넘게 훈련한 역대 최장 기록이에요.",
-    "남중국해와 서태평양 등에서 방공, 해상 타격 등 30개 훈련을 했어요.",
-    "중국은 외국 군함과 항공기가 가까이 와서 전투기를 띄워 대응했다고 주장했어요.",
-    "나와의 연결: 대만 주변 바다에서 오래 작전하는 능력을 키우는 흐름이라 지켜볼 만해요. 당장 대만을 겨눈 훈련이라는 보도는 아니에요."
-   ],
-   "sources": [
-    {
-     "title": "KFGO (Reuters)",
-     "url": "https://kfgo.com/2026/12/21/chinas-liaoning-carrier-returns-after-record-two-month-combat-training-mission/"
-    }
-   ],
-   "note": "훈련 내용은 중국 해군 발표를 전한 로이터 보도예요."
-  },
-  {
-   "tag": "etc",
-   "tagLabel": "대만",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "대만"
-   ],
-   "title": "대만 \"대만산은 대만산\" 트럼프 발언 반박",
-   "summary": "미국은 대만 정책이 그대로라고 했어요.",
-   "details": [
-    "트럼프 대통령은 18일 대만에서 만든 첨단 칩을 중국산이라고 불렀어요. 대만 외교부는 대만과 중국은 서로 속하지 않는다고 맞받았어요.",
-    "미국 당국자는 대만 정책이 바뀌지 않았고, 한쪽이 현 상태를 바꾸는 것을 지지하지 않는다고 했어요.",
-    "트럼프 대통령은 시진핑 주석과의 만찬에서 대만 이야기를 거의 하지 않았다고 했지만, 중국은 시 주석이 대만 입장을 설명했다고 밝혔어요.",
-    "나와의 연결: 대만 친척의 안전과 대만 반도체 산업 모두 미국의 태도에 영향을 받아요."
-   ],
-   "sources": [
-    {
-     "title": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869782"
-    },
-    {
-     "title": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869783"
-    }
-   ]
-  },
-  {
-   "tag": "kr",
-   "tagLabel": "한미",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "주한미군"
-   ],
-   "title": "정부 \"주한미군 감축 논의된 적 없다\"",
-   "summary": "트럼프 철수 발언 뒤 정부가 선을 그었어요.",
-   "details": [
-    "국방부는 21일 주한미군 철수나 감축을 한미 국방당국이 논의한 적이 전혀 없다고 했어요.",
-    "트럼프 대통령은 18일 정상회담에서 무역적자를 이유로 철수 가능성을 꺼냈어요. 청와대는 과도한 해석을 삼가 달라고 했어요.",
-    "나와의 연결: 21일 환율은 오히려 내렸어요. 다만 무역과 방위비 협상은 계속 살펴볼 필요가 있어요."
-   ],
-   "sources": [
-    {
-     "title": "SBS",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902781"
-    },
-    {
-     "title": "뉴스핌",
-     "url": "https://www.newspim.com/news/view/20261219000098"
-    }
-   ]
-  },
-  {
-   "tag": "war",
-   "tagLabel": "우크라",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "크림대교"
-   ],
-   "title": "크림대교 또 피격, 푸틴은 보복 예고",
-   "summary": "24일 성탄 휴전을 앞두고 공격이 거세요.",
-   "details": [
-    "우크라이나가 20일 크림대교를 다시 공격해 21일 다리 통행이 멈췄어요. 우크라이나군은 아치와 철로를 맞혔다고 했어요.",
-    "푸틴 대통령은 훨씬 더 고통스러운 보복을 하겠다고 했어요.",
-    "우크라이나 당국은 자포리자에서 하루 동안 4명이 숨지고 65명이 다쳤다고 했어요. 두 나라는 24~26일에 첫 휴전을 하기로 했어요."
-   ],
-   "sources": [
-    {
-     "title": "Dhaka Tribune (AFP)",
-     "url": "https://www.dhakatribune.com/world/europe/428157/ukraine-stages-new-attack-on-crimea-bridge"
-    },
-    {
-     "title": "SBS",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008902672"
-    }
-   ],
-   "note": "다리가 얼마나 부서졌는지는 독립적으로 확인되지 않았어요."
-  },
-  {
-   "tag": "etc",
-   "tagLabel": "미국",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "국방법안"
-   ],
-   "title": "미 상원 국방법안 부결, 65년 기록 끊길 듯",
-   "summary": "이란전 제한을 두고 여야가 맞섰어요.",
-   "details": [
-    "미국 상원에서 20일 약 1조 1,500억 달러 규모 국방수권법안이 찬성 56, 반대 42로 막혔어요. 60표가 필요했어요.",
-    "민주당은 이란 군사작전을 제한하는 조항을 요구했고 공화당은 반대했어요.",
-    "이 법은 1961년부터 해마다 통과됐어요. 올해 상원 일정은 끝났고 새 의회는 1월 3일에 시작해요."
-   ],
-   "sources": [
-    {
-     "title": "KATV",
-     "url": "https://katv.com/news/nation-world/defense-bill-fails-in-senate-for-first-time-in-65-years"
-    },
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak"
-    }
-   ]
-  },
-  {
-   "tag": "etc",
-   "tagLabel": "기후",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "에콰도르",
-    "19명"
-   ],
-   "title": "에콰도르 엘니뇨 홍수, 사망 19명으로",
-   "summary": "8월 말 경보 뒤 모두 85명이 숨졌어요.",
-   "details": [
-    "에콰도르 당국은 18일 폭우로 난 홍수 사망자가 19명으로 늘었다고 했어요. 1명은 아직 실종 상태예요.",
-    "산비센테에서는 군이 헬기로 주민 55명을 구조했어요.",
-    "세계기상기구는 이번 엘니뇨가 1950년 이후 가장 강하다고 봤어요."
-   ],
-   "sources": [
-    {
-     "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
-    },
-    {
-     "title": "Gulf News (AFP)",
-     "url": "https://gulfnews.com/world/americas/death-toll-from-el-nino-linked-flooding-in-ecuador-rises-to-19-1.500790884"
-    }
-   ]
-  }
- ],
- "watch": [
-  "22일 새벽 미국 하원의 AI칩 수출 통제 표결",
-  "북한 전원회의 결정서와 김정은 연설 공개",
-  "23일 미국 11월 물가(PCE)와 3분기 성장률",
-  "24~26일 러시아·우크라이나 성탄 휴전"
- ]
+  ],
+  "watch": [
+    "트럼프 대통령의 AI칩 수출통제법 서명과 중국의 반응",
+    "북한 전원회의 결정서와 김정은 연설 공개",
+    "23일 미국 11월 물가(PCE)와 3분기 성장률",
+    "성탄절 무렵 러시아·우크라이나 휴전"
+  ]
 }
