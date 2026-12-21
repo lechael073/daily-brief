@@ -1,180 +1,340 @@
 {
-  "date": "2026-12-21",
-  "updatedLabel": "12/21 07:00",
-  "kicker": "오늘의 한 줄",
-  "headline": "주한미군 경고 뒤 첫 장, 환율·증시 반응 주목",
-  "subhead": "이란에선 차량 폭발로 전문가가 숨졌고, 한국 대기업 해킹은 열 배 가까이 늘었어요.",
-  "advice": "주한미군 발언에 오늘 환율이 흔들려도, 달러는 원화로 안 바꾸는 계획대로 지켜보기만 하면 돼요.",
-  "marketsAsOf": "12/18 뉴욕 · 12/18 서울 마감 기준 (주말 뒤 첫 장 전)",
-  "markets": [
-    {"label": "미 10년물", "value": "4.98%", "change": "-0.01%p", "dir": "down"},
-    {"label": "미 2년물", "value": "4.81%", "change": "보합", "dir": "flat"},
-    {"label": "미 기준금리", "value": "4.00~4.25%", "change": "12/9 +0.25%p", "dir": "up"},
-    {"label": "한은 기준금리", "value": "3.25%", "change": "유지", "dir": "flat"},
-    {"label": "S&P 500", "value": "7,301", "change": "+1.46%", "dir": "up"},
-    {"label": "코스피", "value": "5,150.48", "change": "-0.06%", "dir": "down"}
-  ],
-  "stories": [
+ "date": "2026-12-21",
+ "updatedLabel": "12/21 16:00",
+ "kicker": "오늘의 한 줄",
+ "headline": "주한미군 불안에도 코스피 2.7% 급등, 원화도 강세",
+ "subhead": "국방부는 미군 감축 논의가 없었다고 했고, 호르무즈에선 배 두 척이 또 맞았어요.",
+ "advice": "코스피가 크게 오른 날이에요. 추격 매수보다 주식 비중이 계획보다 커졌는지 먼저 점검해 보세요.",
+ "marketsAsOf": "12/18 뉴욕 · 12/21 서울 마감 기준",
+ "markets": [
+  {
+   "label": "미 10년물",
+   "value": "4.98%",
+   "change": "-0.01%p",
+   "dir": "down"
+  },
+  {
+   "label": "미 2년물",
+   "value": "4.81%",
+   "change": "보합",
+   "dir": "flat"
+  },
+  {
+   "label": "미 기준금리",
+   "value": "4.00~4.25%",
+   "change": "12/9 +0.25%p",
+   "dir": "up"
+  },
+  {
+   "label": "한은 기준금리",
+   "value": "3.25%",
+   "change": "유지",
+   "dir": "flat"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7,301",
+   "change": "+1.46%",
+   "dir": "up"
+  },
+  {
+   "label": "코스피",
+   "value": "5,290.34",
+   "change": "+2.72%",
+   "dir": "up"
+  }
+ ],
+ "stories": [
+  {
+   "tag": "econ",
+   "tagLabel": "증시",
+   "breaking": false,
+   "important": true,
+   "keywords": [
+    "코스피",
+    "1,332원"
+   ],
+   "title": "코스피 2.72% 급등, 환율은 1,332원",
+   "summary": "기관이 1조 3천억 원어치를 샀어요.",
+   "details": [
+    "21일 코스피는 139.86포인트 오른 5,290.34, 코스닥은 1.64% 오른 759.19로 마감했어요.",
+    "기관이 약 1조 2,962억 원을 순매수했고 외국인은 4,210억 원을 순매도했어요. 삼성전자는 4.21%, 현대차는 15.23% 올랐어요.",
+    "원/달러 환율은 5.7원 내린 1,332.4원에 오후 3시 30분 거래를 마쳤어요. 12월 1~20일 반도체 수출은 1년 전보다 237.3% 늘었어요.",
+    "나와의 연결: 한국 주식은 올랐지만 환율이 내려 달러 자산의 원화 가치는 조금 줄었어요. 달러를 계속 들고 갈 계획이면 하루 변동에 서두를 일은 없어요."
+   ],
+   "sources": [
     {
-      "tag": "kr", "tagLabel": "한미", "breaking": false, "important": true,
-      "keywords": ["주한미군"],
-      "title": "주한미군 경고 뒤 오늘 서울 시장 첫 반응",
-      "summary": "트럼프는 무역을 못 풀면 미군을 뺄 수 있다고 했어요.",
-      "details": [
-        "트럼프 대통령은 18일 이재명 대통령과 회담하며, 한국이 무역과 방위비 문제를 풀지 않으면 주한미군을 뺄 수 있다고 말했어요.",
-        "트럼프 대통령은 한국과의 무역적자를 900억 달러라고 했어요. 주한미군은 약 2만 8,500명이에요.",
-        "주말 뒤 처음 열리는 21일 서울 시장에서 환율과 코스피가 어떻게 반응할지가 관심이에요.",
-        "나와의 연결: 동맹 불안은 원/달러 환율을 끌어올릴 수 있어요. 달러를 원화로 안 바꾸는 계획이라 서두를 일은 없어요."
-      ],
-      "note": "실제 철수 계획이나 날짜는 나오지 않았어요.",
-      "sources": [
-        {"title": "Al Jazeera (AP·Reuters)", "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"},
-        {"title": "The Star", "url": "https://www.thestar.com.my/news/world/2026/12/19/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"}
-      ]
+     "title": "블록미디어",
+     "url": "https://www.blockmedia.co.kr/archives/1181833"
     },
     {
-      "tag": "war", "tagLabel": "속보·이란", "breaking": true, "important": false,
-      "keywords": ["테헤란", "2명"],
-      "title": "테헤란 서쪽 차량 폭발로 2명 숨져, 암살 의혹",
-      "summary": "기술 기업 전문가와 운전사가 숨졌어요.",
-      "details": [
-        "20일 테헤란에서 서쪽으로 65km 떨어진 사파다슈트에서 차량이 폭발해 2명이 숨졌어요.",
-        "이란 타스님 통신은 기술 기업의 고위 전문가와 운전사가 숨졌고, 일부러 노린 암살이라고 주장했어요.",
-        "사법부 매체는 조사가 시작됐다고 했어요. 누가 했는지는 밝혀지지 않았어요.",
-        "나와의 연결: 이란 전쟁 긴장이 다시 커지면 유가와 환율이 함께 흔들릴 수 있어요."
-      ],
-      "note": "암살이라는 것은 이란 매체의 주장이고, 공식 확인은 없어요.",
-      "sources": [
-        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"},
-        {"title": "Al Jazeera 라이브", "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"}
-      ]
+     "title": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/20261221154637850923c501012_1"
     },
     {
-      "tag": "etc", "tagLabel": "사이버", "breaking": false, "important": true,
-      "keywords": ["해킹", "10배"],
-      "title": "한국 대기업 해킹 12월에 10배 가까이 늘어",
-      "summary": "12월 1~15일에만 68건이 신고됐어요.",
-      "details": [
-        "한국인터넷진흥원(KISA) 자료에 따르면 12월 1~15일 대기업 사이버 공격 신고는 68건으로, 작년 같은 기간 7건보다 크게 늘었어요.",
-        "68건 중 63건이 시스템 해킹이었어요. LG에너지솔루션은 공격을 받아 전 세계 공장 15곳 가동을 멈췄어요.",
-        "기사는 하나·KB국민·신한은행에서도 AI를 쓴 해킹으로 고객 정보가 잇달아 새어 나갔다고 전했어요.",
-        "나와의 연결: 달러 대부분이 신한은행에 있으니 은행을 사칭한 문자·전화를 조심하고 앱 비밀번호를 점검해 보세요."
-      ],
-      "sources": [
-        {"title": "Korea Times (연합)", "url": "https://www.koreatimes.co.kr/southkorea/20261220/cyberattacks-on-large-korean-firms-surge-nearly-10-fold-in-december"}
-      ]
-    },
-    {
-      "tag": "econ", "tagLabel": "대만", "breaking": false, "important": false,
-      "keywords": ["대만", "중국 방문"],
-      "title": "대만, 반도체 핵심 인력 중국 방문 승인제로",
-      "summary": "첨단 반도체·AI 칩 등 10개 기술이 대상이에요.",
-      "details": [
-        "대만 경제부는 첨단 반도체 공정, AI 칩 설계 등 10개 핵심 기술 인력이 중국에 갈 때 정부 승인을 받게 한다고 했어요.",
-        "미국 상무부가 최근 47개 기업·개인을 수출 제한 명단에 올렸고, 그중 대만 기업 10곳이 들어가면서 나온 조치예요.",
-        "학자들은 대만이 직접 표적은 아니지만 중국을 뺀 공급망의 핵심이라고 했어요.",
-        "나와의 연결: TSMC 등 대만 반도체 소식은 보유한 TSM과 대만테크 ETF에 영향을 줄 수 있어요."
-      ],
-      "note": "대만 기업 10곳 포함은 타이베이타임스 보도로 확인했어요.",
-      "sources": [
-        {"title": "Taipei Times", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869824"},
-        {"title": "Anadolu", "url": "https://aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195"}
-      ]
-    },
-    {
-      "tag": "war", "tagLabel": "우크라", "breaking": false, "important": false,
-      "keywords": ["크림대교", "24일"],
-      "title": "우크라 크림대교 또 공격, 24일부터 성탄 휴전",
-      "summary": "휴전 앞두고도 양쪽 공격이 이어졌어요.",
-      "details": [
-        "우크라이나는 20일 크림대교를 다시 공격했어요. 러시아 측은 드론·미사일 200개 넘게 날아와 통행을 멈췄다고 했어요.",
-        "젤렌스키 대통령은 러시아 공격으로 자포리자에서 4명이 숨지고 65명이 다쳤다고 했어요.",
-        "두 나라는 12월 24~26일, 12월 31일~1월 2일, 1월 6~8일 세 번 휴전하기로 했어요. 러시아는 우크라이나도 지켜야 한다는 조건을 달았어요."
-      ],
-      "sources": [
-        {"title": "Al Jazeera (AFP·Reuters)", "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"},
-        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"}
-      ]
-    },
-    {
-      "tag": "econ", "tagLabel": "유가", "breaking": false, "important": false,
-      "keywords": ["브렌트유", "90달러"],
-      "title": "브렌트유 90달러 넘긴 채 새 주 시작",
-      "summary": "중동 유조선 공격이 이어져 공급 걱정이 커요.",
-      "details": [
-        "18일 브렌트유는 배럴당 90.01달러로 마감해 한 주 동안 6.18% 올랐어요. WTI는 81.25달러였어요.",
-        "주말 사이 이란 차량 폭발과 홍해 공격 소식이 이어져, 새 주 유가가 더 오를지 주목돼요.",
-        "나와의 연결: 기름값이 오르면 한국 물가와 금리가 함께 오를 수 있어요. 장외채권은 나눠 사서 만기까지 들고 가면 이자 수익은 그대로예요."
-      ],
-      "note": "21일 아침 시세는 아직 확인하지 못했어요.",
-      "sources": [
-        {"title": "EnergyNow (Reuters·WSJ 인용)", "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"}
-      ]
-    },
-    {
-      "tag": "kr", "tagLabel": "북한", "breaking": false, "important": false,
-      "keywords": ["전원회의"],
-      "title": "북한 전원회의 계속, 핵 정책 발표는 아직",
-      "summary": "2027년 사업 방향을 논의하고 있어요.",
-      "details": [
-        "김정은 위원장은 19일 노동당 전원회의에서 2027년 방향에 대한 연설을 했어요.",
-        "북한은 핵 능력 강화를 주요 안건으로 예고했지만, 20일까지 군사·외교 정책 발표는 나오지 않았어요.",
-        "나와의 연결: 핵 관련 발표가 나오면 원/달러 환율이 오를 수 있어요."
-      ],
-      "sources": [
-        {"title": "Korea Times (연합)", "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261220/n-koreas-key-party-meeting-enters-2nd-day-no-mention-yet-of-military-foreign-policy"},
-        {"title": "The Star", "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"}
-      ]
-    },
-    {
-      "tag": "etc", "tagLabel": "미국", "breaking": false, "important": false,
-      "keywords": ["쿠바"],
-      "title": "쿠바, 미국 공습 대비 비상계획 고쳐",
-      "summary": "트럼프는 쿠바 정권 교체 질문에 답을 피했어요.",
-      "details": [
-        "쿠바 군 고위 관계자는 미국의 공습에 대비해 비상계획을 고쳤다고 했어요.",
-        "트럼프 대통령은 쿠바 정부를 무너뜨릴지 묻자 말하고 싶지 않다며, 2년 안에 극적인 일이 생길 거라고 했어요.",
-        "미국 국무부는 19일 개인 5명과 기관 11곳을 제재했어요. 쿠바 정부는 올해 경제가 12% 줄어든다고 했어요."
-      ],
-      "sources": [
-        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"}
-      ]
-    },
-    {
-      "tag": "etc", "tagLabel": "대만", "breaking": false, "important": false,
-      "keywords": ["선거 개입", "AI"],
-      "title": "\"중국, AI로 대만 지방선거 개입\" 분석",
-      "summary": "지역·직업별로 맞춘 메시지를 퍼뜨렸다고 해요.",
-      "details": [
-        "대만 연구원은 11월 28일 지방선거 전 중국이 AI로 만든 글과 자동 계정, 맞춤형 메시지로 개입했다고 분석했어요.",
-        "당국은 의심스러운 불법 자금 흐름 858억 대만달러(약 26억 달러)를 찾아냈다고 해요.",
-        "나와의 연결: 친척이 있는 대만의 정치 소식이에요. 군사 긴장과는 별개의 문제예요."
-      ],
-      "note": "연구원 한 사람의 분석이고, 중국 측 반응은 확인되지 않았어요.",
-      "sources": [
-        {"title": "Taipei Times", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869839"}
-      ]
-    },
-    {
-      "tag": "etc", "tagLabel": "중동", "breaking": false, "important": false,
-      "keywords": ["서안지구", "63명"],
-      "title": "이스라엘 서안지구 급습, 하루 63명 체포",
-      "summary": "프랑스 외교장관은 정착촌 확장을 비판했어요.",
-      "details": [
-        "팔레스타인 측은 20일 이스라엘군이 서안지구 6개 지역에서 최소 63명을 체포했다고 했어요.",
-        "이스라엘군은 지난 한 주 동안 230명 넘게 체포하고 1,000명 넘게 조사했다고 밝혔어요.",
-        "예루살렘을 찾은 바로 프랑스 외교장관은 정착촌 확장과 정착민 폭력을 비판했어요."
-      ],
-      "note": "체포 인원은 집계 기관마다 달라요.",
-      "sources": [
-        {"title": "Al Jazeera (Anadolu)", "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank"}
-      ]
+     "title": "뉴스1",
+     "url": "https://www.news1.kr/finance/market-exr/6393988"
     }
-  ],
-  "watch": [
-    "21일 서울 시장의 원/달러 환율·코스피와 주한미군 발언 반응",
-    "이란 폭발 사건 뒤 22일 새벽 유가",
-    "북한 전원회의 마무리와 핵 관련 발표",
-    "24~26일 러시아·우크라이나 성탄 휴전이 지켜질지"
-  ]
+   ]
+  },
+  {
+   "tag": "kr",
+   "tagLabel": "한미",
+   "breaking": false,
+   "important": true,
+   "keywords": [
+    "주한미군"
+   ],
+   "title": "국방부 \"주한미군 감축 논의된 적 없다\"",
+   "summary": "트럼프 발언 뒤 정부가 선을 그었어요.",
+   "details": [
+    "국방부는 21일 브리핑에서 주한미군 철수나 감축은 한미 국방당국 사이에 전혀 논의된 바가 없다고 했어요. 지난주 국방장관 회담도 포함해서예요.",
+    "트럼프 대통령은 18일 정상회담 때 무역적자를 이유로 철수 가능성을 꺼냈어요. 청와대는 무역 이야기를 하다 나온 말이라며 과도한 해석을 삼가 달라고 했어요.",
+    "트럼프 대통령이 말한 방위비는 연 30억 달러지만, 청와대는 실제로 약 10억 달러를 낸다고 했어요.",
+    "나와의 연결: 첫 거래일인 오늘 환율은 오히려 내렸어요. 다만 무역·방위비 협상은 남아 있어요."
+   ],
+   "sources": [
+    {
+     "title": "SBS",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902781"
+    },
+    {
+     "title": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261219000098"
+    }
+   ]
+  },
+  {
+   "tag": "war",
+   "tagLabel": "이란",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "호르무즈",
+    "2척"
+   ],
+   "title": "호르무즈서 선박 2척 또 피격",
+   "summary": "화물선에 불이 났고 유조선도 맞았어요.",
+   "details": [
+    "영국 해사기관(UKMTO)은 20일 밤(세계 표준시) 호르무즈 해협에서 화물선이 발사체에 맞아 불이 났다고 했어요. 약 90분 뒤 유조선 뱃머리도 맞았어요. 유조선 쪽 불은 꺼졌고 다친 사람은 없었어요.",
+    "이란군은 20일 유조선 2척이 기뢰에 부딪혀 불이 났다고 주장했어요. 아라그치 외무장관은 제재에도 무릎 꿇지 않겠다고 했어요.",
+    "브렌트유는 21일 오후 1시 30분(한국 시각)쯤 배럴당 90.53달러로 51센트 올랐어요.",
+    "나와의 연결: 유가가 높게 이어지면 한국 물가와 금리에 부담이 돼요."
+   ],
+   "sources": [
+    {
+     "title": "3News",
+     "url": "https://3news.com/news/world/hormuz-ships-hit-oil-prices"
+    },
+    {
+     "title": "Al Jazeera 라이브",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+    },
+    {
+     "title": "The Nation",
+     "url": "https://www.nationthailand.com/news/world/40074861"
+    }
+   ],
+   "note": "UKMTO가 알린 2척과 이란이 말한 2척이 같은 배인지는 확인되지 않았어요."
+  },
+  {
+   "tag": "econ",
+   "tagLabel": "반도체",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "AI칩"
+   ],
+   "title": "미 상원, AI칩 중국 수출 통제 강화안 통과",
+   "summary": "하원 표결과 대통령 서명이 남았어요.",
+   "details": [
+    "미국 상원이 20일 새벽 반대 없이 AI 반도체 수출 통제 법안 묶음을 통과시켰어요.",
+    "첨단 칩 판매에 의회 감독을 늘리고, 칩 위치 확인 장치를 넣고, 동맹국도 중국행 반도체 장비를 함께 막게 하는 내용이에요.",
+    "하원은 미국 시각 21일에 다룰 예정이고, 통과하려면 3분의 2가 찬성해야 해요. 중국에 공장이 있는 삼성전자와 SK하이닉스도 간접 영향을 받을 수 있어요.",
+    "나와의 연결: 미국·한국·대만 반도체 주식이 함께 흔들릴 수 있으니, 반도체 관련 비중이 겹치는지 확인해 보세요."
+   ],
+   "sources": [
+    {
+     "title": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    },
+    {
+     "title": "Quartz",
+     "url": "https://qz.com/congress-ai-chip-export-controls-nvidia-scandal-house-122026"
+    },
+    {
+     "title": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01246406645680816&mediaCodeNo=257"
+    }
+   ],
+   "note": "하원 결과는 아직 나오지 않았어요."
+  },
+  {
+   "tag": "kr",
+   "tagLabel": "북한",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "정치국"
+   ],
+   "title": "북한, 오늘 정치국 회의서 결정서 심의",
+   "summary": "핵 관련 결정이 담길지가 관심이에요.",
+   "details": [
+    "북한은 21일 김정은 위원장이 이끄는 정치국 확대회의를 열어 전원회의 결정서 초안을 최종 심의한다고 했어요.",
+    "18일 시작한 전원회의는 20일로 사흘째였고, 분야별로 내년 정책을 다듬었어요.",
+    "북한은 지난주 핵 능력 강화를 주요 안건으로 예고했지만, 대남·대미·국방 내용은 아직 공개하지 않았어요.",
+    "나와의 연결: 결과가 나오면 원/달러 환율과 한국 증시가 반응할 수 있어요."
+   ],
+   "sources": [
+    {
+     "title": "Korea Times (연합)",
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261221/n-korea-holds-key-party-meeting-for-3rd-day-to-deliberate-draft-decisions"
+    },
+    {
+     "title": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261221000008"
+    }
+   ]
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "대만",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "1만 대만달러"
+   ],
+   "title": "대만, 국민 1인당 1만 대만달러 지급 확정",
+   "summary": "벌써 사기 문자 주의보가 나왔어요.",
+   "details": [
+    "대만 입법원은 내년 예산안에서 2,357억 대만달러를 써서 1인당 1만 대만달러(약 302달러)를 주기로 했어요.",
+    "라이칭더 총통은 설 연휴 전에 받을 수 있게 준비하라고 했어요. 지급 날짜와 방법은 아직 정해지지 않았어요.",
+    "경찰은 가짜 문자, 라인 메시지, 가짜 사이트를 조심하라며 의심되면 165번으로 확인하라고 했어요.",
+    "나와의 연결: 대만 친척에게 지급 신청을 사칭한 링크를 누르지 말라고 알려 주면 좋아요."
+   ],
+   "sources": [
+    {
+     "title": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869826"
+    },
+    {
+     "title": "Taiwan News",
+     "url": "https://www.taiwannews.com.tw/en/news/6490468"
+    }
+   ]
+  },
+  {
+   "tag": "war",
+   "tagLabel": "우크라",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "311대",
+    "자포리자"
+   ],
+   "title": "러시아 드론 311대 공습, 자포리자 정전",
+   "summary": "성탄 휴전은 24일부터예요.",
+   "details": [
+    "미국 전쟁연구소(ISW)는 러시아가 19~20일 밤 드론 311대를 우크라이나로 날렸다고 정리했어요.",
+    "자포리자 변전소가 맞아 4만 가구가 정전됐고, 하르키우에서는 12명이 다쳤어요.",
+    "우크라이나는 20일 크림대교를 사흘 사이 두 번째로 공격했어요. 두 나라는 24~26일에 휴전하기로 했어요."
+   ],
+   "sources": [
+    {
+     "title": "Critical Threats (ISW)",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-20-2026"
+    },
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+    }
+   ]
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "레바논",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "베이루트",
+    "2명"
+   ],
+   "title": "베이루트 헤즈볼라 집회 뒤 총격, 2명 숨져",
+   "summary": "군은 총을 쏜 사람을 붙잡았다고 했어요.",
+   "details": [
+    "20일 레바논 베이루트에서 헤즈볼라의 대규모 반정부 집회가 끝날 무렵 총격이 일어나 2명이 숨졌어요.",
+    "군은 총을 쏜 사람을 체포했다고 밝혔어요. 살람 총리는 빠른 수사를 지시했어요.",
+    "헤즈볼라 지도자 카셈은 행동에 한계가 없다며 시위를 이어가겠다고 했어요."
+   ],
+   "sources": [
+    {
+     "title": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut"
+    },
+    {
+     "title": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/"
+    }
+   ],
+   "note": "총격 이유는 밝혀지지 않았고, 다친 사람 수는 매체마다 5~23명으로 달라요."
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "유럽",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "프랑스",
+    "662명"
+   ],
+   "title": "프랑스 생활비 시위, 662명 체포",
+   "summary": "전국에서 7만 3천 명이 나왔어요.",
+   "details": [
+    "19일 프랑스 곳곳에서 물가와 생활비에 항의하는 시위가 열려 662명이 체포됐어요.",
+    "내무부는 전국 7만 3천 명, 파리 5,500명이 참가했다고 추산했어요. 경찰과 보안 인력 7만 명이 배치됐어요.",
+    "시위는 9월 교사 부족과 학교 개편 문제로 시작해 생활비 문제로 번졌어요."
+   ],
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+    },
+    {
+     "title": "Taiwan News (Reuters)",
+     "url": "https://www.taiwannews.com.tw/en/news/6491056"
+    }
+   ]
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "미국",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "캘리포니아",
+    "1월"
+   ],
+   "title": "캘리포니아 의료보험, 1월부터 근로 조건",
+   "summary": "월 80시간 일·봉사·학업을 신고해야 해요.",
+   "details": [
+    "캘리포니아의 저소득층 의료보험 메디캘은 2027년 1월 1일부터 19~64세 성인에게 월 80시간의 일·봉사·학업 신고를 요구해요.",
+    "자격 심사도 3월부터 1년에 한 번에서 두 번으로 늘어요. 6월 30일까지는 적응 기간을 둘 계획이에요.",
+    "한 연구기관은 2030년까지 약 130만 명이 보험을 잃을 수 있다고 봤어요.",
+    "나와의 연결: 산호세 등에 사는 친척이 메디캘을 쓴다면 새 조건을 확인해 보라고 알려 주세요."
+   ],
+   "sources": [
+    {
+     "title": "KTVU",
+     "url": "https://www.ktvu.com/news/changes-medi-cal-coming-2027-heres-what-know"
+    }
+   ],
+   "note": "이 내용은 지역 방송 KTVU 보도 한 곳에서 확인했어요."
+  }
+ ],
+ "watch": [
+  "미국 하원의 AI칩 수출 통제 법안 표결 결과",
+  "북한 전원회의 결정서와 핵 관련 내용",
+  "23일 미국 3분기 성장률과 11월 물가(PCE) 발표",
+  "24~26일 러시아·우크라이나 성탄 휴전이 지켜질지"
+ ]
 }
