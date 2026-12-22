@@ -1,150 +1,65 @@
 {
   "date": "2026-12-22",
-  "updatedLabel": "12/22 16:00",
+  "updatedLabel": "12/22 22:00",
   "kicker": "오늘의 한 줄",
-  "headline": "반도체 약세에 코스피 2.2% 하락, 5,173으로 마감",
-  "subhead": "북한 김정은은 전원회의에서 핵 태세를 더 강화하는 조치를 했다고 밝혔어요.",
-  "advice": "알파벳이 또 올라 상한 6%를 더 넘었을 수 있어요. 반도체 급락 날엔 추가 매수보다 비중 점검이 먼저예요.",
+  "headline": "AI칩 규제 우려에 반도체 급락, 코스피 5,173 마감",
+  "subhead": "이란은 이라크 공습에 '고통스러운 복수'를 다짐했고, 러시아 성탄 휴전은 24일 시작돼요.",
+  "advice": "AI칩 규제로 반도체가 흔들려요. TSM·반도체CC·MLCC 등 반도체 겹침 비중부터 점검해 보세요.",
   "marketsAsOf": "12/21 뉴욕 · 12/22 서울 마감 기준",
   "markets": [
-    {"label": "미 10년물", "value": "5.02%", "change": "+0.04%p", "dir": "up"},
-    {"label": "미 2년물", "value": "4.86%", "change": "+0.05%p", "dir": "up"},
-    {"label": "미 기준금리", "value": "4.00~4.25%", "change": "12/9 +0.25%p", "dir": "up"},
-    {"label": "한은 기준금리", "value": "3.25%", "change": "유지", "dir": "flat"},
-    {"label": "S&P 500", "value": "7,349", "change": "+0.66%", "dir": "up"},
-    {"label": "코스피", "value": "5,173.41", "change": "-2.21%", "dir": "down"}
+    {"label":"미 10년물","value":"5.02%","change":"+0.04%p","dir":"up"},
+    {"label":"미 2년물","value":"4.86%","change":"+0.05%p","dir":"up"},
+    {"label":"미 기준금리","value":"4.00~4.25%","change":"12/9 +0.25%p","dir":"up"},
+    {"label":"한은 기준금리","value":"3.25%","change":"유지","dir":"flat"},
+    {"label":"S&P 500","value":"7,349","change":"+0.66%","dir":"up"},
+    {"label":"코스피","value":"5,173.41","change":"-2.21%","dir":"down"}
   ],
   "stories": [
-    {
-      "tag": "econ", "tagLabel": "증시", "breaking": false, "important": true,
-      "keywords": ["코스피", "2.2%"],
-      "title": "코스피 2.2% 하락, 반도체주 약세",
-      "summary": "하루 만에 5,290에서 5,173으로 내려왔어요.",
-      "details": [
-        "22일 코스피는 116.93포인트(2.21%) 내린 5,173.41에 마감했어요. 전날은 2.72% 올랐었어요.",
-        "AI 주식 상승이 오래갈지 의심이 커졌고, 미 하원이 AI칩 수출통제법을 통과시킨 것도 부담이 됐어요. 오전에 삼성전자는 약 3%, SK하이닉스는 약 4.7% 빠졌어요.",
-        "외국인은 약 1조 1,300억 원어치를 팔았고, 개인은 약 1조 원어치를 샀어요. 원화도 약해져 오전에 달러당 1,338원대에서 거래됐어요.",
-        "나와의 연결: 삼성전자·SK하이닉스·반도체CC·MLCC ETF가 함께 흔들릴 수 있어요. 반도체 쪽 겹치는 비중을 확인해 보세요."
-      ],
-      "note": "원/달러 마감 값은 확인하지 못해 오전 값을 적었어요.",
-      "sources": [
-        {"title": "연합뉴스 (K-VIBE)", "url": "https://korean-vibe.com/article/179563345968177"},
-        {"title": "Korea Times (연합)", "url": "https://www.koreatimes.co.kr/economy/20261222/seoul-shares-extend-losses-late-tuesday-morning-on-tech-losses"},
-        {"title": "서울경제 영문", "url": "https://en.sedaily.com/market/2026/12/22/kospi-opens-lower-as-us-chip-curbs-chill-wall-street-rally"}
-      ]
-    },
-    {
-      "tag": "kr", "tagLabel": "북한", "breaking": false, "important": true,
-      "keywords": ["김정은", "핵"],
-      "title": "김정은 \"핵 태세 강화 추가 조치\" 발표",
-      "summary": "4일간의 노동당 전원회의가 21일 끝났어요.",
-      "details": [
-        "김정은 위원장은 전원회의를 마치며 국가 핵 태세를 강화하는 추가 결정적 조치를 했다고 밝혔어요. 구체적인 내용은 공개하지 않았어요.",
-        "새 무기 체계를 갖춘 부대들이 전투 준비를 마쳤다고 했고, 9차 당대회에서 정한 노선은 바뀌지 않는다고 강조했어요.",
-        "통일부는 미국이나 한국을 향한 구체적인 메시지는 없었다며, 이달 말 최고인민회의 연설을 지켜보겠다고 했어요.",
-        "나와의 연결: 핵 관련 긴장이 커지면 원/달러 환율이 오르고 한국 증시가 흔들릴 수 있어요."
-      ],
-      "sources": [
-        {"title": "Korea Times (연합)", "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting"},
-        {"title": "France 24 (AFP)", "url": "https://www.france24.com/en/live-news/20261222-north-korea-s-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"}
-      ]
-    },
-    {
-      "tag": "econ", "tagLabel": "금리", "breaking": false, "important": false,
-      "keywords": ["5.02%"],
-      "title": "미 10년물 5.02%, 뉴욕은 4일째 올라",
-      "summary": "알파벳이 2.7% 오르며 상승을 이끌었어요.",
-      "details": [
-        "21일 S&P 500은 0.66% 오른 7,349.16, 나스닥은 0.52% 오른 25,017.28, 다우는 0.45% 오른 49,799.83에 마감했어요.",
-        "미 10년물 국채 금리는 5.02%, 2년물은 4.86%로 올랐어요. 반면 반도체 지수는 0.67% 내렸어요.",
-        "알파벳은 새 AI 모델 평가가 좋아 2.7% 올랐어요. WTI는 약 81.8달러, 금 선물은 1.2% 내린 약 3,635달러였어요.",
-        "나와의 연결: 금리가 5%를 넘을 때가 장외채권·국고채를 조금씩 나눠 사는 계획에 맞는 구간이에요. 한 채권에 몰지 않는 원칙은 그대로 지켜요."
-      ],
-      "note": "금리·유가 수치는 한 매체 기준이고, 10년물 값은 서울경제 보도와 일치해요.",
-      "sources": [
-        {"title": "The Company Chronicle", "url": "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"},
-        {"title": "The Standard", "url": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026"},
-        {"title": "서울경제 영문", "url": "https://en.sedaily.com/market/2026/12/22/kospi-opens-lower-as-us-chip-curbs-chill-wall-street-rally"}
-      ]
-    },
-    {
-      "tag": "war", "tagLabel": "이란전쟁", "breaking": false, "important": false,
-      "keywords": ["쿠웨이트"],
-      "title": "이란 혁명수비대 \"쿠웨이트 미군 기지 공격\"",
-      "summary": "미군 패트리엇 방공 시설을 겨냥했다고 주장했어요.",
-      "details": [
-        "이란 혁명수비대는 21일 쿠웨이트 알리 알살렘 공군기지의 미군 패트리엇 시설에 미사일을 쐈다고 주장했어요. 이란 남부 자스크 근처 미군 공격에 대한 보복이라고 했어요.",
-        "쿠웨이트군은 적대적인 미사일·드론 위협에 대응했다고 밝혔어요. 피해 규모는 알려지지 않았어요.",
-        "이라크 디카르주에서는 드론 공격으로 이란인 3명을 포함해 4명이 숨졌어요. 호르무즈 해협에서는 배 두 척이 정체불명 발사체에 맞아 불이 났어요.",
-        "나와의 연결: 중동 긴장이 커지면 유가와 달러가 오르기 쉬워요. 달러 비중이 큰 만큼 환율 변화를 함께 봐 두세요."
-      ],
-      "note": "기지 공격 성과는 이란 측 주장이고 미국 측 확인은 없어요.",
-      "sources": [
-        {"title": "Al Jazeera 라이브", "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"},
-        {"title": "Gulf News (Reuters 인용)", "url": "https://gulfnews.com/uae/middle-east-war-iran-claims-strike-on-us-base-in-kuwait-saudi-port-attack-kills-one-1.500792090"}
-      ]
-    },
-    {
-      "tag": "etc", "tagLabel": "대만", "breaking": false, "important": false,
-      "keywords": ["로켓", "대만"],
-      "title": "중국 위성 로켓, 대만 방공식별구역 지나",
-      "summary": "대만 국방부는 위협은 없었다고 밝혔어요.",
-      "details": [
-        "대만 국방부는 22일 새벽 2시 37분 중국 위성 로켓이 대만 방공식별구역 남서쪽을 지나갔다고 밝혔어요.",
-        "로켓은 간쑤성 주취안 발사장에서 쏘아 올려져 서태평양 쪽으로 날아갔고, 대기권 밖 높이로 지나가 대만에 위협은 없었다고 했어요.",
-        "나와의 연결: 대만 친척이 사는 곳에 직접 위험은 없었지만, 중국의 대만 주변 활동은 계속 지켜볼 필요가 있어요."
-      ],
-      "note": "대만 국방부 발표를 전한 중앙통신 기사 한 곳만 확인했어요.",
-      "sources": [
-        {"title": "Taipei Times (CNA)", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869916"}
-      ]
-    },
-    {
-      "tag": "war", "tagLabel": "가자", "breaking": false, "important": false,
-      "keywords": ["가자"],
-      "title": "가자 생후 38일 아기, 추위로 숨져",
-      "summary": "올겨울 저체온증으로 숨진 네 번째 영아예요.",
-      "details": [
-        "가자 보건부는 21일 생후 38일 된 여자 아기가 저체온증으로 숨졌다고 밝혔어요.",
-        "올겨울 추위로 숨진 아기는 이번이 네 번째예요. 천막에서 지내는 피란민이 많아 겨울 피해가 커지고 있어요."
-      ],
-      "note": "가자 보건부 발표를 통신사들이 전한 내용이고, 다른 매체 교차 확인은 못 했어요.",
-      "sources": [
-        {"title": "Taipei Times (통신사 종합)", "url": "https://www.taipeitimes.com/News/world/archives/2026/12/22/2003869914"}
-      ]
-    },
-    {
-      "tag": "etc", "tagLabel": "중동", "breaking": false, "important": false,
-      "keywords": ["베이루트"],
-      "title": "베이루트항 폭발 6년 만에 기소장 나와",
-      "summary": "2020년 폭발로 220명 넘게 숨졌어요.",
-      "details": [
-        "레바논 판사가 2020년 베이루트항 폭발 사건에 대한 오래 기다린 기소장을 냈어요.",
-        "이 폭발로 220명 넘게 숨졌고, 그동안 정치적 압력으로 수사가 여러 번 멈췄어요."
-      ],
-      "note": "누가 기소됐는지는 확인한 기사에 나오지 않았어요.",
-      "sources": [
-        {"title": "The Standard (Reuters 사진)", "url": "https://www.thestandard.com.hk/news/article/352016/Morning-Recap-December-22-2026"}
-      ]
-    },
-    {
-      "tag": "etc", "tagLabel": "태국", "breaking": false, "important": false,
-      "keywords": ["탁신"],
-      "title": "태국 탁신 전 총리 \"정치는 끝\"",
-      "summary": "사면을 받으려 하고 있어요.",
-      "details": [
-        "탁신 친나왓 전 태국 총리(77세)는 21일 정치에서 손을 떼겠다고 말했어요.",
-        "그는 6월 왕실 사면으로 수감 생활은 끝났지만 유죄 판결은 남아 있어 사면을 추진하고 있어요."
-      ],
-      "sources": [
-        {"title": "Taipei Times (통신사 종합)", "url": "https://www.taipeitimes.com/News/world/archives/2026/12/22/2003869914"}
-      ]
-    }
+    {"tag":"econ","tagLabel":"증시","breaking":false,"important":true,"keywords":["코스피","2.2%"],
+     "title":"코스피 2.2% 하락, 반도체주 약세",
+     "summary":"외국인이 1조 1천억 원 넘게 팔았어요.",
+     "details":["22일 코스피는 116.93포인트(2.21%) 내린 5,173.41, 코스닥은 1.97% 내린 744.27에 마감했어요.","전기·전자 업종이 4% 넘게 빠졌고, 삼성전자는 약 3.6%, SK하이닉스는 약 5.2% 내렸어요.","외국인은 약 1조 1,358억 원을 팔았고 개인은 약 1조 44억 원을 샀어요. 원/달러 환율은 오후 3시 반 1,339.3원으로 6.9원 올랐어요.","나와의 연결: 삼성전자·SK하이닉스·반도체CC·MLCC ETF가 함께 흔들려요. 원화가 약해지면 달러 자산의 원화 가치는 커져요."],
+     "note":"종목 등락률은 장 마감 직전(15:26) 기준이에요.",
+     "sources":[{"title":"아시아경제","url":"https://www.asiae.co.kr/article/2026122215460969436"},{"title":"Korea Times (연합)","url":"https://www.koreatimes.co.kr/economy/20261222/seoul-shares-extend-losses-late-tuesday-morning-on-tech-losses"}]},
+    {"tag":"kr","tagLabel":"북한","breaking":false,"important":true,"keywords":["김정은","핵"],
+     "title":"김정은 \"핵 태세 강화 추가 조치\" 발표",
+     "summary":"4일간의 노동당 전원회의가 21일 끝났어요.",
+     "details":["김정은 위원장은 전원회의를 마치며 국가 핵 태세를 강화하는 추가 조치를 했다고 밝혔어요. 구체적인 내용은 공개하지 않았어요.","새 무기 체계를 갖춘 부대들이 전투 준비를 마쳤다고 했고, 이달 말 최고인민회의 연설이 다음 관심사예요.","나와의 연결: 한반도 긴장이 커지면 원/달러 환율이 오르고 한국 증시가 흔들릴 수 있어요."],
+     "sources":[{"title":"Korea Times (연합)","url":"https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting"},{"title":"France 24 (AFP)","url":"https://www.france24.com/en/live-news/20261222-north-korea-s-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"}]},
+    {"tag":"econ","tagLabel":"AI칩","breaking":false,"important":false,"keywords":["AI칩","대만"],
+     "title":"미 AI칩 수출통제법 의회 통과, 대만 \"따를 것\"",
+     "summary":"트럼프 대통령 서명만 남았어요.",
+     "details":["미국 상원(20일)과 하원(21일)이 첨단 AI칩의 중국 수출을 더 막는 '수출통제 현대화법'을 통과시켰어요. 칩 추적 의무와 동맹국 장비 수출 제한 압박도 담겼어요.","대만 경제부는 대만 기업들이 고객사와 함께 새 규정을 지킬 것이라고 밝혔어요. 대만은 주로 위탁생산을 한다고 설명했어요.","엔비디아 관련 논란 뒤 법안 처리가 빨라졌어요.","나와의 연결: TSM·NVDA와 반도체 ETF에 영향이 있을 수 있어요. 서명 여부를 지켜봐요."],
+     "sources":[{"title":"Taipei Times","url":"https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869924"},{"title":"Newsweek","url":"https://newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240"},{"title":"Focus Taiwan","url":"https://focustaiwan.tw/society/202612220004"}]},
+    {"tag":"war","tagLabel":"이란전쟁","breaking":false,"important":false,"keywords":["복수"],
+     "title":"이란 \"고통스러운 복수\" 다짐, 이라크 공습 반발",
+     "summary":"쿠웨이트 미군 기지 공격도 주장했어요.",
+     "details":["이란 안보 책임자 모흐센 레자이는 바그다드 남쪽 드론 공격으로 이란인 3명을 포함해 4명이 숨지자 '고통스러운 복수'를 하겠다고 했어요. 이라크 정부는 공격을 규탄하고 조사를 지시했어요.","이란 혁명수비대는 쿠웨이트 알리 알살렘 공군기지의 미군 패트리엇 시설을 공격했다고 주장했어요.","21일 브렌트유는 약 88달러, WTI는 약 81달러였어요.","나와의 연결: 중동 긴장이 커지면 유가와 달러가 오르기 쉬워요."],
+     "note":"기지 공격 성과는 이란 측 주장이고 미국 측 확인은 없어요. 유가는 한 매체 기준이에요.",
+     "sources":[{"title":"Al Jazeera","url":"https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"},{"title":"Tempo","url":"https://en.tempo.co/read/2126187/iran-vows-revenge-over-assassinations-in-iraq"},{"title":"Gulf News","url":"https://gulfnews.com/uae/middle-east-war-iran-claims-strike-on-us-base-in-kuwait-saudi-port-attack-kills-one-1.500792090"}]},
+    {"tag":"war","tagLabel":"우크라","breaking":false,"important":false,"keywords":["성탄 휴전"],
+     "title":"러시아 성탄 휴전, 24~26일 시작",
+     "summary":"새해·정교회 성탄에도 짧은 휴전이 이어져요.",
+     "details":["러시아 국방부는 12월 24~26일, 12월 31일~1월 2일, 1월 6~8일 세 차례 휴전을 하겠다고 밝혔어요. 우크라이나도 같이 멈춰야 한다는 조건이에요.","우크라이나는 긍정적으로 답했고, 젤렌스키 대통령은 휴전 뒤 다시 전쟁으로 돌아가지 않기를 바란다고 했어요.","전면 휴전 협상은 아직 큰 진전이 없어요."],
+     "sources":[{"title":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"},{"title":"Euronews","url":"https://euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"}]},
+    {"tag":"etc","tagLabel":"대만","breaking":false,"important":false,"keywords":["로켓","대만"],
+     "title":"중국 위성 로켓, 대만 방공식별구역 지나",
+     "summary":"대만 국방부는 위협은 없었다고 밝혔어요.",
+     "details":["대만 국방부는 22일 새벽 중국 위성 로켓이 대만 방공식별구역 남서쪽을 지나갔다고 밝혔어요.","로켓은 대기권 밖 높이로 지나가 대만에 위협은 없었다고 했어요.","나와의 연결: 대만 친척이 사는 곳에 직접 위험은 없었지만, 중국의 대만 주변 활동은 계속 지켜볼 필요가 있어요."],
+     "note":"대만 국방부 발표를 전한 기사 한 곳만 확인했어요.",
+     "sources":[{"title":"Taipei Times (CNA)","url":"https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869916"}]},
+    {"tag":"etc","tagLabel":"미국","breaking":false,"important":false,"keywords":["폭풍"],
+     "title":"성탄 주간 미국 동부 폭풍, 여행 비상",
+     "summary":"교통부는 '인내심을 챙기라'고 당부했어요.",
+     "details":["크리스마스 주간에 미국 동부와 중서부에 폭풍이 지나가며 항공편 지연·결항이 이어지고 있어요.","미 교통부는 연휴 여행객 수백만 명에게 일정에 여유를 두라고 했어요.","나와의 연결: 미국 친척을 만나거나 연락할 일이 있다면 항공 일정 변경을 확인해 보세요."],
+     "note":"정확한 결항 편수는 매체마다 시점이 달라 적지 않았어요.",
+     "sources":[{"title":"OPB (NPR)","url":"https://www.opb.org/article/2026/12/20/christmas-week-storms-threaten-travel-for-millions/"},{"title":"CBS News","url":"https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"}]},
+    {"tag":"war","tagLabel":"가자","breaking":false,"important":false,"keywords":["가자"],
+     "title":"가자 생후 38일 아기, 추위로 숨져",
+     "summary":"올겨울 저체온증으로 숨진 네 번째 영아예요.",
+     "details":["가자 보건부는 21일 생후 38일 된 여자 아기가 저체온증으로 숨졌다고 밝혔어요.","천막에서 지내는 피란민이 많아 겨울 피해가 커지고 있어요."],
+     "note":"가자 보건부 발표를 통신사들이 전한 내용이에요.",
+     "sources":[{"title":"Taipei Times (통신사 종합)","url":"https://www.taipeitimes.com/News/world/archives/2026/12/22/2003869914"}]}
   ],
-  "watch": [
-    "23일 미국 11월 물가(PCE)와 3분기 성장률",
-    "트럼프 대통령의 AI칩 수출통제법 서명 여부",
-    "이달 말 북한 최고인민회의와 김정은 연설",
-    "중동 긴장 속 유가와 원/달러 환율"
-  ]
+  "watch": ["23일 미국 11월 물가(PCE)와 3분기 성장률","트럼프 대통령의 AI칩 수출통제법 서명 여부","24일 시작되는 러시아 성탄 휴전이 지켜질지","이란의 보복 예고 속 유가와 원/달러 환율"]
 }
