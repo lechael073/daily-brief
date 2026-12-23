@@ -1,215 +1,328 @@
 {
-  "date": "2026-12-23",
-  "updatedLabel": "12/23 16:00",
-  "kicker": "오늘의 한 줄",
-  "headline": "코스피 1% 반등, 트럼프는 칩법 서명에 \"지켜보겠다\"",
-  "subhead": "전날 급락한 반도체주가 일부 회복했고, 오늘 밤 미국 물가(PCE)가 나와요.",
-  "advice": "반도체주가 하루 만에 반등했어요. 알파벳 6% 상한 초과분은 급히 팔기보다 다음 매수를 다른 자산으로 돌려 맞춰 보세요.",
-  "marketsAsOf": "12/22 뉴욕 · 12/23 서울 마감 기준",
-  "markets": [
-    {"label": "미 10년물", "value": "5.02%", "change": "보합", "dir": "flat"},
-    {"label": "미 2년물", "value": "4.85%", "change": "-0.01%p", "dir": "down"},
-    {"label": "미 기준금리", "value": "4.00~4.25%", "change": "12/9 +0.25%p", "dir": "up"},
-    {"label": "한은 기준금리", "value": "3.25%", "change": "유지", "dir": "flat"},
-    {"label": "S&P 500", "value": "7,318", "change": "-0.42%", "dir": "down"},
-    {"label": "코스피", "value": "5,223.44", "change": "+0.97%", "dir": "up"}
-  ],
-  "stories": [
+ "date": "2026-12-23",
+ "updatedLabel": "12/23 22:00",
+ "kicker": "오늘의 한 줄",
+ "headline": "트럼프, AI칩법에 \"무역전쟁\" 경고…열흘 안에 결정",
+ "subhead": "오늘 밤 미국 물가(PCE), 25일 한미 정상회담이 다음 고비예요.",
+ "advice": "AI칩법 결정까지 최대 열흘이에요. 반도체 비중은 결과를 본 뒤 나눠서 조정하는 편이 안전해요.",
+ "marketsAsOf": "12/22 뉴욕 · 12/23 서울 마감 기준",
+ "markets": [
+  {
+   "label": "미 10년물",
+   "value": "5.02%",
+   "change": "보합",
+   "dir": "flat"
+  },
+  {
+   "label": "미 2년물",
+   "value": "4.85%",
+   "change": "-0.01%p",
+   "dir": "down"
+  },
+  {
+   "label": "미 기준금리",
+   "value": "4.00~4.25%",
+   "change": "12/9 +0.25%p",
+   "dir": "up"
+  },
+  {
+   "label": "한은 기준금리",
+   "value": "3.25%",
+   "change": "유지",
+   "dir": "flat"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7,318",
+   "change": "-0.42%",
+   "dir": "down"
+  },
+  {
+   "label": "코스피",
+   "value": "5,223.44",
+   "change": "+0.97%",
+   "dir": "up"
+  }
+ ],
+ "stories": [
+  {
+   "tag": "etc",
+   "tagLabel": "미중",
+   "breaking": false,
+   "important": true,
+   "keywords": [
+    "트럼프",
+    "무역전쟁"
+   ],
+   "title": "트럼프, AI칩법에 \"무역전쟁\" 경고",
+   "summary": "서명할지 거부할지 약 열흘 안에 정해야 해요.",
+   "details": [
+    "상·하원을 만장일치로 통과한 수출통제현대화법은 중국에 첨단 AI칩과 반도체 장비 판매를 막고, 네덜란드·일본 같은 동맹국 장비 회사에도 제한을 요구하는 내용이에요.",
+    "트럼프 대통령은 월스트리트저널에 이 법이 큰 무역전쟁을 부를 수 있다고 말했고, 서명 여부는 확답하지 않았어요. 거부권 행사 가능성도 거론돼요.",
+    "중국 상무부는 대응을 예고했고, 대만 경제부는 대만 기업들이 규정을 지킬 것이라고 밝혔어요.",
+    "나와의 연결: 결과에 따라 TSM·NVDA 같은 반도체 보유분과 대만 증시가 크게 흔들릴 수 있어요."
+   ],
+   "note": "서명 기한은 일요일을 빼고 10일로 계산돼 정확한 마감일은 매체마다 설명이 달라요.",
+   "sources": [
     {
-      "tag": "econ",
-      "tagLabel": "증시",
-      "breaking": false,
-      "important": true,
-      "keywords": ["코스피", "5,223"],
-      "title": "코스피 하루 만에 1% 반등, 5,223 마감",
-      "summary": "전날 2.2% 급락 뒤 기관 매수로 다시 올랐어요.",
-      "details": [
-        "23일 코스피는 0.97% 오른 5,223.44, 코스닥은 0.50% 내린 740.52에 마감했어요. 장중에는 5,300선 위까지 오르기도 했어요.",
-        "기관이 약 1조 원어치를 사들였고, 외국인과 개인은 팔았어요. 삼성전자는 1.06% 올랐고 SK하이닉스는 0.42% 내렸어요.",
-        "트럼프 대통령이 AI칩 수출법에 확답을 피하면서 반도체 걱정이 조금 줄었어요. 원/달러는 하나은행 고시 기준 1,339.1원 안팎이었어요.",
-        "나와의 연결: TIGER 200·삼성전자·반도체CC 같은 한국 주식 쪽이 함께 움직여요. 하루 반등만 보고 비중을 크게 바꾸지 않는 편이 좋아요."
-      ],
-      "note": "마감 지수는 매체에 따라 5,223~5,228로 조금 달라요. 환율은 공식 종가가 아닌 은행 고시 값이에요.",
-      "sources": [
-        {"title": "AJP (아주경제)", "url": "https://www.ajupress.com/view/20261223153827935"},
-        {"title": "Business Upturn", "url": "https://businessupturn.com/asia/east-asia/south-korea/kospi-rises-on-wednesday-as-index-holds-above-5-200/"},
-        {"title": "TheReader.AI", "url": "https://thereader.ai/news/market/kospi-jumps-nikkei-falls-asian-markets-mixed-as-trump-casts-doubt-on-us-chip-export-curbs-6b2b255807b7024231ea2dcc"}
-      ]
+     "title": "Quartz",
+     "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326"
     },
     {
-      "tag": "etc",
-      "tagLabel": "미중",
-      "breaking": false,
-      "important": true,
-      "keywords": ["트럼프", "AI칩법"],
-      "title": "트럼프, AI칩법 서명에 \"지켜보겠다\"",
-      "summary": "만장일치로 의회를 통과한 법에 확답을 피했어요.",
-      "details": [
-        "AI칩 수출통제법은 20일 상원, 21일 하원(331대 0)을 통과했어요. 중국에 첨단 AI칩과 반도체 장비 판매를 막고, 동맹국 장비 회사에도 제한을 요구하는 내용이에요.",
-        "트럼프 대통령은 22일 \"지켜보겠다, 이제 막 받았다\"고 했고, 월스트리트저널에는 이 법이 반도체 주가를 크게 떨어뜨릴 수 있다고 말했어요.",
-        "중국 상무부는 법이 시행되면 단호히 대응하겠다고 했고, 유럽연합과 일본도 반대 뜻을 밝혔어요.",
-        "나와의 연결: 서명 여부에 따라 TSM·NVDA 같은 반도체 보유분과 대만 경제가 크게 흔들릴 수 있어요."
-      ],
-      "note": "서명 기한은 매체마다 설명이 달라 정확히 확인하지 못했어요.",
-      "sources": [
-        {"title": "Chip Dispatch", "url": "https://chipdispatch.com/articles/trump-holds-off-on-ai-chip-export-bill-after-331-0-house-vote"},
-        {"title": "Cryptopolitan", "url": "https://www.cryptopolitan.com/trump-chip-export-bill-passed-house-331-0/"},
-        {"title": "10 Things Global News", "url": "https://www.10things.news/p/10-things-global-news-23rd-december"}
-      ]
+     "title": "Chip Dispatch",
+     "url": "https://chipdispatch.com/articles/trump-weighs-veto-of-congress-unanimous-ai-chip-export-curbs"
     },
     {
-      "tag": "war",
-      "tagLabel": "이란전쟁",
-      "breaking": false,
-      "important": false,
-      "keywords": ["트럼프", "이란"],
-      "title": "트럼프 \"이란 추가 공격 당장 계획 없어\"",
-      "summary": "이스라엘 총리와 만난 뒤 신중한 입장을 보였어요.",
-      "details": [
-        "트럼프 대통령은 22일 플로리다에서 이스라엘의 가디 아이젠코트 총리를 만난 뒤 이란에 대한 추가 행동은 당장 계획이 없다고 말했어요.",
-        "그 사이 이라크 남부 드론 공격으로 이란인 3명 등이 숨졌고, 이란은 미국을 지목하며 복수를 경고했어요. 이란 혁명수비대는 쿠웨이트 기지의 패트리엇 시설을 공격했다고 주장했어요.",
-        "나와의 연결: 확전 걱정이 줄면 유가와 달러 강세가 조금 누그러질 수 있어요."
-      ],
-      "note": "이라크 드론 공격은 미국이 인정하지 않았고, 기지 공격은 이란 측 주장이에요.",
-      "sources": [
-        {"title": "10 Things Global News", "url": "https://www.10things.news/p/10-things-global-news-23rd-december"},
-        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"}
-      ]
-    },
-    {
-      "tag": "econ",
-      "tagLabel": "유가",
-      "breaking": false,
-      "important": false,
-      "keywords": ["브렌트유", "93달러"],
-      "title": "유조선 공격에 브렌트유 93달러대",
-      "summary": "이틀 동안 4% 가까이 오른 뒤 높은 수준을 유지했어요.",
-      "details": [
-        "22일 브렌트유는 3.7% 오른 배럴당 93.90달러, 미국 WTI는 약 84~85달러에 마감했어요.",
-        "걸프와 오만만 일대에서 유조선 공격이 이어지고 사우디 지잔 항 근처도 공격받은 것이 원인이에요. 23일 아시아 시장에서도 브렌트는 93.8달러 안팎이었어요.",
-        "나와의 연결: 유가가 높으면 물가와 금리가 쉽게 내려가지 않아요. 만기 보유하는 채권·예금 이자에는 유리한 환경이 이어질 수 있어요."
-      ],
-      "note": "WTI 마감가는 매체에 따라 84.34~85.23달러로 달라요.",
-      "sources": [
-        {"title": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"},
-        {"title": "Babypips", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"},
-        {"title": "TheReader.AI", "url": "https://thereader.ai/news/market/kospi-jumps-nikkei-falls-asian-markets-mixed-as-trump-casts-doubt-on-us-chip-export-curbs-6b2b255807b7024231ea2dcc"}
-      ]
-    },
-    {
-      "tag": "kr",
-      "tagLabel": "한반도",
-      "breaking": false,
-      "important": false,
-      "keywords": ["북한", "일본"],
-      "title": "북한, 일본 방위력 확대에 \"타격 대상\" 위협",
-      "summary": "일본의 장거리 미사일 배치 지역을 겨냥하겠다고 했어요.",
-      "details": [
-        "북한 외무성 대변인은 일본이 장거리 타격 무기를 두는 지역을 공격 대상으로 삼겠다고 밝혔어요.",
-        "일본은 새 안보 전략에서 외딴 섬에 미사일 발사대를 두고, 무기 수출 규칙을 풀고, 핵추진 잠수함 도입도 검토하기로 했어요. 내년 방위비는 10조 엔을 넘을 전망이에요.",
-        "나와의 연결: 동북아 긴장이 커지면 원화와 엔화가 약해지고 방산주가 주목받기 쉬워요."
-      ],
-      "note": "북한 발표는 뉴스 요약지를 통해서만 확인했어요.",
-      "sources": [
-        {"title": "10 Things Global News", "url": "https://www.10things.news/p/10-things-global-news-23rd-december"},
-        {"title": "The Standard", "url": "https://www.thestandard.com.hk/news/article/352130/Morning-Recap-December-23-2026"}
-      ]
-    },
-    {
-      "tag": "etc",
-      "tagLabel": "대만",
-      "breaking": false,
-      "important": false,
-      "keywords": ["라이칭더", "군 수뇌부"],
-      "title": "라이칭더 총통, 공군사령관 등 군 수뇌부 교체",
-      "summary": "23일부터 육군·공군 지휘부가 바뀌었어요.",
-      "details": [
-        "라이칭더 총통이 군비 담당 부부장과 공군사령관을 군사전략 고문으로 임명하면서 육군·공군 사령관이 연쇄로 바뀌었어요. 이유는 밝히지 않았어요.",
-        "같은 날 시민단체들은 중국이 진먼섬과 샤먼을 하나의 생활권으로 묶으려는 계획이 안보에 위험하다고 경고했어요. 22일에는 중국 위성 로켓이 대만 방공식별구역을 지나가기도 했어요.",
-        "나와의 연결: 대만 군 인사와 양안 움직임은 대만 친척과 TSMC 흐름을 함께 볼 때 참고가 돼요."
-      ],
-      "sources": [
-        {"title": "Taipei Times", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869974"},
-        {"title": "Taipei Times", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869955"},
-        {"title": "Focus Taiwan", "url": "https://focustaiwan.tw/society/202612220004"}
-      ]
-    },
-    {
-      "tag": "etc",
-      "tagLabel": "사건",
-      "breaking": false,
-      "important": false,
-      "keywords": ["타이난", "3명"],
-      "title": "대만 타이난 노동자 기숙사 화재로 3명 사망",
-      "summary": "전동 스쿠터가 불의 원인으로 의심돼요.",
-      "details": [
-        "23일 새벽 대만 타이난시 신잉구의 외국인 노동자 기숙사에서 불이 나 태국·베트남·대만 국적 3명이 숨지고 6명이 다쳤어요.",
-        "3층 건물 1층에서 시작된 불은 약 1시간 만에 꺼졌어요. 소방 당국은 전동 스쿠터를 원인으로 보고 조사하고 있어요."
-      ],
-      "note": "대만 중앙통신(포커스 타이완) 한 곳에서만 확인했어요.",
-      "sources": [
-        {"title": "Focus Taiwan", "url": "https://focustaiwan.tw/society/202612230002"}
-      ]
-    },
-    {
-      "tag": "war",
-      "tagLabel": "우크라",
-      "breaking": false,
-      "important": false,
-      "keywords": ["우크라이나", "미사일"],
-      "title": "우크라이나, 첫 국산 탄도미사일 공격 주장",
-      "summary": "내일(24일)부터 러시아가 밝힌 성탄 휴전이 시작돼요.",
-      "details": [
-        "젤렌스키 대통령은 국산 FP-7 탄도미사일로 점령지 헤르손의 러시아 목표물을 처음 맞혔다고 밝혔어요. 사거리는 약 250km로 알려졌고, 영상은 따로 확인되지 않았어요.",
-        "미국 특사 쿠슈너는 우크라이나 안보 보장이 러시아를 포함한 더 큰 틀에 달렸다고 했고, 유럽은 반발했어요.",
-        "러시아가 밝힌 휴전은 12월 24~26일, 12월 31일~1월 2일, 1월 6~8일이에요."
-      ],
-      "note": "미사일 명중은 우크라이나 측 주장이에요.",
-      "sources": [
-        {"title": "10 Things Global News", "url": "https://www.10things.news/p/10-things-global-news-23rd-december"},
-        {"title": "The Standard", "url": "https://www.thestandard.com.hk/news/article/352130/Morning-Recap-December-23-2026"},
-        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"}
-      ]
-    },
-    {
-      "tag": "etc",
-      "tagLabel": "우주",
-      "breaking": false,
-      "important": false,
-      "keywords": ["스타십", "두 단"],
-      "title": "스페이스X 스타십, 로켓 두 단 모두 회수",
-      "summary": "궤도 로켓의 두 단을 다 잡아낸 첫 사례로 소개됐어요.",
-      "details": [
-        "스타십은 21일 발사돼 스타링크 위성 24기를 올렸고, 아래 단에 이어 22일 위 단까지 텍사스 발사탑 팔이 붙잡았어요.",
-        "머스크는 두 단 모두 다시 날릴 것이라고 했어요. 재사용이 쉬워지면 우주 발사 비용이 크게 줄 수 있어요."
-      ],
-      "sources": [
-        {"title": "10 Things Global News", "url": "https://www.10things.news/p/10-things-global-news-23rd-december"},
-        {"title": "The Standard", "url": "https://www.thestandard.com.hk/news/article/352130/Morning-Recap-December-23-2026"}
-      ]
-    },
-    {
-      "tag": "etc",
-      "tagLabel": "국제",
-      "breaking": false,
-      "important": false,
-      "keywords": ["남수단", "기근"],
-      "title": "남수단 일부 지역, 3월까지 기근 경고",
-      "summary": "인구 절반이 넘는 730만 명이 심한 굶주림을 겪을 전망이에요.",
-      "details": [
-        "유엔이 지원하는 기근검토위원회는 남수단 존글레이주 3개 군에 3월 말까지 기근이 올 것이라고 경고했어요.",
-        "평화협정이 깨진 뒤 다시 시작된 내전, 엘니뇨 가뭄, 지원금 삭감이 겹쳤어요. 어린이 약 220만 명이 급성 영양실조 위험에 놓였어요."
-      ],
-      "sources": [
-        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"},
-        {"title": "10 Things Global News", "url": "https://www.10things.news/p/10-things-global-news-23rd-december"}
-      ]
+     "title": "Cryptopolitan",
+     "url": "https://www.cryptopolitan.com/trump-chip-export-bill-passed-house-331-0/"
     }
-  ],
-  "watch": [
-    "오늘 밤 10시 30분 미국 11월 물가(PCE)와 3분기 성장률 발표",
-    "트럼프 대통령의 AI칩 수출통제법 서명·거부 결정과 중국의 대응",
-    "24일 시작되는 러시아 성탄 휴전이 지켜질지",
-    "걸프 유조선 공격 속 유가와 원/달러 환율 흐름"
-  ]
+   ]
+  },
+  {
+   "tag": "econ",
+   "tagLabel": "증시",
+   "breaking": false,
+   "important": true,
+   "keywords": [
+    "코스피",
+    "5,223"
+   ],
+   "title": "코스피 하루 만에 1% 반등, 5,223 마감",
+   "summary": "전날 2.2% 급락 뒤 기관 매수로 다시 올랐어요.",
+   "details": [
+    "23일 코스피는 50.03포인트(0.97%) 오른 5,223.44에 마감했어요. 장중에는 5,312.77까지 올랐어요.",
+    "기관이 약 9,600억 원어치를 사들였고, 외국인은 13거래일째 팔았어요.",
+    "원/달러 환율은 오후 3시 30분 기준 1,338.9원으로 전날보다 0.4원 내렸어요(원화 강세).",
+    "나와의 연결: 환율이 1,330원대로 내려와 달러 자산의 원화 환산 가치는 조금 줄었어요. 달러를 원화로 바꾸지 않는 계획이라 실제 손익엔 영향이 작아요."
+   ],
+   "sources": [
+    {
+     "title": "Korea Herald (연합)",
+     "url": "https://www.koreaherald.com/article/10978747"
+    },
+    {
+     "title": "AJP (아주경제)",
+     "url": "https://www.ajupress.com/view/20261223153827935"
+    }
+   ]
+  },
+  {
+   "tag": "kr",
+   "tagLabel": "한미",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "마러라고",
+    "정상회담"
+   ],
+   "title": "이재명·트럼프, 25일 마러라고 정상회담",
+   "summary": "트럼프는 내년 김정은 위원장과 만날 수도 있다고 했어요.",
+   "details": [
+    "이재명 대통령이 금요일(25일) 미국 플로리다 마러라고에서 트럼프 대통령과 정상회담을 해요.",
+    "트럼프 대통령은 회담을 앞두고 내년에 김정은 위원장과 만날 수 있다고 시사했어요. 두 사람이 마지막으로 만난 건 2019년 6월 판문점이에요.",
+    "미셸 스틸 주한 미국대사는 연말 인터뷰에서 남북 이산가족 상봉을 돕고 싶다고 밝혔어요. 마지막 상봉은 2018년 8월이었어요.",
+    "나와의 연결: 관세·반도체·북한 문제가 함께 논의될 수 있어 원화와 한국 증시에 영향을 줄 수 있어요."
+   ],
+   "note": "정상회담 일정은 코리아헤럴드 기사로 확인했고, 세부 의제는 아직 발표되지 않았어요.",
+   "sources": [
+    {
+     "title": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10978677"
+    }
+   ]
+  },
+  {
+   "tag": "war",
+   "tagLabel": "이란전쟁",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "호르무즈",
+    "유조선"
+   ],
+   "title": "호르무즈 동쪽서 유조선 기뢰 맞고 화재",
+   "summary": "이란은 이라크 드론 공격에 미국 보복을 경고했어요.",
+   "details": [
+    "이란 해군은 호르무즈 해협 동쪽에서 유조선이 기뢰에 부딪혀 불이 났다고 밝혔어요.",
+    "미 중부사령부는 이란 해상봉쇄를 여러 번 어기려던 상선을 오만만에서 운항 불능으로 만들었다고 했어요.",
+    "이란 혁명수비대는 이라크 남부 드론 공격으로 이란인 4명이 숨졌다며 미국에 강한 대응을 경고했어요. 트럼프 대통령은 추가 공격 계획은 당장 없다고 했어요.",
+    "나와의 연결: 해협 불안이 이어지면 유가와 달러 강세가 다시 커질 수 있어요."
+   ],
+   "note": "유조선 화재와 사망자 수는 이란 측 주장이고, 상선 무력화는 미군 발표예요.",
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+    },
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
+    }
+   ]
+  },
+  {
+   "tag": "econ",
+   "tagLabel": "유가",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "브렌트유",
+    "93달러"
+   ],
+   "title": "유조선 공격에 브렌트유 93달러대",
+   "summary": "이틀 동안 4% 가까이 오른 뒤 높은 수준을 유지했어요.",
+   "details": [
+    "22일 브렌트유는 3.7% 오른 배럴당 93.90달러, 미국 WTI는 약 84~85달러에 마감했어요.",
+    "걸프와 오만만 일대 유조선 공격이 이어진 것이 원인이에요. 23일 아시아 시장에서도 브렌트는 93.8달러 안팎이었어요.",
+    "나와의 연결: 유가가 높으면 물가와 금리가 쉽게 내려가지 않아요. 만기 보유하는 채권·예금 이자에는 유리한 환경이 이어질 수 있어요."
+   ],
+   "note": "WTI 마감가는 매체에 따라 84.34~85.23달러로 달라요.",
+   "sources": [
+    {
+     "title": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+    },
+    {
+     "title": "Babypips",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+    }
+   ]
+  },
+  {
+   "tag": "kr",
+   "tagLabel": "한국",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "한국은행",
+    "세종"
+   ],
+   "title": "한국은행 세종 이전 계획에 노조 \"전면전\"",
+   "summary": "법을 바꿔야 해서 국회 논의가 필요해요.",
+   "details": [
+    "정부는 2차 공공기관 이전 계획에 한국은행을 세종으로 옮기는 안을 넣었어요. 예금보험공사·서민금융진흥원도 함께 옮기는 안이에요.",
+    "한국은행법 7조는 본점을 서울에 두도록 해서, 실제 이전에는 국회의 법 개정이 필요해요.",
+    "한은 노조는 총파업과 소송까지 예고했고, 한은은 이전 계획을 미리 듣지 못했다고 반박했어요."
+   ],
+   "sources": [
+    {
+     "title": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10978694"
+    }
+   ]
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "대만",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "라이칭더",
+    "군 수뇌부"
+   ],
+   "title": "라이칭더 총통, 공군사령관 등 군 수뇌부 교체",
+   "summary": "23일부터 육군·공군 지휘부가 바뀌었어요.",
+   "details": [
+    "라이칭더 총통이 군비 담당 부부장과 공군사령관을 군사전략 고문으로 임명하면서 육군·공군 사령관이 연쇄로 바뀌었어요. 이유는 밝히지 않았어요.",
+    "대만 국방부는 21~22일 중국 군용기 9대와 군함 6척을 포착했다고 밝혔어요. 22일 대만 가권지수는 2.16% 내린 38,667에 마감했어요.",
+    "나와의 연결: 대만 군 인사와 양안 움직임, 칩법에 흔들린 대만 증시는 대만 친척과 TSMC 흐름을 함께 볼 때 참고가 돼요."
+   ],
+   "sources": [
+    {
+     "title": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869974"
+    },
+    {
+     "title": "Focus Taiwan",
+     "url": "https://focustaiwan.tw/society/202612220004"
+    }
+   ]
+  },
+  {
+   "tag": "war",
+   "tagLabel": "우크라",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "성탄 휴전",
+    "IMF"
+   ],
+   "title": "내일 성탄 휴전 시작, IMF는 16억 달러 지원",
+   "summary": "휴전 직전까지 공격이 이어졌어요.",
+   "details": [
+    "러시아가 밝힌 휴전은 12월 24~26일, 12월 31일~1월 2일, 1월 6~8일이에요. 휴전 직전에도 키이우 등 여러 도시에 미사일·드론 공격이 있었다고 전해졌어요.",
+    "국제통화기금(IMF)은 우크라이나 지원 프로그램 점검을 마치고 약 16억 달러 지급을 승인했어요. 다만 빚 재조정 없이는 부채가 지속 가능하지 않다고 경고했어요.",
+    "우크라이나는 국산 FP-7 탄도미사일로 헤르손의 러시아 목표물을 처음 맞혔다고 주장했어요."
+   ],
+   "note": "IMF 지원과 휴전 전 공격은 로이터 보도를 인용한 요약 자료로만 확인했어요. 미사일 명중은 우크라이나 측 주장이에요.",
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    },
+    {
+     "title": "Intelligence Original",
+     "url": "https://intelligenceoriginal.com/2026/12/23/global-intelligence-briefing-23-december-2026/"
+    }
+   ]
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "우주",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "스타십",
+    "두 단"
+   ],
+   "title": "스페이스X 스타십, 로켓 두 단 모두 회수",
+   "summary": "궤도 로켓의 두 단을 다 잡아낸 첫 사례로 소개됐어요.",
+   "details": [
+    "스타십은 21일 발사돼 스타링크 위성 24기를 올렸고, 아래 단에 이어 22일 위 단까지 텍사스 발사탑 팔이 붙잡았어요.",
+    "머스크는 두 단 모두 다시 날릴 것이라고 했어요. 재사용이 쉬워지면 우주 발사 비용이 크게 줄 수 있어요."
+   ],
+   "sources": [
+    {
+     "title": "10 Things Global News",
+     "url": "https://www.10things.news/p/10-things-global-news-23rd-december"
+    },
+    {
+     "title": "The Standard",
+     "url": "https://www.thestandard.com.hk/news/article/352130/Morning-Recap-December-23-2026"
+    }
+   ]
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "국제",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "남수단",
+    "기근"
+   ],
+   "title": "남수단 일부 지역, 3월까지 기근 경고",
+   "summary": "인구 절반이 넘는 730만 명이 심한 굶주림을 겪을 전망이에요.",
+   "details": [
+    "유엔이 지원하는 기근검토위원회는 남수단 존글레이주 3개 군에 3월 말까지 기근이 올 것이라고 경고했어요.",
+    "다시 시작된 내전, 엘니뇨 가뭄, 지원금 삭감이 겹쳤어요. 어린이 약 220만 명이 급성 영양실조 위험에 놓였어요."
+   ],
+   "sources": [
+    {
+     "title": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
+    },
+    {
+     "title": "10 Things Global News",
+     "url": "https://www.10things.news/p/10-things-global-news-23rd-december"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  "오늘 밤 10시 30분 미국 11월 물가(PCE)와 3분기 성장률 발표",
+  "트럼프 대통령의 AI칩법 서명·거부 결정과 중국의 대응",
+  "25일 이재명·트럼프 마러라고 정상회담 결과",
+  "24일 시작되는 러시아 성탄 휴전이 지켜질지"
+ ]
 }
