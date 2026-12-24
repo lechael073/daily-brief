@@ -1,290 +1,68 @@
 {
   "date": "2026-12-24",
-  "updatedLabel": "12/24 16:10",
+  "updatedLabel": "12/24 22:10",
   "kicker": "오늘의 한 줄",
-  "headline": "미중 무역휴전 7월까지 연장…코스피 소폭 올라 마감",
-  "subhead": "칩법 결정 기한(1월 1일)과 26일 오전 한미 정상회담이 다음 고비예요.",
-  "advice": "칩법 결정 전까진 반도체·나스닥 비중이 목표보다 커졌는지만 점검하고 추가 매수는 나눠 하세요.",
+  "headline": "중국, 칩법 맞서 희토류 금지 검토…대만 증시는 2% 반등",
+  "subhead": "트럼프 대통령의 칩법 결정(연말 기한)과 26일 오전 한미 정상회담이 다음 고비예요.",
+  "advice": "칩법·희토류 결론 전까진 TSM·대만테크 등 반도체 비중을 점검하고 추가 매수는 나눠 하세요.",
   "marketsAsOf": "12/23 뉴욕 · 12/24 서울 마감 기준",
   "markets": [
-    {
-      "label": "미 10년물",
-      "value": "5.02%",
-      "change": "보합",
-      "dir": "flat"
-    },
-    {
-      "label": "미 2년물",
-      "value": "4.86%",
-      "change": "+0.01%p",
-      "dir": "up"
-    },
-    {
-      "label": "미 기준금리",
-      "value": "4.00~4.25%",
-      "change": "1월 인상 전망 우세",
-      "dir": "flat"
-    },
-    {
-      "label": "한은 기준금리",
-      "value": "3.25%",
-      "change": "유지",
-      "dir": "flat"
-    },
-    {
-      "label": "S&P 500",
-      "value": "7,378.44",
-      "change": "+0.82%",
-      "dir": "up"
-    },
-    {
-      "label": "코스피",
-      "value": "5,246.43",
-      "change": "+0.44%",
-      "dir": "up"
-    }
+    {"label":"미 10년물","value":"5.02%","change":"보합","dir":"flat"},
+    {"label":"미 2년물","value":"4.86%","change":"+0.01%p","dir":"up"},
+    {"label":"미 기준금리","value":"4.00~4.25%","change":"1월 인상 전망 우세","dir":"flat"},
+    {"label":"한은 기준금리","value":"3.25%","change":"유지","dir":"flat"},
+    {"label":"S&P 500","value":"7,378.44","change":"+0.82%","dir":"up"},
+    {"label":"코스피","value":"5,246.43","change":"+0.44%","dir":"up"}
   ],
   "stories": [
-    {
-      "tag": "econ",
-      "tagLabel": "미중",
-      "breaking": false,
-      "important": true,
-      "keywords": [
-        "무역휴전",
-        "7월"
-      ],
-      "title": "미중 무역휴전 6개월 연장, 7월까지",
-      "summary": "관세는 그대로 두고 휴전을 내년 7월 10일까지 늘렸어요.",
-      "details": [
-        "베선트 재무장관과 그리어 무역대표가 미중 무역휴전을 6개월 늘려 2027년 7월 10일까지 유지한다고 발표했어요. 관세 수준은 바뀌지 않아요.",
-        "중국에 첨단 AI칩·장비 판매를 막는 칩법은 트럼프 대통령 책상에 있어요. 1월 1일까지 서명이나 거부를 하지 않으면 그대로 법이 돼요.",
-        "트럼프 대통령은 이 법이 큰 무역전쟁을 부를 수 있다고 말해, 거부권 가능성이 거론돼요.",
-        "나와의 연결: 휴전 연장은 반도체·빅테크 ETF에 호재지만, 칩법 결론이 나기 전까지는 NVDA·TSM과 대만 증시가 크게 흔들릴 수 있어요."
-      ],
-      "note": "중국 정부의 공식 반응은 아직 확인되지 않았어요.",
-      "sources": [
-        {
-          "title": "AP (WHDH)",
-          "url": "https://whdh.com/news/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/"
-        },
-        {
-          "title": "연합뉴스 (서플)",
-          "url": "https://supple.kr/news/cmy0y1xib01g4tn9lk8qdtg7x"
-        },
-        {
-          "title": "Eurasia Business News",
-          "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
-        }
-      ]
-    },
-    {
-      "tag": "kr",
-      "tagLabel": "한미",
-      "breaking": false,
-      "important": true,
-      "keywords": [
-        "마러라고",
-        "정상회담"
-      ],
-      "title": "한국 시간 26일 오전 마러라고 정상회담",
-      "summary": "관세·투자·안보 협의 결과가 나올 예정이에요.",
-      "details": [
-        "이재명 대통령이 트럼프 대통령 초청으로 플로리다 마러라고에서 네 번째 한미 정상회담을 해요. 미국 시간 25일 오후, 한국 시간 26일 오전이에요.",
-        "정부는 관세는 기존 15% 틀 안에서 협의 중이라고 했고, 핵추진 잠수함·우라늄 농축 실무 협의 재개를 원한다고 밝혔어요.",
-        "조선 협력, 알래스카 LNG 사업, 북한 문제도 의제로 거론돼요.",
-        "나와의 연결: 결과에 따라 원/달러 환율과 한국 조선·반도체 주식이 움직일 수 있어요."
-      ],
-      "note": "미국이 추가 투자를 요구했다는 보도는 정부가 검토 중이라고만 했어요.",
-      "sources": [
-        {
-          "title": "Korea Times (연합)",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/20261216/lee-trump-to-hold-4th-bilateral-summit-at-mar-a-lago-friday"
-        },
-        {
-          "title": "Asia News Network (코리아헤럴드)",
-          "url": "https://asianews.network/what-seoul-brings-to-mar-a-lago-and-what-it-seeks/"
-        }
-      ]
-    },
-    {
-      "tag": "war",
-      "tagLabel": "이란전쟁",
-      "breaking": false,
-      "important": false,
-      "keywords": [
-        "호르무즈",
-        "리야드"
-      ],
-      "title": "호르무즈 유조선 화재 속 후티 드론 리야드 겨냥",
-      "summary": "사우디 연합군이 리야드로 향한 드론 4기를 격추했어요.",
-      "details": [
-        "사우디 주도 연합군은 후티가 리야드 지역으로 날린 드론 4기를 요격했다고 밝혔어요.",
-        "이란은 호르무즈 해협을 건너려던 유조선 최소 4척이 기뢰에 부딪혀 불이 났다고 주장했어요. 이라크 보안 관계자는 바스라항 근처에서 유조선 3척이 드론 공격을 받았다고 했어요.",
-        "트럼프 대통령은 이란에 대한 추가 군사 행동 계획은 당장 없다고 말했고, 이 발언에 23일 유가는 3% 넘게 내렸어요.",
-        "나와의 연결: 해협 불안이 다시 커지면 유가와 달러가 함께 오를 수 있어요."
-      ],
-      "note": "유조선 화재는 이란 측 주장이고, 바스라 공격은 익명 관계자 한 명의 설명이에요.",
-      "sources": [
-        {
-          "title": "Al Jazeera (라이브)",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
-        },
-        {
-          "title": "AP (WHDH)",
-          "url": "https://whdh.com/news/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/"
-        }
-      ]
-    },
-    {
-      "tag": "econ",
-      "tagLabel": "증시",
-      "breaking": false,
-      "important": false,
-      "keywords": [
-        "코스피",
-        "5,246"
-      ],
-      "title": "코스피 0.44% 오른 5,246 마감, 코스닥은 하락",
-      "summary": "장 초반 5,297까지 올랐다가 오름폭이 줄었어요.",
-      "details": [
-        "코스피는 22.99포인트(0.44%) 오른 5,246.43에 마감했어요. 장중 5,297.60까지 올랐지만 외국인 매도에 오름폭이 줄었어요. 코스닥은 0.45% 내린 737.23이었어요.",
-        "오전에는 기관이 사고 외국인과 개인이 팔았어요. 미중 휴전 연장과 칩법 거부 기대에 반도체주가 강했어요.",
-        "전날 뉴욕에서는 S&P 500이 0.82%, 나스닥이 1.14% 올랐고 다우는 처음으로 50,000을 넘겨 마감했어요.",
-        "나와의 연결: 한국 증시는 25일 휴장하고 28일 다시 열려요. 30일이 올해 마지막 거래일이에요."
-      ],
-      "note": "마감 기준 외국인 순매도 금액은 확인하지 못했어요.",
-      "sources": [
-        {
-          "title": "싱글리스트",
-          "url": "https://www.slist.kr/news/articleView.html?idxno=792311"
-        },
-        {
-          "title": "서울경제TV",
-          "url": "https://www.sentv.co.kr/article/view/sentv202612240173"
-        },
-        {
-          "title": "한국경제",
-          "url": "https://www.hankyung.com/article/202612240390i"
-        }
-      ]
-    },
-    {
-      "tag": "war",
-      "tagLabel": "우크라",
-      "breaking": false,
-      "important": false,
-      "keywords": [
-        "성탄 휴전",
-        "키이우"
-      ],
-      "title": "키이우 대공습 몇 시간 뒤 성탄 휴전",
-      "summary": "키이우에서 최소 7명이 숨지고 정전이 이어졌어요.",
-      "details": [
-        "러시아는 22일 밤부터 23일 오후까지 드론 243기와 순항미사일 40발, 탄도미사일을 쐈어요. 키이우에서 최소 7명이 숨지고 30명이 다쳤어요.",
-        "에너지·수도·교통 시설과 다리가 맞아 키이우 곳곳에 전기·난방·물이 끊겼어요. 국제적십자 사무소도 피해를 입었어요.",
-        "러시아가 밝힌 세 차례 휴전 중 첫 번째는 24일부터 시작될 예정이었어요. 실제로 지켜지는지가 관건이에요."
-      ],
-      "note": "우크라이나 전역 사망자를 19명으로 집계한 보도도 있어요. 휴전 시작 여부는 아직 확인하지 못했어요.",
-      "sources": [
-        {
-          "title": "Kyiv Independent",
-          "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
-        },
-        {
-          "title": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
-        }
-      ]
-    },
-    {
-      "tag": "kr",
-      "tagLabel": "북한",
-      "breaking": false,
-      "important": false,
-      "keywords": [
-        "김정은",
-        "핵"
-      ],
-      "title": "김정은 \"2027년 핵무력 더 늘린다\"",
-      "summary": "연말 당 전원회의에서 핵 강화 조치를 채택했어요.",
-      "details": [
-        "북한 노동당 전원회의에서 핵 태세를 강화할 결정적 조치를 채택했어요. 구체적인 내용은 밝히지 않았어요.",
-        "김정은 위원장은 2027년에 핵무력을 더 늘리라고 주문했고, 군사·대외 노선은 바뀌지 않았다고 했어요.",
-        "통일부는 미국이나 한국을 향한 구체적 메시지는 없었다고 평가했어요. 한미 정상회담 의제에도 북한 문제가 있어요."
-      ],
-      "note": "북한 관영매체 보도를 바탕으로 한 내용이에요.",
-      "sources": [
-        {
-          "title": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
-        },
-        {
-          "title": "Korea Times (연합)",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/nk-leader-highlights-unspecified-decisive-measures-to-expand-nuclear-capability-at-key-party-meeting"
-        }
-      ]
-    },
-    {
-      "tag": "etc",
-      "tagLabel": "중동",
-      "breaking": false,
-      "important": false,
-      "keywords": [
-        "하마스",
-        "트럼프"
-      ],
-      "title": "트럼프 \"하마스 무장해제 거부 땐 이스라엘 지지\"",
-      "summary": "아이젠코트 이스라엘 총리와 첫 대면 회담을 했어요.",
-      "details": [
-        "트럼프 대통령은 22일 마러라고에서 이달 취임한 가디 아이젠코트 이스라엘 총리와 만났어요.",
-        "하마스가 무장해제를 거부하면 이스라엘의 군사 행동을 지지하겠다고 했고, 이스라엘에 대한 연 38억 달러 지원은 끝날 가능성이 크다고 말했어요.",
-        "레바논에서는 헤즈볼라 무장해제에 반대하는 시위대가 베이루트 도로를 막는 일이 이어지고 있어요."
-      ],
-      "note": "지원 중단 발언은 확정된 정책이 아니에요. 베이루트 시위의 24일 상황은 종합 뉴스 한 곳에서만 확인했어요.",
-      "sources": [
-        {
-          "title": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
-        },
-        {
-          "title": "Al Jazeera",
-          "url": "https://aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests"
-        },
-        {
-          "title": "Globe TV",
-          "url": "https://globetv.app/news/world-news-24-hours-december-24-2026"
-        }
-      ]
-    },
-    {
-      "tag": "etc",
-      "tagLabel": "과학",
-      "breaking": false,
-      "important": false,
-      "keywords": [
-        "슈퍼문"
-      ],
-      "title": "오늘 밤 크리스마스이브 슈퍼문",
-      "summary": "2018년 1월 이후 지구에 가장 가까운 보름달이에요.",
-      "details": [
-        "보름달이 가장 꽉 찬 시각은 한국 시간 24일 오전 10시 28분이고, 달이 지구에 가장 가까워지는 근지점도 같은 날 오후 5시 30분이에요.",
-        "그래서 올해 가장 크고 밝은 보름달 가운데 하나로 보여요. 2018년 1월 이후 지구에 가장 가까운 보름달이라고 해요.",
-        "24일 해가 진 뒤 20~30분쯤 떠서 해 뜰 무렵 져요. 다른 보름달보다 하늘 높이 올라가요."
-      ],
-      "note": "천문 잡지 한 곳의 설명이라 수치는 교차 확인하지 못했어요. 시각은 세계 표준시를 한국 시간으로 바꾼 값이에요.",
-      "sources": [
-        {
-          "title": "BBC Sky at Night Magazine",
-          "url": "https://www.skyatnightmagazine.com/news/christmas-eve-supermoon-2026"
-        }
-      ]
-    }
+    {"tag":"econ","tagLabel":"미중","breaking":false,"important":true,"keywords":["희토류","칩법"],
+     "title":"중국, 칩법 맞서 희토류 수출 금지 검토",
+     "summary":"미국 칩법이 시행되면 희토류 전면 금지까지 검토한대요.",
+     "details":["로이터는 소식통 2명을 인용해, 중국이 첨단 AI칩 수출을 막는 미국 칩법에 맞서 희토류 수출 전면 금지를 포함한 강한 제한을 검토한다고 전했어요.","중국산 희토류가 들어간 외국 반도체 장비까지 규제하는 방안도 거론돼요. 실제로 시행할지는 아직 정해지지 않았어요.","트럼프 대통령은 이 법이 큰 무역전쟁을 부를 수 있다며 거부 가능성을 내비쳤어요. 연말까지 결정해야 하고, 의회는 거부권을 뒤집을 표가 충분하다고 해요.","나와의 연결: 결론에 따라 NVDA·TSM과 반도체 ETF가 크게 흔들릴 수 있어요."],
+     "note":"희토류 대응은 익명 소식통 보도이고, 중국 상무부는 구체적 내용 없이 대응 조치만 예고했어요.",
+     "sources":[{"title":"Taipei Times (Reuters)","url":"https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"},{"title":"Axios","url":"https://www.axios.com/2026/12/23/trump-china-chips-veto"},{"title":"AP (KSAT)","url":"https://www.ksat.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"}]},
+    {"tag":"kr","tagLabel":"한미","breaking":false,"important":true,"keywords":["마러라고","정상회담"],
+     "title":"한국 시간 26일 오전 마러라고 정상회담",
+     "summary":"관세·투자·안보 협의 결과가 나올 예정이에요.",
+     "details":["이재명 대통령이 트럼프 대통령 초청으로 플로리다 마러라고에서 네 번째 한미 정상회담을 해요. 미국 시간 25일 오후, 한국 시간 26일 오전이에요.","정부는 관세는 기존 15% 틀 안에서 협의 중이라고 했고, 핵추진 잠수함·우라늄 농축 실무 협의 재개를 원한다고 밝혔어요.","조선 협력, 알래스카 LNG 사업, 북한 문제도 의제로 거론돼요.","나와의 연결: 결과에 따라 원/달러 환율과 한국 조선·반도체 주식이 움직일 수 있어요."],
+     "note":"미국이 추가 투자를 요구했다는 보도는 정부가 검토 중이라고만 했어요.",
+     "sources":[{"title":"Korea Times (연합)","url":"https://www.koreatimes.co.kr/foreignaffairs/20261216/lee-trump-to-hold-4th-bilateral-summit-at-mar-a-lago-friday"},{"title":"Asia News Network (코리아헤럴드)","url":"https://asianews.network/what-seoul-brings-to-mar-a-lago-and-what-it-seeks/"}]},
+    {"tag":"war","tagLabel":"이란전쟁","breaking":false,"important":false,"keywords":["소하르","유조선"],
+     "title":"오만 소하르 앞바다 유조선 피격, 사상자",
+     "summary":"정박 중인 유조선이 정체불명 발사체에 맞았어요.",
+     "details":["영국 해사무역기구(UKMTO)는 24일 오만 소하르 북쪽 약 22해리에 정박한 유조선이 정체불명 발사체에 맞았고, 여러 명의 사상자가 났다고 밝혔어요.","이란 혁명수비대는 호르무즈 해협 근처에서 유조선 3척이 기뢰에 부딪혀 불이 났고, 미국 무인정찰기 MQ-9와 무인 수상정을 격추·파괴했다고 주장했어요.","미 중부사령부는 아직 이 주장에 답하지 않았어요.","나와의 연결: 해협 불안이 커지면 유가와 달러가 함께 오를 수 있어요."],
+     "note":"사상자 수와 선박 이름은 확인되지 않았어요. 기뢰·드론 격추는 이란 측 주장이에요.",
+     "sources":[{"title":"Al Jazeera (라이브)","url":"https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"},{"title":"Safety4Sea","url":"https://safety4sea.com/multiple-casualties-reported-following-tanker-attack-off-oman/"}]},
+    {"tag":"war","tagLabel":"우크라","breaking":false,"important":false,"keywords":["성탄 휴전"],
+     "title":"러·우 성탄 휴전 시작…위반 공방도",
+     "summary":"48시간 휴전이 시작됐지만 러시아가 위반을 주장했어요.",
+     "details":["미국이 중재한 첫 48시간 휴전이 한국 시간 24일 오전 6시 1분에 시작돼 성탄절 밤까지 이어져요. 12월 31일~1월 2일, 1월 6~8일에도 휴전이 예정돼 있어요.","러시아 국방부는 우크라이나가 휴전을 어겼다고 주장했고, 두 나라 모두 위반하면 대응하겠다고 했어요.","휴전 직전 러시아의 대공습으로 키이우 등에서 17명이 숨졌다고 AP가 전했어요."],
+     "note":"위반 주장은 독립적으로 확인되지 않았어요. 사망자 수는 매체마다 달라요.",
+     "sources":[{"title":"AP (KSAT)","url":"https://www.ksat.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/"},{"title":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"}]},
+    {"tag":"econ","tagLabel":"증시","breaking":false,"important":false,"keywords":["대만 증시","1,335원"],
+     "title":"대만 증시 2% 반등, 환율 1,335원",
+     "summary":"미중 휴전 연장에 아시아 증시가 올랐어요.",
+     "details":["대만 가권지수는 약 2.1% 올랐고 TSMC도 반등했어요. 전날 칩법 우려로 3%대 떨어졌던 흐름을 일부 되돌렸어요.","원/달러 환율은 3.5원 내린 1,335.4원에 주간 거래를 마쳤어요. 달러 약세와 위험 선호가 이유였지만 외국인의 코스피 순매도가 내림폭을 줄였어요.","브렌트유는 배럴당 87달러대로 0.7% 내렸어요. 미국 증시는 24일 오후 1시(동부)에 일찍 닫고 25일 휴장해요.","나와의 연결: 환율이 내려가면 달러 자산의 원화 환산액이 줄어 보이지만, 달러로 계속 쓰는 계획이라면 실제 영향은 작아요."],
+     "note":"가권지수 마감 수치는 보조 매체 기준이라 등락률만 적었어요.",
+     "sources":[{"title":"AP (KSAT)","url":"https://www.ksat.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"},{"title":"산경투데이","url":"https://www.sankyungtoday.com/news/articleView.html?idxno=65049"},{"title":"PreMarket Daily","url":"https://premarketdaily.com/2026/12/24/stock-futures-climb-on-china-trade-truce-while-crude-oil-extends-its-slide/"}]},
+    {"tag":"kr","tagLabel":"북한","breaking":false,"important":false,"keywords":["김정은","핵"],
+     "title":"김정은 \"2027년 핵무력 더 늘린다\"",
+     "summary":"연말 당 전원회의에서 핵 강화 조치를 채택했어요.",
+     "details":["북한 노동당 전원회의에서 핵 태세를 강화할 결정적 조치를 채택했어요. 구체적인 내용은 밝히지 않았어요.","김정은 위원장은 2027년에 핵무력을 더 늘리라고 주문했고, 군사·대외 노선은 바뀌지 않았다고 했어요.","통일부는 미국이나 한국을 향한 구체적 메시지는 없었다고 평가했어요. 한미 정상회담 의제에도 북한 문제가 있어요."],
+     "note":"북한 관영매체 보도를 바탕으로 한 내용이에요.",
+     "sources":[{"title":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"},{"title":"Korea Times (연합)","url":"https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/nk-leader-highlights-unspecified-decisive-measures-to-expand-nuclear-capability-at-key-party-meeting"}]},
+    {"tag":"etc","tagLabel":"중동","breaking":false,"important":false,"keywords":["하마스","트럼프"],
+     "title":"트럼프 \"하마스 무장해제 거부 땐 이스라엘 지지\"",
+     "summary":"아이젠코트 이스라엘 총리와 첫 대면 회담을 했어요.",
+     "details":["트럼프 대통령은 22일 마러라고에서 이달 취임한 가디 아이젠코트 이스라엘 총리와 만났어요.","하마스가 무장해제를 거부하면 이스라엘의 군사 행동을 지지하겠다고 했고, 이스라엘에 대한 연 38억 달러 지원은 끝날 가능성이 크다고 말했어요.","레바논에서는 헤즈볼라 무장해제에 반대하는 시위대가 베이루트 도로를 막는 일이 이어지고 있어요."],
+     "note":"지원 중단 발언은 확정된 정책이 아니에요.",
+     "sources":[{"title":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"},{"title":"Al Jazeera","url":"https://aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests"}]},
+    {"tag":"etc","tagLabel":"과학","breaking":false,"important":false,"keywords":["슈퍼문"],
+     "title":"오늘 밤 크리스마스이브 슈퍼문",
+     "summary":"2018년 1월 이후 지구에 가장 가까운 보름달이에요.",
+     "details":["보름달이 가장 꽉 찬 시각은 한국 시간 24일 오전 10시 28분이고, 달이 지구에 가장 가까워지는 근지점도 같은 날 오후 5시 30분이에요.","그래서 올해 가장 크고 밝은 보름달 가운데 하나로 보여요.","해가 진 뒤 떠서 해 뜰 무렵 지고, 다른 보름달보다 하늘 높이 올라가요."],
+     "note":"천문 잡지 한 곳의 설명이라 수치는 교차 확인하지 못했어요.",
+     "sources":[{"title":"BBC Sky at Night Magazine","url":"https://www.skyatnightmagazine.com/news/christmas-eve-supermoon-2026"}]}
   ],
-  "watch": [
-    "1월 1일 기한인 트럼프 대통령의 칩법 서명·거부 결정",
-    "한국 시간 26일 오전 한미 정상회담 결과(관세·투자·북한)",
-    "러시아 성탄 휴전이 실제로 지켜지는지",
-    "호르무즈 해협 유조선 공격과 유가 흐름"
-  ]
+  "watch": ["연말 기한인 트럼프 대통령의 칩법 서명·거부와 중국 희토류 대응","한국 시간 26일 오전 한미 정상회담 결과(관세·투자·북한)","러·우 성탄 휴전이 25일 밤까지 지켜지는지","호르무즈·오만만 유조선 공격과 유가 흐름"]
 }
