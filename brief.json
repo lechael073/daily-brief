@@ -1,10 +1,10 @@
 {
  "date": "2026-12-25",
- "updatedLabel": "12/25 16:00",
+ "updatedLabel": "12/25 22:00",
  "kicker": "오늘의 한 줄",
- "headline": "트럼프 반도체 통제법 '두고 보자', 김정은은 2027년 핵 강화 선언",
- "subhead": "미중 휴전은 7월까지 늘었고, 걸프 해역 공격과 대만해협 긴장은 이어져요",
- "advice": "28일 장이 다시 열리면 반도체 법안 소식에 흔들릴 수 있으니 반도체 비중을 미리 점검해 두세요.",
+ "headline": "트럼프 반도체 통제법 '서명하겠다', 호르무즈엔 성탄 경고",
+ "subhead": "중국은 '단호한 대응'을 예고했고, 걸프 해역 선박 공격 주장도 이어져요",
+ "advice": "반도체법 서명이 예고된 만큼 28일 개장 전 반도체·대만 관련 비중이 목표 안인지 점검해 보세요.",
  "marketsAsOf": "12/24 뉴욕(조기 폐장) · 12/24 서울 마감 기준, 25일은 양국 휴장",
  "markets": [
   {
@@ -51,29 +51,25 @@
    "breaking": false,
    "important": true,
    "keywords": [
-    "두고 보자"
+    "서명하겠다"
    ],
-   "title": "반도체 수출통제법, 트럼프 '두고 보자' 서명 미정",
-   "summary": "미중 휴전은 7월까지 늘었지만 칩 통제법 서명은 아직이에요",
+   "title": "트럼프, 반도체 수출통제법 '서명하겠다'",
+   "summary": "\"문제가 많을 법\"이라면서도 서명을 약속했어요",
    "details": [
-    "미 의회는 20~21일 최첨단 AI 칩의 중국 수출을 막는 '수출통제 현대화법'을 만장일치로 통과시켰어요. 엔비디아 블랙웰은 '제한', H200은 '관리' 등급으로 나뉘어요.",
-    "트럼프 대통령은 22일 서명 여부를 묻자 '두고 보자, 지금 보고 있다'고 답했고, 법이 반도체 주가를 크게 떨어뜨릴 수 있다는 걱정도 내비쳤어요.",
-    "한편 미중은 1월 10일 끝날 예정이던 무역휴전을 2027년 7월 10일까지 6개월 연장했고, 중국 상무부도 이를 확인했어요.",
-    "나와의 연결: 엔비디아·TSMC·반도체 커버드콜 등 반도체 노출이 있어, 서명 여부에 따라 주가가 출렁일 수 있어요."
+    "트럼프 대통령은 24일 NBC 인터뷰와 마러라고에서 의회가 만장일치로 통과시킨 '수출통제 현대화법'에 서명하겠다고 밝혔어요. 다만 '세부 사항 상당수는 대통령에게 달려 있다'고 덧붙였어요.",
+    "이 법은 엔비디아 블랙웰 같은 최첨단 칩의 중국 수출을 막고, 해외로 가는 AI 칩의 위치 추적과 벌금 상향(최대 120만 달러)도 담았어요. 거부권 행사 기한은 1월 1일이에요.",
+    "중국 외교부 궈자쿤 대변인은 '단호한 대응 조치를 하겠다'고 경고했어요. 미중은 이번 주 무역휴전을 6개월 늘렸어요.",
+    "나와의 연결: 엔비디아·TSMC·반도체 커버드콜 등 반도체 노출이 있어, 28일 개장 뒤 주가가 출렁일 수 있어요."
    ],
-   "note": "아침 브리핑의 '곧 서명' 보도와 달리, 트럼프 본인은 서명을 약속하지 않았어요. 아직 서명 전이에요.",
+   "note": "25일 밤 기준 아직 실제 서명 소식은 확인되지 않았어요.",
    "sources": [
     {
-     "title": "ABC News(ABC7)",
-     "url": "https://abc7news.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/"
+     "title": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
     },
     {
      "title": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
-    },
-    {
-     "title": "NPR/OPB",
-     "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
     }
    ]
   },
@@ -90,8 +86,7 @@
    "summary": "연말 당 전원회의에서 무조건적인 핵 강화 노선을 밝혔어요",
    "details": [
     "북한은 18~21일 노동당 전원회의를 열었고, 김정은 위원장은 '무조건적인 핵 무력 강화 노선'을 다짐했다고 조선중앙통신이 22일 전했어요(AP).",
-    "김 위원장은 핵 능력이 '최종 목표에 거의 이르렀다'면서도 정세 때문에 더 강해져야 한다고 말했어요.",
-    "트럼프 대통령은 18일 이재명 대통령과 만난 뒤 내년에 김 위원장을 만날 계획이라고 했지만, 전문가들은 북한이 핵 동결에 응할 가능성은 낮다고 봐요.",
+    "트럼프 대통령은 내년에 김 위원장을 만날 계획이라고 했지만, 전문가들은 북한이 핵 동결에 응할 가능성은 낮다고 봐요.",
     "나와의 연결: 한반도 긴장이 커지면 원화가 약해지고 코스피가 흔들릴 수 있어요."
    ],
    "sources": [
@@ -100,12 +95,40 @@
      "url": "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560"
     },
     {
-     "title": "SCMP",
-     "url": "https://scmp.com/week-asia/politics/article/3379005/north-koreas-kim-dims-nuclear-freeze-hopes-after-trump-floats-2027-talks"
-    },
-    {
      "title": "NPR(KPBS)",
      "url": "https://kpbs.org/news/international/2026/12/22/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
+    }
+   ]
+  },
+  {
+   "tag": "war",
+   "tagLabel": "이란전쟁",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "호르무즈"
+   ],
+   "title": "트럼프 성탄 경고 '호르무즈 우리가 통제'",
+   "summary": "이란은 기뢰 피격·미 드론 격추를 주장하며 맞섰어요",
+   "details": [
+    "트럼프 대통령은 24일 산타 추적 전화 행사 뒤 '우리가 이란 석유와 호르무즈 해협을 통제한다'며 이란이 '얌전히 굴지 않으면 오래 못 간다'고 경고했어요.",
+    "이란군은 이틀 새 선박 12~14척이 호르무즈 부근에서 기뢰에 부딪혔고 미군 드론 3대를 격추·무력화했다고 주장했어요. 미국은 확인하지 않았고, 베선트 재무장관은 해협이 열려 있다고 반박했어요.",
+    "24일 오만 시나스 앞바다에서는 유조선 알타르프호가 발사체에 맞아 인도인 선원 2명이 실종됐어요. 25일엔 사우디가 리야드를 노린 후티 드론을 격추했어요.",
+    "나와의 연결: 걸프 긴장이 이어지면 유가와 물가, 금리 인상 압력이 커져 예금·채권 금리에도 영향을 줘요."
+   ],
+   "note": "이란의 기뢰 피격·드론 격추 숫자는 독립적으로 확인되지 않았어요.",
+   "sources": [
+    {
+     "title": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+    },
+    {
+     "title": "Outlook India",
+     "url": "https://www.outlookindia.com/international/trump-christmas-warning-iran-irgc-strait-hormuz-energy-threat"
+    },
+    {
+     "title": "The New Arab",
+     "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza"
     }
    ]
   },
@@ -121,7 +144,7 @@
    "title": "라이 총통 '힘을 통한 평화', 중국군은 이틀 연속 순찰",
    "summary": "대만 실사격 훈련 중 중국 군용기 40회 출격이 이어졌어요",
    "details": [
-    "라이칭더 대만 총통은 24일 핑둥에서 육·해·공군 합동 실사격 평가를 지켜보며 '평화는 군사력으로 지켜야 한다'고 말했어요. 롄융 훈련은 25일까지예요.",
+    "라이칭더 대만 총통은 24일 핑둥에서 합동 실사격 평가를 지켜보며 '평화는 군사력으로 지켜야 한다'고 말했어요. 롄융 훈련은 25일까지예요.",
     "대만 국방부에 따르면 중국 군용기는 23일 17회, 24일 23회 출격했고, 각각 14회와 19회가 중간선을 넘었어요.",
     "나와의 연결: 대만 친척이 있는 지역의 긴장 소식이고, TSMC 등 대만 관련 자산에도 영향을 줄 수 있어요."
    ],
@@ -141,39 +164,6 @@
    ]
   },
   {
-   "tag": "war",
-   "tagLabel": "이란전쟁",
-   "breaking": false,
-   "important": false,
-   "keywords": [
-    "오만",
-    "사우디"
-   ],
-   "title": "오만 앞바다 유조선 공격, 사우디·쿠웨이트도 표적",
-   "summary": "걸프 공격이 넓어졌지만 브렌트유는 90달러 선에서 멈췄어요",
-   "details": [
-    "영국 해사무역기구(UKMTO)는 24일 오만 소하르 북쪽에 정박한 유조선이 정체불명 발사체 공격을 받았다고 밝혔어요. 시나스 앞바다에서도 예인선이 맞았지만 선원은 무사했어요.",
-    "후티 반군은 사우디 아람코 시설 등을 공격했다고 주장했고, 쿠웨이트군은 드론 공격에 방공망이 대응했다고 밝혔어요.",
-    "브렌트유는 24일 배럴당 90.80달러, WTI는 80.93달러로 마감했어요. 트럼프 대통령이 '당장 이란 추가 공격 계획은 없다'고 한 뒤 23일 3% 넘게 내렸어요.",
-    "나와의 연결: 유가가 높게 유지되면 물가와 금리 인상 압력이 커져 채권·예금 금리에도 영향을 줘요."
-   ],
-   "note": "유조선 직접 피격 여부·사상자 수와 후티의 사우디 공격 주장은 아직 확인되지 않았어요.",
-   "sources": [
-    {
-     "title": "The Nation(Reuters 인용)",
-     "url": "https://www.nationthailand.com/news/world/40075037"
-    },
-    {
-     "title": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/"
-    },
-    {
-     "title": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
-    }
-   ]
-  },
-  {
    "tag": "econ",
    "tagLabel": "증시",
    "breaking": false,
@@ -183,18 +173,14 @@
     "1,335원"
    ],
    "title": "미 증시 산타 랠리, 원/달러는 1,335원으로 하락",
-   "summary": "S&P500 0.7% 올랐고, 25일은 한미 증시 모두 쉬어요",
+   "summary": "S&P500 0.7% 올랐고, 25일은 한미 증시 모두 쉬었어요",
    "details": [
     "성탄 전야 조기 폐장한 뉴욕 증시에서 S&P500은 0.71% 오른 7,431, 나스닥은 0.63%, 다우는 0.86% 올랐어요.",
     "코스피는 0.44% 오른 5,246.43, 코스닥은 0.45% 내린 737.23으로 마감했고, 원/달러 환율은 1,335.4원이었어요.",
-    "한국 증시는 28일 다시 열리고, 28일이 연말 배당을 받기 위한 마지막 매수일이에요. CME 페드워치 기준 연준 1월 추가 인상 확률은 약 85%예요.",
+    "한국 증시는 28일 다시 열리고, 28일이 연말 배당을 받기 위한 마지막 매수일이에요.",
     "나와의 연결: 원화가 강해지면 달러 자산의 원화 환산액은 줄지만, 달러를 원화로 바꾸지 않는 계획이라면 실제 손실은 아니에요."
    ],
    "sources": [
-    {
-     "title": "The Private Banker",
-     "url": "https://leprivatebanker.com/2026/12/24/us-stocks-close-christmas-eve-higher-as-sp-500-gains-0-7-to-7431-and-tech-rebound-extends-with-all-11-sectors-up/"
-    },
     {
      "title": "StockTitan",
      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
@@ -206,6 +192,29 @@
     {
      "title": "파이낸셜뉴스",
      "url": "https://www.fnnews.com/news/202612241552219593"
+    }
+   ]
+  },
+  {
+   "tag": "etc",
+   "tagLabel": "국제",
+   "breaking": false,
+   "important": false,
+   "keywords": [
+    "레오 14세"
+   ],
+   "title": "레오 14세 첫 성탄 메시지 '양심을 깨우자'",
+   "summary": "우크라이나·가자·수단 어린이의 고통을 언급했어요",
+   "details": [
+    "레오 14세 교황은 25일 성베드로 광장에 모인 약 2만 5천 명 앞에서 '우르비 에트 오르비' 강복을 했어요(AP).",
+    "교황은 우크라이나 민간인 희생, 가자지구의 부족한 구호, 수단의 '끝이 보이지 않는 전쟁'을 짚으며 '인간다움을 되찾자'고 호소했어요.",
+    "성탄 미사 강론에서는 경제적 이익을 사람의 생명보다 앞세우지 말라며 AI의 도전도 언급했어요."
+   ],
+   "note": "교황 메시지 세부 내용은 AP 기사 한 곳으로 확인했어요.",
+   "sources": [
+    {
+     "title": "AP(KNKX)",
+     "url": "https://www.knkx.org/2026-12-25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message"
     }
    ]
   },
@@ -272,7 +281,7 @@
     "폭풍"
    ],
    "title": "베이 지역 성탄 폭풍, 킹타이드와 겹쳐요",
-   "summary": "24일 밤 비바람이 몰아치고 25일 아침 갤 전망이었어요",
+   "summary": "24일 밤 비바람 뒤 26일까지 해안 만조가 이어져요",
    "details": [
     "ABC7 예보에 따르면 폭풍은 24일 밤 9시부터 25일 새벽 3시(현지 시각) 사이에 가장 강하고, 비는 0.5~1.5인치, 돌풍은 시속 15~35마일이에요.",
     "26일까지 큰 만조(킹타이드)가 이어져 해안 저지대 침수 가능성이 있어요.",
@@ -288,9 +297,9 @@
   }
  ],
  "watch": [
-  "트럼프 대통령의 반도체 수출통제법 서명 여부와 중국의 대응",
+  "트럼프 대통령의 반도체법 실제 서명(기한 1월 1일)과 중국의 대응 조치",
   "12월 28일 한국 증시 재개장과 연말 배당 기준일",
-  "걸프 해역 선박 공격과 브렌트유 90달러 유지 여부",
-  "연준 1월 회의 금리 인상 여부와 트럼프·김정은 회담 언급"
+  "호르무즈 기뢰·선박 공격 주장과 유가 흐름",
+  "연준 1월 회의 금리 인상 여부"
  ]
 }
